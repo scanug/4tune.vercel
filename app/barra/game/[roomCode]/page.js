@@ -378,7 +378,7 @@ export default function BarraGamePage() {
                 {!round && <p style={{ margin: 0, textAlign: 'center', color: '#6b7280' }}>Scelgo la prossima canzone...</p>}
 
                 {round && (
-                  <div className="anno-card" key={round.id}>
+                  <div className="anno-card" key={`card-${round.id}`}>
                     <span className="anno-chip">{'★'.repeat(round.difficulty || 2)} {round.difficulty === 1 ? 'Facile' : round.difficulty === 3 ? 'Difficile' : 'Media'}</span>
                     <h2 style={readable}>{round.song.title}</h2>
                     <p>{round.song.artist}</p>
@@ -387,7 +387,7 @@ export default function BarraGamePage() {
 
                 {round && inRound && (
                   <ClipPlayer
-                    key={round.id}
+                    key={`player-${round.id}`}
                     ref={playerRef}
                     playback={round.playback}
                     locked
