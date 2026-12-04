@@ -25,7 +25,7 @@ function deck() {
   const years = { personaggi: 1952, storia: 1861, invenzioni: 1964, media: 1997, attualita: 2021 };
   for (const { id } of ANNO_CATEGORIES) {
     for (let i = 0; i < 6; i++) {
-      cards.push({ id: `${id}-${i}`, category: id, title: `${id} carta ${i}`, year: years[id] + i, image: null, wikiUrl: 'https://it.wikipedia.org/wiki/X' });
+      cards.push({ id: `${id}-${i}`, category: id, title: `${id} carta ${i}`, year: (years[id] || 1950) + i, image: null, wikiUrl: 'https://it.wikipedia.org/wiki/X' });
     }
   }
   return cards;

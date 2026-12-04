@@ -237,7 +237,9 @@
     "title": "Esce il videogioco Tetris",
     "subtitle": "Di Aleksej Pažitnov",
     "wiki": "Tetris",
-    "year": 1984
+    "year": 1984,
+    "prop": "P571",
+    "manual": "Wikidata usa una data di pubblicazione successiva alla versione originale"
   },
   {
     "title": "Esce il videogioco Grand Theft Auto: San Andreas",

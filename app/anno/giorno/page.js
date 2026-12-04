@@ -16,6 +16,12 @@ const CATEGORY = {
   musica: { label: 'Musica', emoji: '🎵' },
   sport: { label: 'Sport', emoji: '⚽' },
   attualita: { label: 'Attualità', emoji: '📰' },
+  scienza: { label: 'Scienza e spazio', emoji: '🔬' },
+  natura: { label: 'Natura e dinosauri', emoji: '🦕' },
+  popcultura: { label: 'Pop culture', emoji: '🦸' },
+  internet: { label: 'Internet e social', emoji: '🌐' },
+  record: { label: 'Record e imprese', emoji: '🏅' },
+  curiosita: { label: 'Mode e curiosità', emoji: '🧩' },
 };
 
 // Stessa formula del server (server/src/games/anno.js): serve solo per la

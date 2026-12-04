@@ -17,6 +17,12 @@ export const ANNO_CATEGORIES = [
   { id: 'musica', label: 'Musica', emoji: '🎵', span: 60 },
   { id: 'sport', label: 'Sport', emoji: '⚽', span: 120 },
   { id: 'attualita', label: 'Attualità', emoji: '📰', span: 20 },
+  { id: 'scienza', label: 'Scienza e spazio', emoji: '🔬', span: 200 },
+  { id: 'natura', label: 'Natura e dinosauri', emoji: '🦕', span: 250 },
+  { id: 'popcultura', label: 'Pop culture', emoji: '🦸', span: 100 },
+  { id: 'internet', label: 'Internet e social', emoji: '🌐', span: 50 },
+  { id: 'record', label: 'Record e imprese', emoji: '🏅', span: 150 },
+  { id: 'curiosita', label: 'Mode e curiosità', emoji: '🧩', span: 150 },
 ];
 const CATEGORY = new Map(ANNO_CATEGORIES.map((c) => [c.id, c]));
 

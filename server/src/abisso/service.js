@@ -27,6 +27,61 @@ export function normalizeAnswer(value) {
     .replace(/\s+/g, ' ');
 }
 
+const LEADING_ARTICLES = new Set([
+  'il', 'lo', 'la', 'i', 'gli', 'le', 'l',
+  'un', 'uno', 'una',
+  'del', 'dello', 'della', 'dei', 'degli', 'delle', 'dell',
+]);
+const UNINFLECTED_WORDS = new Set([
+  'a', 'da', 'di', 'in', 'con', 'su', 'per', 'tra', 'fra', 'e', 'o',
+  'al', 'allo', 'alla', 'ai', 'agli', 'alle',
+  ...LEADING_ARTICLES,
+  'caffe', 'citta',
+]);
+
+function numberForms(word) {
+  if (word.length < 3 || UNINFLECTED_WORDS.has(word) || /[iu]$/u.test(word) || /[^a-z]$/u.test(word)) return [word];
+  const stem = word.slice(0, -1);
+  if (/[cg]ia$/u.test(word)) {
+    const consonant = word.at(-3);
+    const root = word.slice(0, -3);
+    return [word, `${root}${consonant}e`, `${root}${consonant}ie`];
+  }
+  if (/[cg]a$/u.test(word)) {
+    const consonant = word.at(-2);
+    return [word, `${stem}e`, `${word.slice(0, -2)}${consonant}he`];
+  }
+  if (word.endsWith('a') || word.endsWith('e')) return [word, `${stem}${word.endsWith('a') ? 'e' : 'i'}`];
+  if (word.endsWith('io')) return [word, stem];
+  if (/[cg]o$/u.test(word)) {
+    const consonant = word.at(-2);
+    return [word, `${stem}i`, `${word.slice(0, -2)}${consonant}hi`];
+  }
+  if (word.endsWith('o')) return [word, `${stem}i`];
+  return [word];
+}
+
+function phraseNumberForms(phrase) {
+  let forms = [''];
+  for (const word of phrase.split(' ')) {
+    const next = [];
+    for (const prefix of forms) {
+      for (const form of numberForms(word)) next.push(`${prefix} ${form}`.trim());
+    }
+    forms = next;
+  }
+  return forms;
+}
+
+export function answerKeys(value) {
+  const normalized = normalizeAnswer(value);
+  if (!normalized) return [];
+  const bases = new Set([normalized]);
+  const [first, ...rest] = normalized.split(' ');
+  if (rest.length && LEADING_ARTICLES.has(first)) bases.add(rest.join(' '));
+  return [...new Set([...bases].flatMap(phraseNumberForms))];
+}
+
 export function tierForShare(share) {
   return ABISSO_TIERS.find((tier) => share >= tier.minShare) || ABISSO_TIERS.at(-1);
 }
@@ -53,7 +108,8 @@ export function loadAbissoPrompts(path) {
     }
     ids.add(prompt.id);
     const answers = new Set();
-    for (const item of prompt.answers) {
+    const variantOwners = new Map();
+    for (const [answerIndex, item] of prompt.answers.entries()) {
       const answer = typeof item === 'string' ? item : item?.answer;
       const aliases = typeof item === 'string' ? [] : item?.aliases || [];
       if (!answer || !Array.isArray(aliases)) throw new Error(`Abisso: risposta non valida in ${prompt.id}`);
@@ -61,6 +117,12 @@ export function loadAbissoPrompts(path) {
         const key = normalizeAnswer(value);
         if (!key || answers.has(key)) throw new Error(`Abisso: alias vuoto o duplicato in ${prompt.id}`);
         answers.add(key);
+        for (const variant of answerKeys(value)) {
+          if (variantOwners.has(variant) && variantOwners.get(variant) !== answerIndex) {
+            throw new Error(`Abisso: variante ambigua "${variant}" in ${prompt.id}`);
+          }
+          variantOwners.set(variant, answerIndex);
+        }
       }
     }
   }
@@ -117,7 +179,9 @@ export function createAbissoService({ db, prompts, auth, now = Date.now, rng = M
     const map = new Map();
     prompt.answers.forEach((item, answerIndex) => {
       const data = answerData(item);
-      for (const value of [data.answer, ...data.aliases]) map.set(normalizeAnswer(value), { answer: data.answer, answerIndex });
+      for (const value of [data.answer, ...data.aliases]) {
+        for (const key of answerKeys(value)) map.set(key, { answer: data.answer, answerIndex });
+      }
     });
     return [prompt.id, map];
   }));
@@ -190,7 +254,7 @@ export function createAbissoService({ db, prompts, auth, now = Date.now, rng = M
     const expired = now() >= deadline;
     const raw = String(rawAnswer || '').trim().slice(0, 120);
     const prompt = dailyPrompts[index];
-    const match = expired ? null : aliases.get(prompt.id).get(normalizeAnswer(raw)) || null;
+    const match = expired ? null : answerKeys(raw).map((key) => aliases.get(prompt.id).get(key)).find(Boolean) || null;
     const canonical = match?.answer || null;
     if (raw && !canonical && !expired) {
       throw new GameError('Non la riconosco per questa domanda. Prova un’altra risposta!', 'invalid');

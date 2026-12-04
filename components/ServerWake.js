@@ -53,7 +53,7 @@ export default function ServerWake() {
         <>
           <div className="wake-title">Il server si sta svegliando<span className="blink">_</span></div>
           <p className="wake-text">
-            Dormiva per risparmiare: ci mette circa un minuto.
+            Il server non ha ancora risposto. Se era in pausa, l’avvio può richiedere circa un minuto.
             {blocking ? ' Appena è pronto si riparte da soli.' : ' Intanto puoi preparare la partita.'}
           </p>
           <div className="wake-bar" aria-hidden="true">
@@ -64,7 +64,7 @@ export default function ServerWake() {
       ) : (
         <>
           <div className="wake-title">Il server non risponde</div>
-          <p className="wake-text">Controlla la connessione e riprova tra poco.</p>
+          <p className="wake-text">Il server non ha risposto entro due minuti. Controlla la connessione o eventuali blocchi della rete o del browser, poi riprova.</p>
           <button type="button" className="btn-3d" onClick={() => wakeServer({ force: true })}>Riprova</button>
         </>
       )}

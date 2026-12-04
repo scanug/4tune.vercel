@@ -28,11 +28,11 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SOURCE_DIR = path.join(ROOT, 'data/anno/source');
 const OUT_FILE = path.join(ROOT, 'data/anno/cards.json');
 
-export const CATEGORIES = ['personaggi', 'storia', 'invenzioni', 'media', 'musica', 'sport', 'attualita'];
+export const CATEGORIES = ['personaggi', 'storia', 'invenzioni', 'media', 'musica', 'sport', 'attualita', 'scienza', 'natura', 'popcultura', 'internet', 'record', 'curiosita'];
 
 // Proprietà Wikidata da provare in ordine, per categoria.
 //   P569 nascita · P585 data · P580 inizio · P571 fondazione/creazione
-//   P575 scoperta/invenzione · P577 pubblicazione/uscita
+//   P575 scoperta/invenzione · P577 pubblicazione/uscita · P574 anno del taxon
 const DEFAULT_PROPS = {
   personaggi: ['P569'],
   storia: ['P585', 'P580', 'P571'],
@@ -41,6 +41,12 @@ const DEFAULT_PROPS = {
   musica: ['P577', 'P585', 'P580', 'P571'],
   sport: ['P585', 'P580', 'P577', 'P571'],
   attualita: ['P585', 'P580', 'P577', 'P571'],
+  scienza: ['P575', 'P571', 'P577', 'P585', 'P580'],
+  natura: ['P574', 'P585', 'P580', 'P571', 'P577'],
+  popcultura: ['P577', 'P571', 'P580', 'P585'],
+  internet: ['P571', 'P577', 'P580', 'P585'],
+  record: ['P585', 'P580', 'P571', 'P577'],
+  curiosita: ['P577', 'P571', 'P585', 'P580', 'P575'],
 };
 
 const MIN_YEAR = 1000;

@@ -13,9 +13,8 @@ import { GameError, sanitizeName, shuffle } from '../engine.js';
 import { ANNO_CATEGORIES, ANNO_SCORING, currentYear, distancePoints, pickRange } from '../games/anno.js';
 import { addDays, dayNumber, nextRomeMidnight, romeDay } from './time.js';
 
-// 10 carte: una per categoria, più qualche extra da categorie estratte a caso.
+// 10 carte, ognuna da una categoria diversa estratta per il giorno.
 export const DAILY_TOTAL = 10;
-const EXTRA_CARDS = DAILY_TOTAL - ANNO_CATEGORIES.length;
 export const MAX_SCORE = DAILY_TOTAL * (ANNO_SCORING.maxDistancePoints + ANNO_SCORING.exactBonus);
 const LEADERBOARD_SIZE = 50;
 
@@ -108,8 +107,7 @@ export function streaks(days, today) {
   return { current, best };
 }
 
-// Riordina in modo che due carte della stessa categoria non siano vicine
-// (con 10 carte su 7 categorie è sempre possibile).
+// Riordina in modo che due carte della stessa categoria non siano vicine.
 export function spreadCategories(cards) {
   const out = [];
   const rest = [...cards];
@@ -163,10 +161,10 @@ export function createDailyService({ db, deck, now = Date.now, rng = Math.random
 
   // ---------- carte del giorno ----------
 
-  // Una carta per categoria più EXTRA_CARDS da categorie diverse a caso,
-  // evitando quelle già uscite nei giorni precedenti (riconosciute anche dal
-  // titolo: una carta spostata di categoria cambia id). Finite le carte nuove
-  // di una categoria si ricomincia da quella intera.
+  // Dieci categorie diverse al giorno: con l'ampliamento del mazzo cambiano
+  // anche gli abbinamenti, non solo le carte. Si evitano le carte già uscite
+  // nei giorni precedenti (riconosciute anche dal titolo: una carta spostata
+  // di categoria cambia id); finite quelle nuove si ricomincia dalla categoria.
   async function pickCards() {
     const { rows } = await db.query('SELECT cards FROM daily_days');
     const usedIds = new Set(rows.flatMap((r) => r.cards.map((c) => c.id)));
@@ -174,18 +172,17 @@ export function createDailyService({ db, deck, now = Date.now, rng = Math.random
     const isUsed = (c) => usedIds.has(c.id) || usedTitles.has(c.title);
     const maxYear = currentYear(now());
 
-    const pools = ANNO_CATEGORIES
+    const pools = shuffle(ANNO_CATEGORIES, rng)
       .map(({ id }) => {
         const all = deck.filter((c) => c.category === id);
         const fresh = all.filter((c) => !isUsed(c));
-        return { id, cards: shuffle(fresh.length >= 2 ? fresh : all, rng) };
+        return { id, cards: shuffle(fresh.length >= 1 ? fresh : all, rng) };
       })
-      .filter((p) => p.cards.length > 0);
+      .filter((p) => p.cards.length > 0)
+      .slice(0, DAILY_TOTAL);
     if (pools.length === 0) throw new GameError('Mazzo non disponibile', 'deck');
 
     const picked = pools.map((p) => p.cards.shift());
-    const extraFrom = shuffle(pools.filter((p) => p.cards.length > 0), rng).slice(0, Math.max(0, DAILY_TOTAL - picked.length));
-    for (const p of extraFrom) picked.push(p.cards.shift());
 
     return spreadCategories(shuffle(picked, rng)).map((c) => {
       const { span } = categoryOf.get(c.category);

@@ -97,7 +97,7 @@ test('spreadCategories: mai due carte della stessa categoria vicine', () => {
   }
 });
 
-test('sfida: 10 carte, almeno una per categoria, uguali per tutti e senza anno prima della risposta', async () => {
+test('sfida: 10 categorie diverse, carte uguali per tutti e senza anno prima della risposta', async () => {
   const { service } = await setup();
   const a = await service.register('A');
   const b = await service.register('B');
@@ -116,11 +116,8 @@ test('sfida: 10 carte, almeno una per categoria, uguali per tutti e senza anno p
     card = r.next;
   }
   assert.equal(review.length, DAILY_TOTAL);
-  for (const { id } of ANNO_CATEGORIES) {
-    const n = review.filter((c) => c === id).length;
-    assert.ok(n >= 1 && n <= 2, `${id}: ${n} carte`);
-  }
-  for (let i = 1; i < review.length; i++) assert.notEqual(review[i], review[i - 1]);
+  assert.equal(new Set(review).size, DAILY_TOTAL);
+  assert.ok(review.every((category) => ANNO_CATEGORIES.some((c) => c.id === category)));
 });
 
 test('risposte: ordine obbligato, niente doppioni, anno dentro l\'intervallo, punteggio sommato', async () => {

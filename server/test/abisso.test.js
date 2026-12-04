@@ -5,7 +5,7 @@ import { PGlite } from '@electric-sql/pglite';
 import { createDailyService } from '../src/daily/service.js';
 import {
   ABISSO_ANSWER_MS, ABISSO_MAX_DEPTH, ABISSO_TOTAL,
-  createAbissoService, expectedShare, loadAbissoPrompts, normalizeAnswer, tierForShare,
+  answerKeys, createAbissoService, expectedShare, loadAbissoPrompts, normalizeAnswer, tierForShare,
 } from '../src/abisso/service.js';
 
 const TEST_ANSWERS = [
@@ -57,16 +57,48 @@ test('normalizzazione, classificatore e fasce di rarità', () => {
   assert.equal(tierForShare(shares.at(-1)).points, 100);
 });
 
+test('articoli e plurali producono varianti senza confondere parole diverse', () => {
+  assert.ok(answerKeys('il coltello').includes('coltello'));
+  assert.ok(answerKeys('i coltelli').includes('coltelli'));
+  assert.ok(answerKeys('una banana').includes('banana'));
+  assert.ok(answerKeys('valigia').includes('valigie'));
+  assert.ok(answerKeys('arancia').includes('arance'));
+  assert.ok(answerKeys('forno a microonde').includes('forni a microonde'));
+  assert.ok(!answerKeys('pesce').includes('pesca'));
+});
+
 test('il mazzo reale è valido e contiene 42 domande con un vocabolario ampio', () => {
   const path = fileURLToPath(new URL('../data/abisso/prompts.json', import.meta.url));
   const prompts = loadAbissoPrompts(path);
   assert.equal(prompts.length, 42);
-  assert.ok(prompts.every((prompt) => prompt.answers.length >= 24));
+  assert.ok(prompts.every((prompt) => prompt.answers.length >= 40));
   const kitchen = prompts.find((prompt) => prompt.id === 'oggetto-cucina');
   assert.ok(kitchen.answers.some((item) => item.aliases?.includes('frigo')));
   const fish = prompts.find((prompt) => prompt.id === 'pesce');
   assert.ok(fish.answers.some((item) => item.aliases?.includes('spigola')));
   assert.ok(!fish.answers.some((item) => item.answer === 'spigola'));
+});
+
+test('il mazzo reale riconosce articoli, plurali e varianti mantenendo la voce canonica', async () => {
+  const path = fileURLToPath(new URL('../data/abisso/prompts.json', import.meta.url));
+  const kitchen = loadAbissoPrompts(path).find((prompt) => prompt.id === 'oggetto-cucina');
+  const prompts = Array.from({ length: ABISSO_TOTAL }, (_, index) => ({ ...kitchen, id: `cucina-${index}` }));
+  const { daily, service } = await setup(undefined, prompts);
+  const player = await daily.register('Cuoca');
+  const cases = [
+    ['i coltelli', 'coltello'],
+    ['il coltello', 'coltello'],
+    ['le forchette', 'forchetta'],
+    ['i forni a microonde', 'forno a microonde'],
+    ['una moka', 'caffettiera'],
+    ['gli strofinacci', 'canovaccio'],
+    ['una spatola', 'spatola'],
+  ];
+  for (const [input, expected] of cases) {
+    const state = await service.start(player.token);
+    const { result } = await service.answer(player.token, state.prompt.index, input);
+    assert.equal(result.answer, expected);
+  }
 });
 
 test('le sette domande sono uguali per tutti, senza risposte o alias esposti', async () => {
