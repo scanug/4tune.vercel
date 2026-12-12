@@ -11,27 +11,40 @@ export default function AnnoLandingPage() {
       <div className="panel" style={{ width: 'min(900px, 94vw)', padding: 32 }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 12 }}>
           <Link href="/" className="btn-3d" style={{ textDecoration: 'none' }}>Hub Giochi</Link>
-          <h1 style={{ margin: 0, color: '#111827' }}>📅 Indovina l&apos;Anno</h1>
+          <h1 style={{ margin: 0, color: '#111827' }}>📅 Yeardle</h1>
           <span />
         </div>
 
         <section className="fade-up" style={{ marginTop: 24, display: 'grid', gap: 18 }}>
-          <p style={{ fontSize: '1.1rem', color: '#111827' }}>
-            Quando è nato Vasco? In che anno è uscito Titanic? Ognuno sceglie un anno dal suo telefono: chi si avvicina di più vince il round. Tredici categorie: oltre ai grandi classici, anche scienza e spazio, natura e dinosauri, pop culture, internet, record e curiosità.
+          <p style={{ fontSize: '1.1rem', color: '#111827', margin: 0 }}>
+            Quando è nato Vasco? In che anno è uscito Titanic? Scegli la sfida quotidiana oppure gioca online con gli amici: chi si avvicina di più all&apos;anno vince.
           </p>
 
-          <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap' }}>
-            <Link href="/anno/host" className="btn-3d" style={{ textDecoration: 'none', minWidth: 160, textAlign: 'center' }}>Crea stanza</Link>
-            <Link href="/anno/join" className="btn-3d" style={{ textDecoration: 'none', minWidth: 160, textAlign: 'center' }}>Entra con codice</Link>
-            <Link href="/anno/giorno" className="btn-3d" style={{ textDecoration: 'none', minWidth: 160, textAlign: 'center', background: 'linear-gradient(180deg, #10b981, #059669)', boxShadow: '0 8px 0 #065f46, 0 12px 22px rgba(5,150,105,0.35)' }}>🗓️ Sfida del giorno</Link>
-            <button
-              type="button"
-              className="btn-3d"
-              onClick={() => setShowRules(true)}
-              style={{ minWidth: 160, textAlign: 'center', background: '#fff', color: '#111827' }}
-            >
-              Regole
-            </button>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 260px), 1fr))', gap: 16 }}>
+            <section style={{ padding: 20, borderRadius: 14, background: 'rgba(16,185,129,0.08)', border: '2px solid rgba(5,150,105,0.35)', display: 'grid', gap: 12, alignContent: 'start' }}>
+              <span style={{ color: '#047857', fontSize: 11, fontWeight: 700, textTransform: 'uppercase' }}>Ogni giorno · da solo</span>
+              <h2 style={{ margin: 0, color: '#111827' }}>La sfida di oggi</h2>
+              <p style={{ margin: 0, color: '#4b5563', lineHeight: 1.6 }}>Dieci carte uguali per tutti, una classifica giornaliera e una di sempre. Conta solo il primo tentativo.</p>
+              <Link href="/anno/giorno" className="btn-3d" style={{ textDecoration: 'none', textAlign: 'center', background: 'linear-gradient(180deg, #10b981, #059669)', boxShadow: '0 8px 0 #065f46, 0 12px 22px rgba(5,150,105,0.35)' }}>Gioca la sfida del giorno</Link>
+            </section>
+
+            <section style={{ padding: 20, borderRadius: 14, background: 'rgba(255,210,63,0.08)', border: '2px solid rgba(202,138,4,0.3)', display: 'grid', gap: 12, alignContent: 'start' }}>
+              <span style={{ color: '#a16207', fontSize: 11, fontWeight: 700, textTransform: 'uppercase' }}>Con gli amici · online</span>
+              <h2 style={{ margin: 0, color: '#111827' }}>Indovina l&apos;Anno</h2>
+              <p style={{ margin: 0, color: '#4b5563', lineHeight: 1.6 }}>Create una stanza e scegliete l&apos;anno dal vostro telefono. Tredici categorie, dalla storia alla pop culture.</p>
+              <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}>
+                <Link href="/anno/host" className="btn-3d" style={{ textDecoration: 'none', flex: 1, textAlign: 'center' }}>Crea stanza</Link>
+                <Link href="/anno/join" className="btn-3d" style={{ textDecoration: 'none', flex: 1, textAlign: 'center' }}>Entra con codice</Link>
+              </div>
+              <button
+                type="button"
+                className="btn-3d"
+                onClick={() => setShowRules(true)}
+                style={{ textAlign: 'center', background: '#fff', color: '#111827' }}
+              >
+                Regole della partita online
+              </button>
+            </section>
           </div>
         </section>
       </div>

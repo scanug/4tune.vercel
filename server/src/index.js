@@ -1,5 +1,5 @@
 // Server di gioco 4Tune: HTTP per Deezer, mazzi dell'Anno e di Quanto costa?,
-// Anno del Giorno, Abisso e health check; Socket.IO per le stanze (GTS sul namespace
+// Yeardle, Abisso e health check; Socket.IO per le stanze (GTS sul namespace
 // "/", Indovina l'Anno su "/anno", Quanto costa? su "/prezzo"). Le stanze
 // vivono in memoria finché dura la partita (un redeploy le azzera); Anno del
 // Giorno, Abisso, profilo e catalogo di Completa la barra salvano su Postgres.
@@ -81,7 +81,7 @@ function readJsonBody(req) {
   });
 }
 
-// L'Anno del Giorno parte appena il database risponde; se non risponde
+// Yeardle parte appena il database risponde; se non risponde
 // (Neon in avvio, rete) si riprova ogni 30 secondi e intanto le sue rotte danno 503.
 // Il profilo condiviso e Abisso usano lo stesso database e la stessa identità.
 let dailyService = null;
@@ -103,7 +103,7 @@ const barraRoutes = createBarraRoutes({
 async function startDaily() {
   try {
     const conn = await connectDailyDb();
-    if (!conn) { console.warn('[daily] nessun database configurato: Anno del Giorno disattivato'); return; }
+    if (!conn) { console.warn('[daily] nessun database configurato: Yeardle disattivato'); return; }
     const service = createDailyService({ db: conn.db, deck: annoDeck });
     await service.init();
     const abisso = createAbissoService({ db: conn.db, prompts: abissoPrompts, auth: service.auth });

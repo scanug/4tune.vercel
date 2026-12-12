@@ -58,7 +58,7 @@ function useNow(intervalMs = 1000) {
 
 const panel = { border: '1px solid rgba(17,24,39,0.12)', borderRadius: 14, padding: 'clamp(12px, 3vw, 20px)', background: 'rgba(99,102,241,0.04)' };
 
-export default function AnnoDelGiornoPage() {
+export default function YeardlePage() {
   const now = useNow();
   const [identity, setIdentity] = useState(null);
   const [info, setInfo] = useState(null); // risposta di /daily/today
@@ -216,7 +216,7 @@ export default function AnnoDelGiornoPage() {
   async function share() {
     const answers = review.cards.map((c) => c.answer);
     const text = [
-      `📅 L'Anno del Giorno #${review.number}`,
+      `📅 Yeardle #${review.number}`,
       `${review.score}/${review.maxScore} punti`,
       answers.map((a) => (a ? emojiOf(a) : '⬜')).join(''),
       `${window.location.origin}/anno/giorno`,
@@ -269,7 +269,7 @@ export default function AnnoDelGiornoPage() {
             <Link href="/anno" className="btn-3d" style={{ textDecoration: 'none' }}>Indietro</Link>
           )}
           <h1 style={{ margin: 0, color: '#111827', fontSize: '1.15rem', textAlign: 'center' }}>
-            📅 L&apos;Anno del Giorno{info ? ` #${info.number}` : ''}
+            📅 Yeardle{info ? ` #${info.number}` : ''}
           </h1>
           <span />
         </div>
@@ -320,6 +320,17 @@ export default function AnnoDelGiornoPage() {
 
               <p style={{ margin: 0, fontSize: 11, color: '#6b7280' }}>Nuova sfida tra {countdown(nextAtLeft)}</p>
               {error && <p style={{ margin: 0, color: '#dc2626', fontSize: 12 }}>{error}</p>}
+            </div>
+
+            <div style={{ ...panel, display: 'grid', gap: 12 }}>
+              <div>
+                <h2 style={{ margin: '0 0 4px', fontSize: 14, color: '#111827' }}>Gioca con gli amici</h2>
+                <p style={{ margin: 0, fontSize: 11, color: '#6b7280' }}>Lo stesso gioco, in una stanza online e senza limite giornaliero.</p>
+              </div>
+              <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}>
+                <Link href="/anno/host" className="btn-3d" style={{ textDecoration: 'none', flex: 1, textAlign: 'center' }}>Crea stanza</Link>
+                <Link href="/anno/join" className="btn-3d" style={{ textDecoration: 'none', flex: 1, textAlign: 'center', background: '#fff', color: '#111827' }}>Entra con codice</Link>
+              </div>
             </div>
 
             <div style={panel}>

@@ -126,7 +126,7 @@ export default function ProfilePanel({ initialCode = '', onClose }) {
               />
               <button type="submit" className="btn-3d" disabled={busy || !name.trim()}>{busy ? 'Attendi…' : 'Crea profilo'}</button>
             </form>
-            <p className="profile-note">È anche il tuo nome nella classifica dell&apos;Anno del Giorno.</p>
+            <p className="profile-note">È anche il tuo nome nella classifica di Yeardle.</p>
             <div className="profile-or">oppure</div>
             <button type="button" className="btn-3d profile-alt" onClick={() => go('enter')}>Ho già un profilo</button>
           </>

@@ -59,8 +59,9 @@ export default function SalaPage() {
   }, [router, go, profileOpen]);
 
   const game = GAMES[index];
-  const rows = statRows(game.id, stats[game.id]);
-  const trophies = trophiesFor(game.id);
+  const statIds = game.statIds || [game.id];
+  const rows = statIds.flatMap((id, index) => statRows(id, stats[id]).map(([label, value]) => [index === 0 ? label : `${label} · online`, value]));
+  const trophies = trophiesFor(statIds);
   const got = trophies.filter((t) => unlocked[t.id]).length;
   // Senza scelta si mostra il prossimo trofeo da prendere
   const shown = trophies.find((t) => t.id === picked) || trophies.find((t) => !unlocked[t.id]) || trophies[trophies.length - 1];
@@ -121,7 +122,7 @@ export default function SalaPage() {
           </div>
           {shown && (() => {
             const at = unlocked[shown.id];
-            const [value, target] = progressOf(shown, stats[game.id]);
+            const [value, target] = progressOf(shown, stats[shown.game]);
             return (
               <div className="sala-trophy-info">
                 <div className="sala-trophy-name" style={{ color: at ? TIERS[shown.tier].color : undefined }}>

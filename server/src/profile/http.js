@@ -1,4 +1,4 @@
-// Rotte HTTP del profilo condiviso. Stessa identità dell'Anno del Giorno:
+// Rotte HTTP del profilo condiviso. Stessa identità di Yeardle:
 // `Authorization: Bearer <token>`.
 //
 //   POST /profile/sync       { deviceId, data }  → { playerId, name, devices: [{ deviceId, data, updatedAt }] }

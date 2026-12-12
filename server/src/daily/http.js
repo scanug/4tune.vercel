@@ -1,4 +1,4 @@
-// Rotte HTTP dell'Anno del Giorno. L'identità viaggia come
+// Rotte HTTP di Yeardle. L'identità viaggia come
 // `Authorization: Bearer <token>`: il token lo genera il server alla
 // registrazione del nickname e il browser lo conserva.
 //
@@ -41,7 +41,7 @@ export function createDailyRoutes(getService, { now = Date.now } = {}) {
     if (registrations.size > 10_000) registrations.clear();
   }
 
-  // Restituisce { status, payload } oppure null se la rotta non è dell'Anno del Giorno.
+  // Restituisce { status, payload } oppure null se la rotta non è di Yeardle.
   return async function handle(req, url, body) {
     if (!url.pathname.startsWith('/daily/')) return null;
     const service = getService();

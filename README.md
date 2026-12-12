@@ -3,9 +3,7 @@
 Giochi da festa gratuiti, senza registrazione.
 
 - **GTS – Guess the Song**: quiz musicale online. L'host sceglie una playlist Deezer, crea una stanza e condivide un codice a 4 lettere. Le clip partono sincronizzate, il server tiene la risposta corretta e calcola i punti.
-- **Indovina l'Anno**: quiz online sugli anni. Ogni round esce una carta ("Nasce Vasco Rossi", "Esce al cinema Titanic") e ognuno sceglie l'anno dal suo telefono con uno slider: chi si avvicina di più vince il round. Tredici categorie (personaggi, storia, invenzioni, film/serie/videogiochi, musica, sport, attualità, scienza/spazio, natura/dinosauri, pop culture, internet/social, record/imprese, mode/curiosità) e 1.468 carte; gli anni sono verificati tramite Wikidata quando il dato è disponibile.
-- **L'Anno del Giorno**: la versione single player in stile Wordle. Ogni giorno (da mezzanotte, ora italiana) escono 10 carte uguali per tutti, ognuna da una categoria diversa estratta per il giorno; si gioca col proprio nickname riservato e si entra nella classifica del giorno e in quella di sempre. Si può rigiocare per allenarsi, ma conta solo il primo tentativo.
-- **Abisso**: sfida quotidiana di risposte rare. Sette domande uguali per tutti e 25 secondi ciascuna: una risposta valida vale da 10 a 100 punti in base a quanti l'hanno scelta, ogni punto fa scendere di 10 metri e il fondo è a 7.000 metri. Una sola immersione ufficiale al giorno, con classifica e statistiche.
+- **Yeardle**: quiz sugli anni in due modalità. Nella sfida single player in stile Wordle, ogni giorno (da mezzanotte, ora italiana) escono 10 carte uguali per tutti, ognuna da una categoria diversa estratta per il giorno; si gioca col proprio nickname riservato e si entra nella classifica del giorno e in quella di sempre. Si può rigiocare per allenarsi, ma conta solo il primo tentativo. Nella modalità online **Indovina l'Anno**, l'host crea una stanza e ognuno sceglie l'anno dal suo telefono con uno slider: chi si avvicina di più vince il round. Tredici categorie (personaggi, storia, invenzioni, film/serie/videogiochi, musica, sport, attualità, scienza/spazio, natura/dinosauri, pop culture, internet/social, record/imprese, mode/curiosità) e 1.468 carte; gli anni sono verificati tramite Wikidata quando il dato è disponibile.
 - **Quanto costa?**: quiz online sui prezzi, con lo stesso meccanismo di Indovina l'Anno. Ogni round esce una carta ("Un caffè al banco", "iPhone 16 al lancio", "Il PSG compra Neymar") e ognuno sceglie il prezzo con uno slider in scala logaritmica: vince chi si avvicina di più in proporzione. Sette categorie (spesa, tecnologia, vita quotidiana, calciomercato, affari miliardari, cinema, aste da record), 183 carte, ognuna con la nota su cosa indica il prezzo e la fonte.
 - **Completa la barra**: quiz musicale online sui testi. Tutti ascoltano lo stesso frammento di una canzone (player YouTube ufficiale, visibile); la musica si ferma prima della frase successiva e ognuno scrive come continua. 100 punti per risposta esatta, bonus velocità facoltativo fino a +20 a scaglioni. Le risposte si confrontano dopo una normalizzazione prevedibile (maiuscole, punteggiatura, apostrofi, Unicode) con la soluzione e le varianti accettate: niente somiglianze approssimative. Il catalogo (brani, sfide, artisti, generi, raccolte) si gestisce da `/barra/admin`. Dettagli più sotto.
 - **Impostore**: gioco dal vivo con un solo telefono che passa di mano. Non usa il server.
@@ -13,9 +11,9 @@ Giochi da festa gratuiti, senza registrazione.
 
 Dalla home, il tasto in basso a destra apre la **Sala 3D** (`/sala`): una stanza in three.js con un cabinato arcade per ogni gioco, ognuno con il suo modellino voxel (l'icona del gioco in 3D) e le statistiche personali di chi gioca. Con ◀ ▶, le frecce da tastiera o un tocco sul cabinato la camera vola da un gioco all'altro. three.js si carica solo quando si apre la Sala.
 
-Le **statistiche personali** ([lib/stats.js](lib/stats.js)) restano nel browser, senza account: le pagine dei giochi le salvano a fine partita (podio di GTS e Indovina l'Anno, sfida completata dell'Anno del Giorno, round e partite di Impostore, esplosioni della Bomba) e una partita conta una volta sola anche se si ricarica la pagina.
+Le **statistiche personali** ([lib/stats.js](lib/stats.js)) restano nel browser, senza account: le pagine dei giochi le salvano a fine partita (podio di GTS e Indovina l'Anno, sfida completata di Yeardle, round e partite di Impostore, esplosioni della Bomba) e una partita conta una volta sola anche se si ricarica la pagina.
 
-I **trofei** ([lib/trophies.js](lib/trophies.js)) sono 10 per gioco (bronzo, argento, oro, platino), ognuno legato a una statistica e a una soglia (es. "Vinci 5 partite di fila"). Quando se ne sblocca uno compare un avviso con fanfara e l'obiettivo raggiunto; nella Sala le coppe girano intorno al modellino del cabinato e il pannello mostra, per ogni trofeo, l'obiettivo e la data di sblocco oppure a che punto si è. Gli id dei trofei già esistenti non vanno cambiati, altrimenti chi li ha sbloccati li perde.
+I **trofei** ([lib/trophies.js](lib/trophies.js)) sono in genere 10 per gioco (bronzo, argento, oro, platino), ognuno legato a una statistica e a una soglia (es. "Vinci 5 partite di fila"). Yeardle riunisce i 10 trofei quotidiani e i 10 delle partite online. Quando se ne sblocca uno compare un avviso con fanfara e l'obiettivo raggiunto; nella Sala le coppe girano intorno al modellino del cabinato e il pannello mostra, per ogni trofeo, l'obiettivo e la data di sblocco oppure a che punto si è. Gli id dei trofei già esistenti non vanno cambiati, altrimenti chi li ha sbloccati li perde.
 
 La **sveglia del server** ([lib/serverWake.js](lib/serverWake.js)): il piano gratuito di Render spegne il server dopo 15 minuti senza traffico. La home e le pagine online lo chiamano in anticipo su `/health`; se non risponde entro un secondo e mezzo compare una schermata (un banner nelle pagine di menu) che spiega l'attesa con una barra di caricamento.
 
@@ -31,9 +29,11 @@ lib/          gameClient.js: Socket.IO + rotte HTTP del server
 server/       server di gioco Node (Socket.IO), deploy su Render
 ```
 
-Il server è l'unica autorità sul gioco: stanze in memoria, timer dei round, punteggi. Le stanze non usano database: una stanza vive finché dura la partita e un redeploy del server azzera le partite in corso. L'Anno del Giorno e Abisso salvano su Postgres (Neon) nickname, sfide e punteggi; le tabelle le crea il server da solo all'avvio e il browser non parla mai col database. In locale, senza `DATABASE_URL`, il server usa un Postgres in memoria (PGlite) che si azzera al riavvio.
+Il server è l'unica autorità sul gioco: stanze in memoria, timer dei round, punteggi. Le stanze non usano database: una stanza vive finché dura la partita e un redeploy del server azzera le partite in corso. Yeardle salva su Postgres (Neon) nickname, sfide e punteggi; le tabelle le crea il server da solo all'avvio e il browser non parla mai col database. In locale, senza `DATABASE_URL`, il server usa un Postgres in memoria (PGlite) che si azzera al riavvio.
 
-## Abisso
+## Abisso (disattivato)
+
+Abisso non compare nel catalogo e `/abisso` reindirizza alla home. Il codice, i dati, le statistiche e i trofei restano nel progetto per una eventuale riattivazione.
 
 Il mazzo sta in `server/data/abisso/prompts.json`: le 42 domande contengono 3.931 risposte canoniche (da 42 a 148 per domanda) e oltre 500 alias. Il server normalizza maiuscole, accenti, spazi e punteggiatura, riconosce articoli e plurali delle voci presenti e accetta solo risposte collegate all'elenco. Le sette domande del giorno si scelgono una volta sola e non si ripetono finché il mazzo contiene domande nuove.
 
@@ -83,7 +83,7 @@ npm run deck:prezzo
 
 Il gioco gira sul namespace Socket.IO `/barra` con un `BarraRoomManager` ([server/src/barra/rooms.js](server/src/barra/rooms.js)) che estende il gestore comune. Ogni round passa per `preparing` (il server sceglie la sfida, i telefoni caricano il video e rispondono "pronto"), `countdown`, `listening`, `answering` e `reveal`. La soluzione resta nella memoria del server e compare nello stato pubblico solo al reveal. Il bonus velocità usa il tempo di ricezione del server.
 
-Il catalogo sta su Postgres, nello stesso database dell'Anno del Giorno; le tabelle `barra_*` le crea il server all'avvio. In locale, senza `DATABASE_URL`, il catalogo è in memoria e si azzera al riavvio. In gioco entrano solo le sfide **verificate e pubblicate** di brani pubblicati, con audio associato e non segnati come non disponibili. Modificare tempi, risposta o varianti di una sfida toglie verifica e pubblicazione.
+Il catalogo sta su Postgres, nello stesso database di Yeardle; le tabelle `barra_*` le crea il server all'avvio. In locale, senza `DATABASE_URL`, il catalogo è in memoria e si azzera al riavvio. In gioco entrano solo le sfide **verificate e pubblicate** di brani pubblicati, con audio associato e non segnati come non disponibili. Modificare tempi, risposta o varianti di una sfida toglie verifica e pubblicazione.
 
 Il catalogo iniziale `server/data/barra/top500.json` segue la classifica Newsic delle 500 hit italiane 2010-2019, con hit integrative dello stesso decennio se manca un testo sincronizzato utilizzabile. `npm --prefix server run import:barra` recupera i testi sincronizzati da LRCLIB e cerca video YouTube con artista, titolo e durata compatibili, verificando oEmbed prima di creare ogni sfida. Il file viene salvato progressivamente e rilanciare il comando salta i brani già importati. All'avvio il server inserisce le sfide una sola volta, senza sovrascrivere le modifiche successive. I controlli automatici non sostituiscono l'ascolto del frammento nella gestione.
 
@@ -112,7 +112,7 @@ SERVER=http://localhost:4000 ADMIN_TOKEN=... npm run smoke:barra   # partita di 
 | Variabile | Valore |
 |---|---|
 | `CLIENT_ORIGIN` | origin del frontend, separati da virgola (es. `https://4tune.vercel.app`) |
-| `DATABASE_URL` | stringa di connessione Postgres di Neon (Vercel → Storage → il database → `.env.local`/Quickstart), serve all'Anno del Giorno e al catalogo di Completa la barra |
+| `DATABASE_URL` | stringa di connessione Postgres di Neon (Vercel → Storage → il database → `.env.local`/Quickstart), serve a Yeardle e al catalogo di Completa la barra |
 | `ADMIN_TOKEN` | codice lungo e casuale per la gestione del catalogo di Completa la barra (vuoto = gestione spenta) |
 | `MUSIXMATCH_API_KEY` | facoltativa, ricerca testi nella gestione di Completa la barra |
 

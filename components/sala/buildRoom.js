@@ -266,7 +266,7 @@ export function buildRoom(THREE, OrbitControls, host, { reducedMotion, onSelect 
     const cupRing = new THREE.Group();
     cupRing.position.y = 2.95;
     root.add(cupRing);
-    const cups = trophiesFor(game.id).map((trophy, i, list) => {
+    const cups = trophiesFor(game.statIds || game.id).map((trophy, i, list) => {
       const a = (i / list.length) * Math.PI * 2;
       const cup = new THREE.Mesh(cupGeo, lockedCup);
       cup.position.set(Math.cos(a) * 0.85, 0, Math.sin(a) * 0.85);

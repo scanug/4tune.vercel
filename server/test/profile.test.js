@@ -59,7 +59,7 @@ test('collegamento: il codice dà un token nuovo per lo stesso profilo e vale un
   assert.equal(linked.name, 'Giulia');
   assert.notEqual(linked.token, first.token);
 
-  // Entrambi i token funzionano, anche per l'Anno del Giorno
+  // Entrambi i token funzionano, anche per Yeardle
   assert.equal((await daily.auth(linked.token)).id, first.playerId);
   assert.equal((await daily.auth(first.token)).id, first.playerId);
   const res = await profiles.sync(linked.token, 'computer-456', stats(1));

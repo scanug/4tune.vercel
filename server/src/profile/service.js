@@ -1,4 +1,4 @@
-// Profilo condiviso tra dispositivi. L'identità è quella dell'Anno del Giorno
+// Profilo condiviso tra dispositivi. L'identità è quella di Yeardle
 // (nickname + token segreto): niente password né email.
 //
 // Ogni dispositivo ha uno spazio suo (`device_id`) dove carica le proprie
@@ -49,7 +49,7 @@ function newCode() {
   return code;
 }
 
-// `auth(token) → { id, name }` è quella del servizio dell'Anno del Giorno.
+// `auth(token) → { id, name }` è quella del servizio di Yeardle.
 export function createProfileService({ db, auth, now = Date.now }) {
   async function init() {
     for (const sql of SCHEMA) await db.query(sql);

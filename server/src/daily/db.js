@@ -1,4 +1,4 @@
-// Connessione al database dell'Anno del Giorno.
+// Connessione al database di Yeardle.
 //   DATABASE_URL presente → Postgres (Neon in produzione) tramite un Pool di `pg`.
 //   assente               → PGlite in memoria, solo per sviluppo locale: i dati
 //                           spariscono al riavvio. In produzione PGlite non è

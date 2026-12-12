@@ -1,5 +1,5 @@
 // Catalogo di "Completa la barra": brani, sfide e la loro organizzazione
-// (artisti, generi, raccolte). Sta su Postgres insieme all'Anno del Giorno e
+// (artisti, generi, raccolte). Sta su Postgres insieme a Yeardle e
 // lo usa solo il server: le soluzioni non escono mai da qui prima del reveal.
 //
 // `db` è qualunque oggetto con `query(text, params) → { rows }`: un Pool di

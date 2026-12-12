@@ -1,4 +1,4 @@
-// "L'Anno del Giorno": sfida quotidiana single player sulle carte di
+// "Yeardle": sfida quotidiana single player sulle carte di
 // Indovina l'Anno, con classifica condivisa salvata su Postgres.
 //
 // Il server resta l'unica autorità: sceglie le carte del giorno, le consegna
