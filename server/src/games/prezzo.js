@@ -1,4 +1,4 @@
-// Regole di "Quanto costa?". Ogni round è una carta del mazzo
+// Regole di Costle. Ogni round è una carta del mazzo
 // (data/prezzo/cards.json, generato da scripts/build-prezzo-deck.mjs): i
 // giocatori scelgono un prezzo con lo slider, chi si avvicina di più in
 // proporzione vince il round.
@@ -16,6 +16,10 @@ export const PREZZO_CATEGORIES = [
   { id: 'spesa', label: 'Spesa e bar', emoji: '☕', span: 20 },
   { id: 'tecnologia', label: 'Tecnologia', emoji: '📱', span: 20 },
   { id: 'vita', label: 'Vita quotidiana', emoji: '🧾', span: 20 },
+  { id: 'moda', label: 'Moda e scarpe', emoji: '👟', span: 20 },
+  { id: 'motori', label: 'Auto e motori', emoji: '🚗', span: 20 },
+  { id: 'casa', label: 'Casa e arredamento', emoji: '🛋️', span: 20 },
+  { id: 'svago', label: 'Tempo libero e viaggi', emoji: '🎡', span: 20 },
   { id: 'calcio', label: 'Calciomercato', emoji: '⚽', span: 100 },
   { id: 'affari', label: 'Affari miliardari', emoji: '💼', span: 100 },
   { id: 'cinema', label: 'Cinema', emoji: '🎬', span: 100 },

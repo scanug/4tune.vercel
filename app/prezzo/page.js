@@ -12,13 +12,13 @@ export default function PrezzoLandingPage() {
       <div className="panel" style={{ width: 'min(900px, 94vw)', padding: 32 }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 12 }}>
           <Link href="/" className="btn-3d" style={{ textDecoration: 'none' }}>Hub Giochi</Link>
-          <h1 style={{ margin: 0, color: '#111827', display: 'flex', alignItems: 'center', gap: 12 }}><PixelIcon name="coin" size={36} /> Quanto costa?</h1>
+          <h1 style={{ margin: 0, color: '#111827', display: 'flex', alignItems: 'center', gap: 12 }}><PixelIcon name="coin" size={36} /> Costle</h1>
           <span />
         </div>
 
         <section className="fade-up" style={{ marginTop: 24, display: 'grid', gap: 18 }}>
           <p style={{ fontSize: '1.1rem', color: '#111827' }}>
-            Quanto costa un caffè al banco? E l&apos;ultimo iPhone? Quanto ha pagato il PSG per Neymar? Ognuno sceglie un prezzo dal suo telefono: chi si avvicina di più vince il round. Spesa, tecnologia, tariffe, calciomercato, acquisizioni miliardarie, cinema e aste da record, ogni prezzo con la sua fonte.
+            Costle ti sfida sui prezzi di tutti i giorni e sui record: dal caffè all&apos;iPhone, dalle sneakers ai concerti, fino al calciomercato e alle acquisizioni miliardarie. Ognuno sceglie un prezzo dal suo telefono: chi si avvicina di più vince il round. Undici categorie e centinaia di carte, ogni prezzo con la sua fonte.
           </p>
 
           <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap' }}>

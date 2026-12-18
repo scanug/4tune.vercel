@@ -223,7 +223,17 @@
     "title": "Netflix avvia il servizio di streaming",
     "subtitle": "Dopo il noleggio dei DVD, i film arrivano su internet",
     "wiki": "Netflix",
+<<<<<<< Updated upstream
     "year": 2007
+=======
+<<<<<<< HEAD
+    "year": 1997,
+    "prop": "P580",
+    "manual": "Netflix viene fondata in California nel 1997; il dato Wikidata P571 si riferisce al servizio di streaming"
+=======
+    "year": 2007
+>>>>>>> 377ac7010cda5d54a56d68788cd2c61d05620670
+>>>>>>> Stashed changes
   },
   {
     "title": "Nasce Spotify",
@@ -620,8 +630,9 @@
   {
     "title": "Viene fondata la Pirelli",
     "subtitle": "Gomma e pneumatici a Milano",
-    "wiki": "Pirelli (azienda)",
-    "year": 1872
+    "wiki": "Pirelli",
+    "year": 1872,
+    "manual": "Pirelli viene fondata a Milano nel 1872"
   },
   {
     "title": "Viene fondata Moncler",
@@ -1107,5 +1118,37 @@
     "subtitle": "Il supermercato di Caprotti",
     "wiki": "Esselunga",
     "year": 1957
-  }
+  },
+  {"title":"Nasce Microsoft Teams","subtitle":"Le chat e le videochiamate di Microsoft","wiki":"Microsoft Teams","year":2017,"prop":"P577","manual":"Lancio mondiale di Microsoft Teams nel marzo 2017"},
+  {"title":"Nasce Zoom","subtitle":"La piattaforma delle videochiamate","wiki":"Zoom (software)","year":2013,"prop":"P577"},
+  {"title":"Nasce Duolingo","subtitle":"L'app per imparare le lingue col gufo verde","wiki":"Duolingo","year":2011,"manual":"Duolingo viene lanciato nel 2011"},
+  {"title":"Nasce Canva","subtitle":"La piattaforma per grafiche e presentazioni","wiki":"Canva","year":2013,"prop":"P571"},
+  {"title":"Nasce Slack","subtitle":"La chat di gruppo per il lavoro","wiki":"Slack (software)","year":2013,"prop":"P571"},
+  {"title":"Nasce Figma","subtitle":"Il design di interfacce direttamente nel browser","wiki":"Figma","year":2016,"prop":"P577","manual":"Prima versione pubblica di Figma nel 2016"},
+  {"title":"Nasce Threads","subtitle":"Il social di Meta collegato a Instagram","wiki":"Threads (social network)","year":2023,"prop":"P571"},
+  {"title":"Nasce BeReal","subtitle":"Una foto al giorno, quando arriva la notifica","wiki":"BeReal","year":2019},
+  {"title":"Nasce Clubhouse","subtitle":"Il social delle stanze audio","wiki":"Clubhouse (app)","year":2020,"manual":"L'app Clubhouse viene lanciata nel 2020"},
+  {"title":"Nasce OnlyFans","subtitle":"La piattaforma dei contenuti in abbonamento","wiki":"OnlyFans","year":2016,"prop":"P571"},
+  {"title":"Nasce Patreon","subtitle":"Il sostegno in abbonamento ai creatori","wiki":"Patreon","year":2013,"prop":"P571"},
+  {"title":"Nasce Kickstarter","subtitle":"Il crowdfunding per progetti creativi","wiki":"Kickstarter","year":2009,"prop":"P571"},
+  {"title":"Nasce GoFundMe","subtitle":"La piattaforma delle raccolte fondi","wiki":"GoFundMe","year":2010,"prop":"P571"},
+  {"title":"Nasce Vinted","subtitle":"L'app per comprare e vendere vestiti usati","wiki":"Vinted","year":2008,"prop":"P571"},
+  {"title":"Nasce Deliveroo","subtitle":"La consegna di cibo a domicilio","wiki":"Deliveroo","year":2013,"prop":"P571"},
+  {"title":"Nasce Glovo","subtitle":"Le consegne a domicilio con i corrieri in giallo","wiki":"Glovo","year":2015,"prop":"P577","manual":"Glovo viene fondata e avvia il servizio a Barcellona nel 2015"},
+  {"title":"Nasce Just Eat","subtitle":"La piattaforma per ordinare cibo a domicilio","wiki":"Just Eat","year":2001,"prop":"P577","manual":"Just Eat viene fondato in Danimarca nel 2001"},
+  {"title":"Nasce Booking.com","subtitle":"Il sito per prenotare hotel e alloggi","wiki":"Booking.com","year":1996,"prop":"P571"},
+  {"title":"Nasce Tripadvisor","subtitle":"Recensioni di viaggiatori su hotel e ristoranti","wiki":"Tripadvisor","year":2000,"prop":"P571"},
+  {"title":"Ryanair inizia la sua attività","subtitle":"La compagnia aerea low cost irlandese","wiki":"Ryanair","year":1985,"prop":"P571"},
+  {"title":"Nasce Revolut","subtitle":"L'app per pagamenti e cambio valuta","wiki":"Revolut","year":2015,"manual":"Revolut viene fondata a Londra nel 2015"},
+  {"title":"Nasce Satispay","subtitle":"L'app italiana per pagare dal telefono","wiki":"Satispay","year":2013,"prop":"P571"},
+  {"title":"Nasce PayPal","subtitle":"Il servizio di pagamenti online","wiki":"PayPal","year":1998,"prop":"P571"},
+  {"title":"Viene lanciato Apple Pay","subtitle":"I pagamenti contactless di Apple","wiki":"Apple Pay","year":2014,"prop":"P577","manual":"Apple Pay viene lanciato negli Stati Uniti nell'ottobre 2014"},
+  {"title":"Viene fondata DeepSeek","subtitle":"L'azienda cinese di intelligenza artificiale","wiki":"DeepSeek","year":2023,"prop":"P571"},
+  {"title":"Viene lanciato Microsoft Copilot","subtitle":"L'assistente di intelligenza artificiale di Microsoft","wiki":"Microsoft Copilot","year":2023,"prop":"P577"},
+  {"title":"Esce il Nintendo Switch 2","subtitle":"La console ibrida successiva a Switch","wiki":"Nintendo Switch 2","year":2025,"prop":"P577"},
+  {"title":"Esce l'iPhone 16","subtitle":"La generazione Apple con Camera Control","wiki":"iPhone 16","year":2024,"prop":"P577","manual":"iPhone 16 viene presentato e messo in vendita nel settembre 2024"},
+  {"title":"Esce Apple Vision Pro","subtitle":"Il visore per la realtà mista di Apple","wiki":"Apple Vision Pro","year":2024,"prop":"P580","manual":"Apple Vision Pro arriva in vendita negli Stati Uniti il 2 febbraio 2024"},
+  {"title":"Esce Apple AirTag","subtitle":"Il piccolo localizzatore per chiavi e oggetti","wiki":"AirTag","year":2021,"prop":"P577","manual":"AirTag viene presentato e commercializzato da Apple nell'aprile 2021"},
+  {"title":"Esce il primo Samsung Galaxy Fold","subtitle":"Lo smartphone con schermo pieghevole","wiki":"Samsung Galaxy Fold","year":2019,"prop":"P577","manual":"Il primo Galaxy Fold arriva in vendita nel settembre 2019"},
+  {"title":"Tesla presenta il Cybertruck","subtitle":"Il pick-up elettrico dalle linee spigolose","wiki":"Tesla Cybertruck","year":2019,"prop":"P577"}
 ]

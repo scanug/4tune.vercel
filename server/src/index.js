@@ -1,8 +1,22 @@
+<<<<<<< Updated upstream
+=======
+<<<<<<< HEAD
+// Server di gioco 4Tune: HTTP per Deezer, mazzi dell'Anno e di Costle,
+// Anno del Giorno e health check; Socket.IO per le stanze (GTS sul namespace
+// "/", Indovina l'Anno su "/anno", Costle su "/prezzo"). Le stanze
+// vivono in memoria finché dura la partita (un redeploy le azzera); solo
+// l'Anno del Giorno e il profilo condiviso tra dispositivi salvano su Postgres.
+=======
+>>>>>>> Stashed changes
 // Server di gioco 4Tune: HTTP per Deezer, mazzi dell'Anno e di Quanto costa?,
 // Yeardle, Abisso e health check; Socket.IO per le stanze (GTS sul namespace
 // "/", Indovina l'Anno su "/anno", Quanto costa? su "/prezzo"). Le stanze
 // vivono in memoria finché dura la partita (un redeploy le azzera); Anno del
 // Giorno, Abisso, profilo e catalogo di Completa la barra salvano su Postgres.
+<<<<<<< Updated upstream
+=======
+>>>>>>> 377ac7010cda5d54a56d68788cd2c61d05620670
+>>>>>>> Stashed changes
 //
 // Variabili d'ambiente:
 //   PORT            porta di ascolto (Render e Railway la impostano da soli)

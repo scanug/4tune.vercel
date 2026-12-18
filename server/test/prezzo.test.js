@@ -23,7 +23,10 @@ function seeded(seed = 42) {
 
 function deck() {
   const cards = [];
-  const prices = { spesa: 1.2, tecnologia: 979, vita: 116, calcio: 222e6, affari: 44e9, cinema: 2.92e9, aste: 450.3e6 };
+  const prices = {
+    spesa: 1.2, tecnologia: 979, vita: 116, moda: 120, motori: 20_000,
+    casa: 100, svago: 60, calcio: 222e6, affari: 44e9, cinema: 2.92e9, aste: 450.3e6,
+  };
   for (const { id } of PREZZO_CATEGORIES) {
     for (let i = 0; i < 6; i++) {
       cards.push({ id: `${id}-${i}`, category: id, title: `${id} carta ${i}`, price: prices[id] * (i + 1), unit: 'EUR', note: 'Prezzo di prova, 2025', source: 'Test' });

@@ -4,7 +4,7 @@ import { PGlite } from '@electric-sql/pglite';
 import { ANNO_CATEGORIES } from '../src/games/anno.js';
 import { DAY_ONE, addDays, dayNumber, nextRomeMidnight, romeDay } from '../src/daily/time.js';
 import {
-  DAILY_TOTAL, MAX_SCORE, cardPoints, createDailyService, nameKey, resultEmoji, spreadCategories, streaks,
+  DAILY_TOTAL, MAX_SCORE, cardPoints, createDailyService, isDailyCardEligible, nameKey, resultEmoji, spreadCategories, streaks,
 } from '../src/daily/service.js';
 
 // ---------- calendario ----------
@@ -45,6 +45,22 @@ test('nameKey e punteggi', () => {
   assert.equal(resultEmoji({ distance: 0, base: 100 }), '🎯');
   assert.equal(resultEmoji({ distance: 3, base: 90 }), '🟩');
   assert.equal(resultEmoji({ distance: 60, base: 0 }), '🟥');
+});
+
+test('storia e scoperte prima del 1900: solo un giorno su tre', () => {
+  const ancient = { category: 'storia', year: 1642 };
+  const ancientInvention = { category: 'invenzioni', year: 1895 };
+  const modern = { category: 'storia', year: 1969 };
+  const media = { category: 'media', year: 1937 };
+  let ancientDays = 0;
+  for (let i = 0; i < 12; i++) {
+    const day = addDays('2026-10-01', i);
+    if (isDailyCardEligible(ancient, day)) ancientDays += 1;
+    assert.equal(isDailyCardEligible(ancient, day), isDailyCardEligible(ancientInvention, day));
+    assert.equal(isDailyCardEligible(modern, day), true);
+    assert.equal(isDailyCardEligible(media, day), true);
+  }
+  assert.equal(ancientDays, 4);
 });
 
 // ---------- servizio su Postgres in memoria ----------
@@ -97,7 +113,15 @@ test('spreadCategories: mai due carte della stessa categoria vicine', () => {
   }
 });
 
+<<<<<<< Updated upstream
 test('sfida: 10 categorie diverse, carte uguali per tutti e senza anno prima della risposta', async () => {
+=======
+<<<<<<< HEAD
+test('sfida: 10 carte, almeno una per categoria e due media, uguali per tutti e senza anno prima della risposta', async () => {
+=======
+test('sfida: 10 categorie diverse, carte uguali per tutti e senza anno prima della risposta', async () => {
+>>>>>>> 377ac7010cda5d54a56d68788cd2c61d05620670
+>>>>>>> Stashed changes
   const { service } = await setup();
   const a = await service.register('A');
   const b = await service.register('B');
@@ -116,8 +140,22 @@ test('sfida: 10 categorie diverse, carte uguali per tutti e senza anno prima del
     card = r.next;
   }
   assert.equal(review.length, DAILY_TOTAL);
+<<<<<<< Updated upstream
   assert.equal(new Set(review).size, DAILY_TOTAL);
   assert.ok(review.every((category) => ANNO_CATEGORIES.some((c) => c.id === category)));
+=======
+<<<<<<< HEAD
+  for (const { id } of ANNO_CATEGORIES) {
+    const n = review.filter((c) => c === id).length;
+    assert.ok(n >= 1 && n <= (id === 'media' ? 3 : 2), `${id}: ${n} carte`);
+  }
+  assert.ok(review.filter((c) => c === 'media').length >= 2);
+  for (let i = 1; i < review.length; i++) assert.notEqual(review[i], review[i - 1]);
+=======
+  assert.equal(new Set(review).size, DAILY_TOTAL);
+  assert.ok(review.every((category) => ANNO_CATEGORIES.some((c) => c.id === category)));
+>>>>>>> 377ac7010cda5d54a56d68788cd2c61d05620670
+>>>>>>> Stashed changes
 });
 
 test('risposte: ordine obbligato, niente doppioni, anno dentro l\'intervallo, punteggio sommato', async () => {

@@ -904,5 +904,25 @@
     "wiki": "Mille Miglia",
     "year": 1927,
     "prop": "P571"
-  }
+  },
+  {"title":"Il Chelsea vince la Champions ai rigori a Monaco","subtitle":"Drogba decide contro il Bayern","wiki":"Finale della UEFA Champions League 2011-2012","year":2012},
+  {"title":"Il Real Madrid vince la Decima nel derby di Madrid","subtitle":"Sergio Ramos pareggia al 93° contro l'Atlético","wiki":"Finale della UEFA Champions League 2013-2014","year":2014},
+  {"title":"Il Barcellona di Messi vince la Champions a Berlino","subtitle":"La Juventus battuta 3-1","wiki":"Finale della UEFA Champions League 2014-2015","year":2015},
+  {"title":"Il Real Madrid vince la terza Champions di fila","subtitle":"Bale segna in rovesciata contro il Liverpool","wiki":"Finale della UEFA Champions League 2017-2018","year":2018},
+  {"title":"Il Liverpool vince la Champions a Madrid","subtitle":"Salah e Origi battono il Tottenham","wiki":"Finale della UEFA Champions League 2018-2019","year":2019},
+  {"title":"Il Bayern vince la Champions a porte chiuse","subtitle":"Coman decide la finale contro il PSG","wiki":"Finale della UEFA Champions League 2019-2020","year":2020},
+  {"title":"Il Chelsea vince la Champions contro il Manchester City","subtitle":"Decide Havertz a Porto","wiki":"Finale della UEFA Champions League 2020-2021","year":2021},
+  {"title":"Il Real Madrid vince la Champions a Parigi","subtitle":"Courtois para tutto contro il Liverpool","wiki":"Finale della UEFA Champions League 2021-2022","year":2022},
+  {"title":"Il Manchester City vince la sua prima Champions","subtitle":"Rodri decide la finale contro l'Inter","wiki":"Finale della UEFA Champions League 2022-2023","year":2023},
+  {"title":"Il Real Madrid vince la quindicesima Champions","subtitle":"Carvajal e Vinícius battono il Borussia Dortmund","wiki":"Finale della UEFA Champions League 2023-2024","year":2024},
+  {"title":"I Cavaliers di LeBron rimontano i Warriors","subtitle":"NBA da 1-3 a 4-3, titolo per Cleveland","wiki":"NBA Playoffs 2016","year":2016},
+  {"title":"I Lakers di LeBron vincono il titolo nella bolla","subtitle":"NBA contro i Miami Heat","wiki":"NBA Playoffs 2020","year":2020,"prop":"P582"},
+  {"title":"I Warriors di Curry vincono di nuovo il titolo NBA","subtitle":"Battuti i Boston Celtics","wiki":"NBA Finals 2022","year":2022},
+  {"title":"I Denver Nuggets vincono il loro primo titolo NBA","subtitle":"Jokić guida la vittoria su Miami","wiki":"NBA Playoffs 2023","year":2023,"prop":"P582"},
+  {"title":"I Boston Celtics vincono il diciottesimo titolo NBA","subtitle":"Tatum e Brown battono Dallas","wiki":"NBA Playoffs 2024","year":2024,"prop":"P582"},
+  {"title":"I Chiefs di Mahomes vincono il Super Bowl LIV","subtitle":"Rimonta sui San Francisco 49ers","wiki":"Super Bowl LIV","year":2020},
+  {"title":"I Rams vincono il Super Bowl in casa","subtitle":"Battuti i Cincinnati Bengals","wiki":"Super Bowl LVI","year":2022},
+  {"title":"I Chiefs vincono il Super Bowl LVII","subtitle":"Mahomes batte i Philadelphia Eagles","wiki":"Super Bowl LVII","year":2023},
+  {"title":"I Chiefs vincono il Super Bowl ai supplementari","subtitle":"Secondo titolo di fila, battuti i 49ers","wiki":"Super Bowl LVIII","year":2024},
+  {"title":"L'Argentina di Messi vince la Copa América al Maracanã","subtitle":"Di María decide la finale contro il Brasile","wiki":"Copa América 2021","year":2021}
 ]

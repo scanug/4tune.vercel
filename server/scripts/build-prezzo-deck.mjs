@@ -1,4 +1,4 @@
-// Costruisce il mazzo di "Quanto costa?" (data/prezzo/cards.json) a partire
+// Costruisce il mazzo di Costle (data/prezzo/cards.json) a partire
 // dalle carte scritte a mano in data/prezzo/source/<categoria>.json.
 //
 // Al contrario degli anni, i prezzi non si possono verificare in automatico:

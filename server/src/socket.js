@@ -1,6 +1,6 @@
 // Layer Socket.IO: traduce gli eventi dei client in chiamate al RoomManager e
 // ritrasmette lo stato pubblico della stanza a chi ci sta dentro. Ogni gioco
-// ha il suo namespace (GTS su "/", Indovina l'Anno su "/anno", Quanto costa?
+// ha il suo namespace (GTS su "/", Indovina l'Anno su "/anno", Costle
 // su "/prezzo") con gli stessi eventi.
 //
 // Eventi client → server (tutti con ack `{ ok, ...}` oppure `{ ok:false, error }`):

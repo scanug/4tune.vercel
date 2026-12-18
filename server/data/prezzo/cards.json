@@ -20,6 +20,16 @@
     "source": "Listini online della grande distribuzione, 2025"
   },
   {
+    "id": "spesa-un-chilo-di-patate",
+    "category": "spesa",
+    "title": "Un chilo di patate",
+    "subtitle": "Patate comuni, al supermercato",
+    "price": 1.2,
+    "unit": "EUR",
+    "note": "Prezzo medio indicativo in Italia, 2025",
+    "source": "Listini online della grande distribuzione, 2025"
+  },
+  {
     "id": "spesa-un-caffe-espresso-al-bar",
     "category": "spesa",
     "title": "Un caffè espresso al bar",
@@ -48,6 +58,16 @@
     "unit": "EUR",
     "note": "Prezzo medio indicativo in Italia, 2025 (dato nazionale 2024: 1,40)",
     "source": "Osservatorio Nazionale Federconsumatori"
+  },
+  {
+    "id": "spesa-una-mozzarella-da-125-grammi",
+    "category": "spesa",
+    "title": "Una mozzarella da 125 grammi",
+    "subtitle": "Confezione singola, al supermercato",
+    "price": 1.5,
+    "unit": "EUR",
+    "note": "Prezzo medio indicativo in Italia, 2025",
+    "source": "Listini online della grande distribuzione, 2025"
   },
   {
     "id": "spesa-un-cappuccino-al-bar",
@@ -100,11 +120,71 @@
     "source": "Listini online della grande distribuzione, 2025"
   },
   {
+    "id": "spesa-una-confezione-di-detersivo-per-piatti",
+    "category": "spesa",
+    "title": "Una confezione di detersivo per piatti",
+    "subtitle": "Flacone da 500 ml, marca nota",
+    "price": 2.2,
+    "unit": "EUR",
+    "note": "Prezzo medio indicativo in Italia, 2025",
+    "source": "Listini online della grande distribuzione, 2025"
+  },
+  {
+    "id": "spesa-un-chilo-di-pomodori",
+    "category": "spesa",
+    "title": "Un chilo di pomodori",
+    "subtitle": "Pomodori da insalata, al supermercato",
+    "price": 2.5,
+    "unit": "EUR",
+    "note": "Prezzo medio indicativo in Italia, 2025, con variazioni stagionali",
+    "source": "Listini online della grande distribuzione, 2025"
+  },
+  {
     "id": "spesa-una-confezione-da-sei-uova",
     "category": "spesa",
     "title": "Una confezione da sei uova",
     "subtitle": "Da galline allevate a terra, al supermercato",
     "price": 2.5,
+    "unit": "EUR",
+    "note": "Prezzo medio indicativo in Italia, 2025",
+    "source": "Listini online della grande distribuzione, 2025"
+  },
+  {
+    "id": "spesa-una-confezione-di-biscotti",
+    "category": "spesa",
+    "title": "Una confezione di biscotti",
+    "subtitle": "Frollini da 350 grammi, marca nota",
+    "price": 2.5,
+    "unit": "EUR",
+    "note": "Prezzo medio indicativo in Italia, 2025",
+    "source": "Listini online della grande distribuzione, 2025"
+  },
+  {
+    "id": "spesa-una-confezione-di-carta-igienica",
+    "category": "spesa",
+    "title": "Una confezione di carta igienica",
+    "subtitle": "Quattro rotoli, due veli",
+    "price": 2.5,
+    "unit": "EUR",
+    "note": "Prezzo medio indicativo in Italia, 2025",
+    "source": "Listini online della grande distribuzione, 2025"
+  },
+  {
+    "id": "spesa-un-dentifricio-da-75-ml",
+    "category": "spesa",
+    "title": "Un dentifricio da 75 ml",
+    "subtitle": "Marca nota, senza offerte",
+    "price": 2.8,
+    "unit": "EUR",
+    "note": "Prezzo medio indicativo in Italia, 2025",
+    "source": "Listini online della grande distribuzione, 2025"
+  },
+  {
+    "id": "spesa-un-sacchetto-di-riso-da-un-chilo",
+    "category": "spesa",
+    "title": "Un sacchetto di riso da un chilo",
+    "subtitle": "Riso per risotti di marca",
+    "price": 2.8,
     "unit": "EUR",
     "note": "Prezzo medio indicativo in Italia, 2025",
     "source": "Listini online della grande distribuzione, 2025"
@@ -120,6 +200,36 @@
     "source": "Listini delle gelaterie, 2025"
   },
   {
+    "id": "spesa-un-etto-di-prosciutto-crudo-al-banco",
+    "category": "spesa",
+    "title": "Un etto di prosciutto crudo al banco",
+    "subtitle": "Prosciutto stagionato di fascia media",
+    "price": 3.5,
+    "unit": "EUR",
+    "note": "Prezzo medio indicativo in Italia, 2025",
+    "source": "Listini online della grande distribuzione, 2025"
+  },
+  {
+    "id": "spesa-una-pizza-margherita-surgelata",
+    "category": "spesa",
+    "title": "Una pizza margherita surgelata",
+    "subtitle": "Pizza singola, al supermercato",
+    "price": 3.5,
+    "unit": "EUR",
+    "note": "Prezzo medio indicativo in Italia, 2025",
+    "source": "Listini online della grande distribuzione, 2025"
+  },
+  {
+    "id": "spesa-uno-shampoo-da-250-ml",
+    "category": "spesa",
+    "title": "Uno shampoo da 250 ml",
+    "subtitle": "Marca da supermercato, fascia media",
+    "price": 3.5,
+    "unit": "EUR",
+    "note": "Prezzo medio indicativo in Italia, 2025",
+    "source": "Listini online della grande distribuzione, 2025"
+  },
+  {
     "id": "spesa-un-chilo-di-pane-dal-fornaio",
     "category": "spesa",
     "title": "Un chilo di pane dal fornaio",
@@ -128,6 +238,16 @@
     "unit": "EUR",
     "note": "Prezzo medio indicativo in Italia, 2025: si va da circa 3 a Napoli a oltre 5 a Milano",
     "source": "Osservatorio prezzi MIMIT; Altroconsumo"
+  },
+  {
+    "id": "spesa-una-vaschetta-di-gelato-da-mezzo-chilo",
+    "category": "spesa",
+    "title": "Una vaschetta di gelato da mezzo chilo",
+    "subtitle": "Gusto crema, marca industriale",
+    "price": 4,
+    "unit": "EUR",
+    "note": "Prezzo medio indicativo in Italia, 2025",
+    "source": "Listini online della grande distribuzione, 2025"
   },
   {
     "id": "spesa-un-pacchetto-di-caffe-macinato-da-250-grammi",
@@ -180,6 +300,16 @@
     "source": "Listini online della grande distribuzione, 2025"
   },
   {
+    "id": "spesa-un-pollo-intero-da-un-chilo",
+    "category": "spesa",
+    "title": "Un pollo intero da un chilo",
+    "subtitle": "Al banco del supermercato",
+    "price": 7,
+    "unit": "EUR",
+    "note": "Prezzo medio indicativo in Italia, 2025",
+    "source": "Listini online della grande distribuzione, 2025"
+  },
+  {
     "id": "spesa-una-bottiglia-di-prosecco-doc",
     "category": "spesa",
     "title": "Una bottiglia di Prosecco DOC",
@@ -198,6 +328,16 @@
     "unit": "EUR",
     "note": "Prezzo medio indicativo in Italia, 2025: la fascia più comune è tra 5 e 8",
     "source": "Osservatorio Pizza 2025; Altroconsumo"
+  },
+  {
+    "id": "spesa-un-trancio-di-salmone-da-300-grammi",
+    "category": "spesa",
+    "title": "Un trancio di salmone da 300 grammi",
+    "subtitle": "Salmone fresco al banco",
+    "price": 8,
+    "unit": "EUR",
+    "note": "Prezzo medio indicativo in Italia, 2025",
+    "source": "Listini online della grande distribuzione, 2025"
   },
   {
     "id": "spesa-un-litro-di-olio-extravergine-d-oliva",
@@ -280,6 +420,16 @@
     "source": "Multiplayer.it, 'Xbox Series X e Series S: preorder e prezzi confermati in Italia da Microsoft', settembre 2020"
   },
   {
+    "id": "tecnologia-samsung-galaxy-watch6",
+    "category": "tecnologia",
+    "title": "Samsung Galaxy Watch6",
+    "subtitle": "Cassa da 40 mm, modello Bluetooth",
+    "price": 319,
+    "unit": "EUR",
+    "note": "Prezzo consigliato al lancio in Italia, luglio 2023",
+    "source": "Samsung Newsroom Italia, luglio 2023"
+  },
+  {
     "id": "tecnologia-meta-quest-3s",
     "category": "tecnologia",
     "title": "Meta Quest 3S",
@@ -290,6 +440,36 @@
     "source": "Punto Informatico, 'Meta Quest 3S: specifiche complete e prezzi in Italia', settembre 2024"
   },
   {
+    "id": "tecnologia-nintendo-switch",
+    "category": "tecnologia",
+    "title": "Nintendo Switch",
+    "subtitle": "Modello originale con base e Joy-Con",
+    "price": 329.99,
+    "unit": "EUR",
+    "note": "Prezzo consigliato al lancio in Europa, marzo 2017",
+    "source": "Nintendo Italia, lancio Switch 2017"
+  },
+  {
+    "id": "tecnologia-nintendo-switch-oled",
+    "category": "tecnologia",
+    "title": "Nintendo Switch OLED",
+    "subtitle": "Modello con schermo OLED e base",
+    "price": 349.99,
+    "unit": "EUR",
+    "note": "Prezzo consigliato al lancio in Italia, ottobre 2021",
+    "source": "Nintendo Italia, settembre 2021"
+  },
+  {
+    "id": "tecnologia-playstation-4",
+    "category": "tecnologia",
+    "title": "PlayStation 4",
+    "subtitle": "Modello originale da 500 GB",
+    "price": 399,
+    "unit": "EUR",
+    "note": "Prezzo consigliato al lancio in Europa, novembre 2013",
+    "source": "Sony Computer Entertainment Europe, 2013"
+  },
+  {
     "id": "tecnologia-playstation-5-digital-edition",
     "category": "tecnologia",
     "title": "PlayStation 5 Digital Edition",
@@ -298,6 +478,26 @@
     "unit": "EUR",
     "note": "Prezzo consigliato da Sony al lancio in Italia, 19 novembre 2020",
     "source": "Sky TG24, 'PlayStation 5, annunciati prezzo e data di uscita', 17 settembre 2020"
+  },
+  {
+    "id": "tecnologia-sony-wh-1000xm5",
+    "category": "tecnologia",
+    "title": "Sony WH-1000XM5",
+    "subtitle": "Cuffie wireless con riduzione del rumore",
+    "price": 419,
+    "unit": "EUR",
+    "note": "Prezzo consigliato al lancio in Italia, maggio 2022",
+    "source": "Sony Italia, maggio 2022"
+  },
+  {
+    "id": "tecnologia-gopro-hero12-black",
+    "category": "tecnologia",
+    "title": "GoPro Hero12 Black",
+    "subtitle": "Solo action cam, accessori standard",
+    "price": 449.99,
+    "unit": "EUR",
+    "note": "Prezzo consigliato al lancio in Europa, settembre 2023",
+    "source": "GoPro, presentazione Hero12 Black, 2023"
   },
   {
     "id": "tecnologia-apple-watch-series-11",
@@ -350,6 +550,26 @@
     "source": "Sky TG24, 'PlayStation 5, annunciati prezzo e data di uscita', 17 settembre 2020"
   },
   {
+    "id": "tecnologia-xbox-series-x",
+    "category": "tecnologia",
+    "title": "Xbox Series X",
+    "subtitle": "Modello originale da 1 TB",
+    "price": 499.99,
+    "unit": "EUR",
+    "note": "Prezzo consigliato al lancio in Italia, novembre 2020",
+    "source": "Microsoft Italia, settembre 2020"
+  },
+  {
+    "id": "tecnologia-meta-quest-3",
+    "category": "tecnologia",
+    "title": "Meta Quest 3",
+    "subtitle": "Visore per realtà mista da 128 GB",
+    "price": 549.99,
+    "unit": "EUR",
+    "note": "Prezzo consigliato al lancio in Italia, ottobre 2023",
+    "source": "Meta Store Italia, 2023"
+  },
+  {
     "id": "tecnologia-steam-deck-oled",
     "category": "tecnologia",
     "title": "Steam Deck OLED",
@@ -360,6 +580,16 @@
     "source": "Multiplayer.it, novembre 2023; Gematsu, maggio 2026"
   },
   {
+    "id": "tecnologia-airpods-max",
+    "category": "tecnologia",
+    "title": "AirPods Max",
+    "subtitle": "Cuffie over-ear, prima generazione",
+    "price": 579,
+    "unit": "EUR",
+    "note": "Prezzo di listino al lancio in Italia, dicembre 2020",
+    "source": "Apple Newsroom Italia, dicembre 2020"
+  },
+  {
     "id": "tecnologia-apple-i-negli-usa",
     "category": "tecnologia",
     "title": "Apple I, negli USA",
@@ -368,6 +598,36 @@
     "unit": "USD",
     "note": "Prezzo di vendita negli USA nel 1976 (scheda madre assemblata, senza case, tastiera né monitor)",
     "source": "Computer History Museum"
+  },
+  {
+    "id": "tecnologia-ipad-air-con-chip-m2",
+    "category": "tecnologia",
+    "title": "iPad Air con chip M2",
+    "subtitle": "Modello da 11 pollici e 128 GB, Wi-Fi",
+    "price": 719,
+    "unit": "EUR",
+    "note": "Prezzo di listino al lancio in Italia, maggio 2024",
+    "source": "Apple Newsroom Italia, maggio 2024"
+  },
+  {
+    "id": "tecnologia-dji-mini-4-pro",
+    "category": "tecnologia",
+    "title": "DJI Mini 4 Pro",
+    "subtitle": "Drone con radiocomando RC-N2",
+    "price": 799,
+    "unit": "EUR",
+    "note": "Prezzo consigliato al lancio in Europa, settembre 2023",
+    "source": "DJI Store Europa, 2023"
+  },
+  {
+    "id": "tecnologia-google-pixel-8",
+    "category": "tecnologia",
+    "title": "Google Pixel 8",
+    "subtitle": "Versione da 128 GB",
+    "price": 799,
+    "unit": "EUR",
+    "note": "Prezzo di listino al lancio in Italia, ottobre 2023",
+    "source": "Google Store Italia, ottobre 2023"
   },
   {
     "id": "tecnologia-playstation-5-pro",
@@ -410,6 +670,16 @@
     "source": "Smartworld, 'I prezzi italiani dei nuovi iPhone 17 e iPhone Air', settembre 2025; Money.it"
   },
   {
+    "id": "tecnologia-iphone-15",
+    "category": "tecnologia",
+    "title": "iPhone 15",
+    "subtitle": "Versione da 128 GB",
+    "price": 1029,
+    "unit": "EUR",
+    "note": "Prezzo di listino al lancio in Italia, settembre 2023",
+    "source": "Apple Store Italia e stampa specializzata, settembre 2023"
+  },
+  {
     "id": "tecnologia-supporto-pro-stand-di-apple",
     "category": "tecnologia",
     "title": "Supporto Pro Stand di Apple",
@@ -418,6 +688,16 @@
     "unit": "EUR",
     "note": "Prezzo di listino in Italia, dicembre 2019: il monitor era venduto senza supporto",
     "source": "Punto Informatico, 'Il nuovo Mac Pro è in vendita', dicembre 2019"
+  },
+  {
+    "id": "tecnologia-iphone-15-pro",
+    "category": "tecnologia",
+    "title": "iPhone 15 Pro",
+    "subtitle": "Versione da 128 GB",
+    "price": 1239,
+    "unit": "EUR",
+    "note": "Prezzo di listino al lancio in Italia, settembre 2023",
+    "source": "Apple Store Italia e stampa specializzata, settembre 2023"
   },
   {
     "id": "tecnologia-iphone-air",
@@ -448,6 +728,16 @@
     "unit": "EUR",
     "note": "Prezzo di listino al lancio in Italia, settembre 2024",
     "source": "Apple Store Italia; Smartworld, settembre 2024"
+  },
+  {
+    "id": "tecnologia-samsung-galaxy-s24-ultra",
+    "category": "tecnologia",
+    "title": "Samsung Galaxy S24 Ultra",
+    "subtitle": "Versione da 256 GB",
+    "price": 1499,
+    "unit": "EUR",
+    "note": "Prezzo consigliato al lancio in Italia, gennaio 2024",
+    "source": "Samsung Newsroom Italia, gennaio 2024"
   },
   {
     "id": "tecnologia-samsung-galaxy-s25-ultra",
@@ -508,6 +798,16 @@
     "unit": "EUR",
     "note": "Prezzo di listino in Italia della configurazione base, dicembre 2019; al massimo si superavano i 62.000 €",
     "source": "Punto Informatico, 'Il nuovo Mac Pro è in vendita', dicembre 2019"
+  },
+  {
+    "id": "vita-un-chilowattora-di-energia-elettrica",
+    "category": "vita",
+    "title": "Un chilowattora di energia elettrica",
+    "subtitle": "Solo materia energia, mercato tutelato",
+    "price": 0.13,
+    "unit": "EUR",
+    "note": "Prezzo medio indicativo della sola quota energia in Italia nel 2025; la bolletta comprende anche altre componenti",
+    "source": "ARERA, condizioni economiche del servizio di maggiore tutela, 2025"
   },
   {
     "id": "vita-francobollo-per-una-lettera-ordinaria",
@@ -590,6 +890,16 @@
     "source": "ATAC, pagina 'Biglietti' (atac.roma.it), consultata a ottobre 2026"
   },
   {
+    "id": "vita-piano-mobile-con-150-gb",
+    "category": "vita",
+    "title": "Piano mobile con 150 GB",
+    "subtitle": "Abbonamento mensile, chiamate incluse",
+    "price": 9.99,
+    "unit": "EUR",
+    "note": "Prezzo mensile indicativo in Italia nel 2025 per un'offerta mobile consumer",
+    "source": "Listini dei principali operatori mobili italiani, 2025"
+  },
+  {
     "id": "vita-spotify-premium-individual",
     "category": "vita",
     "title": "Spotify Premium Individual",
@@ -600,6 +910,16 @@
     "source": "Spotify Italia (spotify.com/it)"
   },
   {
+    "id": "vita-ticket-per-visita-medica-di-base",
+    "category": "vita",
+    "title": "Ticket per visita medica di base",
+    "subtitle": "Prestazione specialistica del Servizio sanitario",
+    "price": 15,
+    "unit": "EUR",
+    "note": "Ticket massimo nazionale indicativo per una visita specialistica, vigente nel 2025; esenzioni e regole regionali possono cambiare l'importo",
+    "source": "Normativa sul ticket sanitario e tariffari regionali, 2025"
+  },
+  {
     "id": "vita-disney-premium",
     "category": "vita",
     "title": "Disney+ Premium",
@@ -608,6 +928,16 @@
     "unit": "EUR",
     "note": "Prezzo mensile in Italia dal 25 novembre 2025 (prima 13,99 €)",
     "source": "Smartworld, 'Disney+ aumenta i prezzi in Italia', 2025"
+  },
+  {
+    "id": "vita-esame-pratico-della-patente-b",
+    "category": "vita",
+    "title": "Esame pratico della patente B",
+    "subtitle": "Solo il diritto per il verbale di esame",
+    "price": 16,
+    "unit": "EUR",
+    "note": "Importo del diritto per l'esame di guida in Italia, in vigore nel 2025; esclusi bollettini, scuola guida ed esame di teoria",
+    "source": "Ministero delle Infrastrutture e dei Trasporti, tariffe patente B"
   },
   {
     "id": "vita-marca-da-bollo-per-istanze-e-certificati",
@@ -660,6 +990,16 @@
     "source": "Musei Vaticani, 'Nuove tariffe per il 2024' (museivaticani.va)"
   },
   {
+    "id": "vita-taglio-di-capelli-da-uomo",
+    "category": "vita",
+    "title": "Taglio di capelli da uomo",
+    "subtitle": "Barbiere, senza altri trattamenti",
+    "price": 20,
+    "unit": "EUR",
+    "note": "Prezzo medio indicativo in Italia nel 2025",
+    "source": "Listini di barbieri italiani, 2025"
+  },
+  {
     "id": "vita-galleria-degli-uffizi",
     "category": "vita",
     "title": "Galleria degli Uffizi",
@@ -668,6 +1008,36 @@
     "unit": "EUR",
     "note": "Tariffa 2026, alta stagione (1° marzo - 30 novembre); comprato nei giorni precedenti costa 29 €",
     "source": "Gallerie degli Uffizi, pagina 'Biglietti' (uffizi.it)"
+  },
+  {
+    "id": "vita-fibra-ottica-per-casa",
+    "category": "vita",
+    "title": "Fibra ottica per casa",
+    "subtitle": "Abbonamento mensile, senza telefono fisso",
+    "price": 27.9,
+    "unit": "EUR",
+    "note": "Prezzo mensile medio indicativo in Italia nel 2025 per un'offerta FTTH",
+    "source": "Listini dei principali operatori italiani, 2025"
+  },
+  {
+    "id": "vita-abbonamento-mensile-atac-a-roma",
+    "category": "vita",
+    "title": "Abbonamento mensile ATAC a Roma",
+    "subtitle": "Ordinario urbano Metrebus Roma",
+    "price": 35,
+    "unit": "EUR",
+    "note": "Tariffa mensile ordinaria in vigore nel 2025",
+    "source": "ATAC Roma, abbonamenti Metrebus 2025"
+  },
+  {
+    "id": "vita-abbonamento-mensile-atm-a-milano",
+    "category": "vita",
+    "title": "Abbonamento mensile ATM a Milano",
+    "subtitle": "Ordinario urbano Mi1-Mi3",
+    "price": 39,
+    "unit": "EUR",
+    "note": "Tariffa mensile ordinaria in vigore nel 2025",
+    "source": "ATM Milano, abbonamenti 2025"
   },
   {
     "id": "vita-esta-per-entrare-negli-stati-uniti",
@@ -700,6 +1070,16 @@
     "source": "Codice della Strada, art. 142"
   },
   {
+    "id": "vita-taglio-e-piega-da-donna",
+    "category": "vita",
+    "title": "Taglio e piega da donna",
+    "subtitle": "Parrucchiere, capelli di lunghezza media",
+    "price": 45,
+    "unit": "EUR",
+    "note": "Prezzo medio indicativo in Italia nel 2025",
+    "source": "Listini di parrucchieri italiani, 2025"
+  },
+  {
     "id": "vita-amazon-prime",
     "category": "vita",
     "title": "Amazon Prime",
@@ -710,6 +1090,26 @@
     "source": "Amazon.it"
   },
   {
+    "id": "vita-toelettatura-per-un-cane-di-taglia-media",
+    "category": "vita",
+    "title": "Toelettatura per un cane di taglia media",
+    "subtitle": "Bagno e taglio, senza trattamenti extra",
+    "price": 50,
+    "unit": "EUR",
+    "note": "Prezzo medio indicativo in Italia nel 2025",
+    "source": "Listini dei centri di toelettatura italiani, 2025"
+  },
+  {
+    "id": "vita-un-pieno-di-benzina-a-un-utilitaria",
+    "category": "vita",
+    "title": "Un pieno di benzina a un'utilitaria",
+    "subtitle": "Serbatoio da 45 litri, self service",
+    "price": 78,
+    "unit": "EUR",
+    "note": "Importo indicativo in Italia nel 2025 con benzina a circa 1,73 al litro",
+    "source": "Prezzi medi MASE 2025 e capienza tipica di un'utilitaria"
+  },
+  {
     "id": "vita-multa-per-mancato-uso-della-cintura",
     "category": "vita",
     "title": "Multa per mancato uso della cintura",
@@ -718,6 +1118,16 @@
     "unit": "EUR",
     "note": "Importo minimo della sanzione (art. 172 del Codice della Strada, da 83 a 332 €) più 5 punti di patente, invariato nel 2026",
     "source": "Codice della Strada, art. 172"
+  },
+  {
+    "id": "vita-biglietto-frecciarossa-roma-milano",
+    "category": "vita",
+    "title": "Biglietto Frecciarossa Roma-Milano",
+    "subtitle": "Seconda classe, tariffa Base",
+    "price": 86,
+    "unit": "EUR",
+    "note": "Prezzo indicativo per tratta e tariffa Base nel 2025; il prezzo varia per treno e disponibilità",
+    "source": "Trenitalia, listino Frecciarossa Roma-Milano 2025"
   },
   {
     "id": "vita-canone-rai",
@@ -738,6 +1148,16 @@
     "unit": "EUR",
     "note": "Tariffa ufficiale del Comune di Venezia, in vigore da fine 2023 e valida nel 2026 (dopo le 19 sono 110 € per 35 minuti)",
     "source": "Comune di Venezia, delibera sulle tariffe della gondola (2023)"
+  },
+  {
+    "id": "vita-pulizia-dei-denti-dal-dentista",
+    "category": "vita",
+    "title": "Pulizia dei denti dal dentista",
+    "subtitle": "Igiene professionale, studio privato",
+    "price": 90,
+    "unit": "EUR",
+    "note": "Prezzo medio indicativo in Italia nel 2025",
+    "source": "Listini indicativi degli studi odontoiatrici italiani, 2025"
   },
   {
     "id": "vita-passaporto-ordinario",
@@ -780,6 +1200,1016 @@
     "source": "Legge 177/2024 (nuovo Codice della Strada)"
   },
   {
+    "id": "vita-assicurazione-rca-auto-per-un-anno",
+    "category": "vita",
+    "title": "Assicurazione RCA auto per un anno",
+    "subtitle": "Premio medio nazionale",
+    "price": 390,
+    "unit": "EUR",
+    "note": "Premio medio indicativo in Italia nel 2024, con forti differenze per profilo e provincia",
+    "source": "IVASS, bollettino IPER sui prezzi effettivi RCA, 2024"
+  },
+  {
+    "id": "moda-zaino-nike-brasilia",
+    "category": "moda",
+    "title": "Zaino Nike Brasilia",
+    "subtitle": "Modello medio da 24 litri",
+    "price": 34.99,
+    "unit": "EUR",
+    "note": "Prezzo consigliato sul Nike Store Italia nel 2024",
+    "source": "Nike Store Italia, scheda Brasilia"
+  },
+  {
+    "id": "moda-cintura-in-pelle-levi-s",
+    "category": "moda",
+    "title": "Cintura in pelle Levi's",
+    "subtitle": "Modello con fibbia metallica",
+    "price": 35,
+    "unit": "EUR",
+    "note": "Prezzo consigliato sul negozio Levi's Italia nel 2024",
+    "source": "Levi's Italia, cinture in pelle"
+  },
+  {
+    "id": "moda-crocs-classic-clog",
+    "category": "moda",
+    "title": "Crocs Classic Clog",
+    "subtitle": "Il sabot classico con fori",
+    "price": 49.99,
+    "unit": "EUR",
+    "note": "Prezzo consigliato sul negozio Crocs Italia nel 2024",
+    "source": "Crocs Italia, scheda Classic Clog"
+  },
+  {
+    "id": "moda-eastpak-padded-pak-r",
+    "category": "moda",
+    "title": "Eastpak Padded Pak'r",
+    "subtitle": "Zaino classico da 24 litri",
+    "price": 55,
+    "unit": "EUR",
+    "note": "Prezzo consigliato sul negozio Eastpak Italia nel 2024",
+    "source": "Eastpak Italia, scheda Padded Pak'r"
+  },
+  {
+    "id": "moda-converse-chuck-taylor-all-star",
+    "category": "moda",
+    "title": "Converse Chuck Taylor All Star",
+    "subtitle": "Modello alto in tela",
+    "price": 75,
+    "unit": "EUR",
+    "note": "Prezzo consigliato sul negozio Converse Italia nel 2024",
+    "source": "Converse Italia, scheda Chuck Taylor All Star"
+  },
+  {
+    "id": "moda-uniqlo-ultra-light-down",
+    "category": "moda",
+    "title": "Uniqlo Ultra Light Down",
+    "subtitle": "Piumino leggero da uomo",
+    "price": 79.9,
+    "unit": "EUR",
+    "note": "Prezzo di listino sul negozio Uniqlo Italia nel 2024",
+    "source": "Uniqlo Italia, scheda Ultra Light Down"
+  },
+  {
+    "id": "moda-vans-old-skool",
+    "category": "moda",
+    "title": "Vans Old Skool",
+    "subtitle": "Sneaker classica con banda laterale",
+    "price": 85,
+    "unit": "EUR",
+    "note": "Prezzo consigliato sul negozio Vans Italia nel 2024",
+    "source": "Vans Italia, scheda Old Skool"
+  },
+  {
+    "id": "moda-converse-chuck-70",
+    "category": "moda",
+    "title": "Converse Chuck 70",
+    "subtitle": "Modello alto in tela premium",
+    "price": 95,
+    "unit": "EUR",
+    "note": "Prezzo consigliato sul negozio Converse Italia nel 2024",
+    "source": "Converse Italia, scheda Chuck 70"
+  },
+  {
+    "id": "moda-birkenstock-arizona",
+    "category": "moda",
+    "title": "Birkenstock Arizona",
+    "subtitle": "Sandalo in pelle nabuk, plantare classico",
+    "price": 100,
+    "unit": "EUR",
+    "note": "Prezzo consigliato sul negozio Birkenstock Italia nel 2024",
+    "source": "Birkenstock Italia, scheda Arizona"
+  },
+  {
+    "id": "moda-adidas-samba-og",
+    "category": "moda",
+    "title": "Adidas Samba OG",
+    "subtitle": "Sneaker unisex",
+    "price": 110,
+    "unit": "EUR",
+    "note": "Prezzo consigliato sul negozio Adidas Italia nel 2024",
+    "source": "Adidas Italia, scheda Samba OG"
+  },
+  {
+    "id": "moda-adidas-stan-smith",
+    "category": "moda",
+    "title": "Adidas Stan Smith",
+    "subtitle": "Sneaker unisex classica",
+    "price": 110,
+    "unit": "EUR",
+    "note": "Prezzo consigliato sul negozio Adidas Italia nel 2024",
+    "source": "Adidas Italia, scheda Stan Smith"
+  },
+  {
+    "id": "moda-adidas-superstar",
+    "category": "moda",
+    "title": "Adidas Superstar",
+    "subtitle": "Sneaker unisex con punta a conchiglia",
+    "price": 110,
+    "unit": "EUR",
+    "note": "Prezzo consigliato sul negozio Adidas Italia nel 2024",
+    "source": "Adidas Italia, scheda Superstar"
+  },
+  {
+    "id": "moda-fjallraven-kanken",
+    "category": "moda",
+    "title": "Fjällräven Kånken",
+    "subtitle": "Zaino classico da 16 litri",
+    "price": 110,
+    "unit": "EUR",
+    "note": "Prezzo consigliato sul negozio Fjällräven nel 2024",
+    "source": "Fjällräven, scheda Kånken"
+  },
+  {
+    "id": "moda-new-balance-530",
+    "category": "moda",
+    "title": "New Balance 530",
+    "subtitle": "Sneaker unisex",
+    "price": 110,
+    "unit": "EUR",
+    "note": "Prezzo consigliato sul negozio New Balance Italia nel 2024",
+    "source": "New Balance Italia, scheda 530"
+  },
+  {
+    "id": "moda-new-balance-574",
+    "category": "moda",
+    "title": "New Balance 574",
+    "subtitle": "Sneaker unisex",
+    "price": 110,
+    "unit": "EUR",
+    "note": "Prezzo consigliato sul negozio New Balance Italia nel 2024",
+    "source": "New Balance Italia, scheda 574"
+  },
+  {
+    "id": "moda-nike-air-force-1-07",
+    "category": "moda",
+    "title": "Nike Air Force 1 '07",
+    "subtitle": "Sneaker unisex, colorazione bianca",
+    "price": 119.99,
+    "unit": "EUR",
+    "note": "Prezzo consigliato sul Nike Store Italia nel 2024",
+    "source": "Nike Store Italia, scheda Air Force 1 '07"
+  },
+  {
+    "id": "moda-levi-s-501-90s",
+    "category": "moda",
+    "title": "Levi's 501 '90s",
+    "subtitle": "Jeans da donna a gamba dritta",
+    "price": 120,
+    "unit": "EUR",
+    "note": "Prezzo consigliato sul negozio Levi's Italia nel 2024",
+    "source": "Levi's Italia, scheda 501 '90s"
+  },
+  {
+    "id": "moda-levi-s-501-original",
+    "category": "moda",
+    "title": "Levi's 501 Original",
+    "subtitle": "Jeans da uomo con bottoni",
+    "price": 120,
+    "unit": "EUR",
+    "note": "Prezzo consigliato sul negozio Levi's Italia nel 2024",
+    "source": "Levi's Italia, scheda 501 Original"
+  },
+  {
+    "id": "moda-nike-air-jordan-1-mid",
+    "category": "moda",
+    "title": "Nike Air Jordan 1 Mid",
+    "subtitle": "Sneaker unisex",
+    "price": 129.99,
+    "unit": "EUR",
+    "note": "Prezzo consigliato sul Nike Store Italia nel 2024",
+    "source": "Nike Store Italia, scheda Air Jordan 1 Mid"
+  },
+  {
+    "id": "moda-occhiali-ray-ban-wayfarer-classic",
+    "category": "moda",
+    "title": "Occhiali Ray-Ban Wayfarer Classic",
+    "subtitle": "Montatura nera, lenti verdi classiche",
+    "price": 161,
+    "unit": "EUR",
+    "note": "Prezzo consigliato sul negozio Ray-Ban Italia nel 2024",
+    "source": "Ray-Ban Italia, scheda Original Wayfarer Classic"
+  },
+  {
+    "id": "moda-occhiali-ray-ban-aviator-classic",
+    "category": "moda",
+    "title": "Occhiali Ray-Ban Aviator Classic",
+    "subtitle": "Montatura dorata, lenti verdi classiche",
+    "price": 171,
+    "unit": "EUR",
+    "note": "Prezzo consigliato sul negozio Ray-Ban Italia nel 2024",
+    "source": "Ray-Ban Italia, scheda Aviator Classic"
+  },
+  {
+    "id": "moda-dr-martens-1460-smooth",
+    "category": "moda",
+    "title": "Dr. Martens 1460 Smooth",
+    "subtitle": "Anfibio unisex a otto occhielli",
+    "price": 199,
+    "unit": "EUR",
+    "note": "Prezzo consigliato sul negozio Dr. Martens Italia nel 2024",
+    "source": "Dr. Martens Italia, scheda 1460 Smooth"
+  },
+  {
+    "id": "moda-timberland-6-inch-premium",
+    "category": "moda",
+    "title": "Timberland 6-Inch Premium",
+    "subtitle": "Stivale impermeabile in nabuk giallo",
+    "price": 240,
+    "unit": "EUR",
+    "note": "Prezzo consigliato sul negozio Timberland Italia nel 2024",
+    "source": "Timberland Italia, scheda 6-Inch Premium"
+  },
+  {
+    "id": "moda-patagonia-classic-retro-x",
+    "category": "moda",
+    "title": "Patagonia Classic Retro-X",
+    "subtitle": "Giacca in pile con zip",
+    "price": 260,
+    "unit": "EUR",
+    "note": "Prezzo consigliato sul negozio Patagonia Europa nel 2024",
+    "source": "Patagonia Europa, scheda Classic Retro-X"
+  },
+  {
+    "id": "moda-the-north-face-nuptse-1996",
+    "category": "moda",
+    "title": "The North Face Nuptse 1996",
+    "subtitle": "Piumino ripiegabile unisex",
+    "price": 350,
+    "unit": "EUR",
+    "note": "Prezzo consigliato sul negozio The North Face Italia nel 2024",
+    "source": "The North Face Italia, scheda Retro Nuptse 1996"
+  },
+  {
+    "id": "motori-tagliando-auto-con-olio-e-filtri",
+    "category": "motori",
+    "title": "Tagliando auto con olio e filtri",
+    "subtitle": "Utilitaria, officina indipendente",
+    "price": 180,
+    "unit": "EUR",
+    "note": "Prezzo medio indicativo in Italia nel 2024, ricambi e manodopera inclusi",
+    "source": "Preventivi e tariffe di officine indipendenti, 2024"
+  },
+  {
+    "id": "motori-casco-agv-k1-s",
+    "category": "motori",
+    "title": "Casco AGV K1 S",
+    "subtitle": "Casco integrale, grafica tinta unita",
+    "price": 199,
+    "unit": "EUR",
+    "note": "Prezzo consigliato in Italia nel 2024",
+    "source": "Listino AGV 2024"
+  },
+  {
+    "id": "motori-set-di-quattro-pneumatici-estivi",
+    "category": "motori",
+    "title": "Set di quattro pneumatici estivi",
+    "subtitle": "Misura comune 205/55 R16, fascia media",
+    "price": 400,
+    "unit": "EUR",
+    "note": "Prezzo indicativo in Italia nel 2024 per quattro gomme, montaggio escluso",
+    "source": "Listini di produttori e rivenditori di pneumatici, 2024"
+  },
+  {
+    "id": "motori-piaggio-liberty-125",
+    "category": "motori",
+    "title": "Piaggio Liberty 125",
+    "subtitle": "Scooter con ruote alte",
+    "price": 2899,
+    "unit": "EUR",
+    "note": "Prezzo consigliato Franco Concessionario in Italia nel 2024",
+    "source": "Listino Piaggio Italia 2024"
+  },
+  {
+    "id": "motori-honda-sh125i",
+    "category": "motori",
+    "title": "Honda SH125i",
+    "subtitle": "Scooter con ruote alte",
+    "price": 3290,
+    "unit": "EUR",
+    "note": "Prezzo consigliato Franco Concessionario in Italia nel 2024",
+    "source": "Listino Honda Moto Italia 2024"
+  },
+  {
+    "id": "motori-vespa-primavera-125",
+    "category": "motori",
+    "title": "Vespa Primavera 125",
+    "subtitle": "Scooter, versione standard",
+    "price": 4499,
+    "unit": "EUR",
+    "note": "Prezzo consigliato Franco Concessionario in Italia nel 2024",
+    "source": "Listino Piaggio/Vespa Italia 2024"
+  },
+  {
+    "id": "motori-vespa-gts-300",
+    "category": "motori",
+    "title": "Vespa GTS 300",
+    "subtitle": "Scooter, versione standard",
+    "price": 6199,
+    "unit": "EUR",
+    "note": "Prezzo consigliato Franco Concessionario in Italia nel 2024",
+    "source": "Listino Piaggio/Vespa Italia 2024"
+  },
+  {
+    "id": "motori-yamaha-mt-07",
+    "category": "motori",
+    "title": "Yamaha MT-07",
+    "subtitle": "Moto naked, senza optional",
+    "price": 7499,
+    "unit": "EUR",
+    "note": "Prezzo consigliato Franco Concessionario in Italia nel 2024",
+    "source": "Listino Yamaha Motor Italia 2024"
+  },
+  {
+    "id": "motori-ducati-monster",
+    "category": "motori",
+    "title": "Ducati Monster",
+    "subtitle": "Moto naked, colorazione base",
+    "price": 11490,
+    "unit": "EUR",
+    "note": "Prezzo consigliato in Italia nel 2024, messa su strada esclusa",
+    "source": "Listino Ducati Italia 2024"
+  },
+  {
+    "id": "motori-dacia-sandero",
+    "category": "motori",
+    "title": "Dacia Sandero",
+    "subtitle": "Allestimento Essential, solo auto",
+    "price": 12300,
+    "unit": "EUR",
+    "note": "Prezzo di listino indicativo in Italia nel 2024, optional esclusi",
+    "source": "Listino Dacia Italia 2024"
+  },
+  {
+    "id": "motori-fiat-panda",
+    "category": "motori",
+    "title": "Fiat Panda",
+    "subtitle": "Allestimento base, solo auto",
+    "price": 14900,
+    "unit": "EUR",
+    "note": "Prezzo di listino indicativo in Italia nel 2024, optional e messa su strada esclusi",
+    "source": "Listino Fiat Italia 2024"
+  },
+  {
+    "id": "motori-fiat-500-hybrid",
+    "category": "motori",
+    "title": "Fiat 500 Hybrid",
+    "subtitle": "Allestimento base, solo auto",
+    "price": 17700,
+    "unit": "EUR",
+    "note": "Prezzo di listino indicativo in Italia nel 2024, optional esclusi",
+    "source": "Listino Fiat Italia 2024"
+  },
+  {
+    "id": "motori-renault-clio",
+    "category": "motori",
+    "title": "Renault Clio",
+    "subtitle": "Allestimento base, solo auto",
+    "price": 18850,
+    "unit": "EUR",
+    "note": "Prezzo di listino indicativo in Italia nel 2024, optional esclusi",
+    "source": "Listino Renault Italia 2024"
+  },
+  {
+    "id": "motori-dacia-duster",
+    "category": "motori",
+    "title": "Dacia Duster",
+    "subtitle": "Nuovo modello, allestimento base",
+    "price": 19900,
+    "unit": "EUR",
+    "note": "Prezzo di listino indicativo in Italia al lancio del 2024, optional esclusi",
+    "source": "Listino Dacia Italia 2024"
+  },
+  {
+    "id": "motori-volkswagen-polo",
+    "category": "motori",
+    "title": "Volkswagen Polo",
+    "subtitle": "Allestimento base, solo auto",
+    "price": 21900,
+    "unit": "EUR",
+    "note": "Prezzo di listino indicativo in Italia nel 2024, optional esclusi",
+    "source": "Listino Volkswagen Italia 2024"
+  },
+  {
+    "id": "motori-toyota-yaris-hybrid",
+    "category": "motori",
+    "title": "Toyota Yaris Hybrid",
+    "subtitle": "Allestimento base, solo auto",
+    "price": 21950,
+    "unit": "EUR",
+    "note": "Prezzo di listino indicativo in Italia nel 2024, optional esclusi",
+    "source": "Listino Toyota Italia 2024"
+  },
+  {
+    "id": "motori-jeep-avenger",
+    "category": "motori",
+    "title": "Jeep Avenger",
+    "subtitle": "Versione termica, allestimento base",
+    "price": 23900,
+    "unit": "EUR",
+    "note": "Prezzo di listino indicativo in Italia nel 2024, optional esclusi",
+    "source": "Listino Jeep Italia 2024"
+  },
+  {
+    "id": "motori-toyota-yaris-cross-hybrid",
+    "category": "motori",
+    "title": "Toyota Yaris Cross Hybrid",
+    "subtitle": "Allestimento base, solo auto",
+    "price": 26450,
+    "unit": "EUR",
+    "note": "Prezzo di listino indicativo in Italia nel 2024, optional esclusi",
+    "source": "Listino Toyota Italia 2024"
+  },
+  {
+    "id": "motori-mini-cooper",
+    "category": "motori",
+    "title": "MINI Cooper",
+    "subtitle": "Tre porte, allestimento base",
+    "price": 27900,
+    "unit": "EUR",
+    "note": "Prezzo di listino indicativo in Italia nel 2024, optional esclusi",
+    "source": "Listino MINI Italia 2024"
+  },
+  {
+    "id": "motori-volkswagen-golf",
+    "category": "motori",
+    "title": "Volkswagen Golf",
+    "subtitle": "Allestimento base, solo auto",
+    "price": 28350,
+    "unit": "EUR",
+    "note": "Prezzo di listino indicativo in Italia nel 2024, optional esclusi",
+    "source": "Listino Volkswagen Italia 2024"
+  },
+  {
+    "id": "motori-fiat-500e",
+    "category": "motori",
+    "title": "Fiat 500e",
+    "subtitle": "Elettrica, allestimento base",
+    "price": 29950,
+    "unit": "EUR",
+    "note": "Prezzo di listino indicativo in Italia nel 2024 prima di incentivi e promozioni",
+    "source": "Listino Fiat Italia 2024"
+  },
+  {
+    "id": "motori-alfa-romeo-tonale",
+    "category": "motori",
+    "title": "Alfa Romeo Tonale",
+    "subtitle": "Allestimento base, solo auto",
+    "price": 34900,
+    "unit": "EUR",
+    "note": "Prezzo di listino indicativo in Italia nel 2024, optional esclusi",
+    "source": "Listino Alfa Romeo Italia 2024"
+  },
+  {
+    "id": "motori-tesla-model-3",
+    "category": "motori",
+    "title": "Tesla Model 3",
+    "subtitle": "Versione base a trazione posteriore",
+    "price": 42490,
+    "unit": "EUR",
+    "note": "Prezzo configuratore Tesla Italia nel 2024 prima di incentivi, optional e spese",
+    "source": "Configuratore Tesla Italia, 2024"
+  },
+  {
+    "id": "motori-tesla-model-y",
+    "category": "motori",
+    "title": "Tesla Model Y",
+    "subtitle": "Versione base a trazione posteriore",
+    "price": 44990,
+    "unit": "EUR",
+    "note": "Prezzo configuratore Tesla Italia nel 2024 prima di incentivi, optional e spese",
+    "source": "Configuratore Tesla Italia, 2024"
+  },
+  {
+    "id": "motori-ferrari-roma",
+    "category": "motori",
+    "title": "Ferrari Roma",
+    "subtitle": "Solo auto, configurazione base",
+    "price": 220000,
+    "unit": "EUR",
+    "note": "Prezzo di listino indicativo in Italia nel 2024, personalizzazioni escluse",
+    "source": "Listino Ferrari e stampa specializzata, 2024"
+  },
+  {
+    "id": "casa-tavolino-ikea-lack",
+    "category": "casa",
+    "title": "Tavolino IKEA Lack",
+    "subtitle": "Bianco, 55 x 55 cm",
+    "price": 12.99,
+    "unit": "EUR",
+    "note": "Prezzo di listino IKEA Italia nel 2024",
+    "source": "IKEA Italia, scheda Lack"
+  },
+  {
+    "id": "casa-mensola-ikea-lack",
+    "category": "casa",
+    "title": "Mensola IKEA Lack",
+    "subtitle": "Bianca, 110 x 26 cm",
+    "price": 24.95,
+    "unit": "EUR",
+    "note": "Prezzo di listino IKEA Italia nel 2024",
+    "source": "IKEA Italia, scheda Lack mensola"
+  },
+  {
+    "id": "casa-moka-express-bialetti",
+    "category": "casa",
+    "title": "Moka Express Bialetti",
+    "subtitle": "Caffettiera da tre tazze",
+    "price": 34.9,
+    "unit": "EUR",
+    "note": "Prezzo consigliato sul negozio Bialetti Italia nel 2024",
+    "source": "Bialetti Store, scheda Moka Express"
+  },
+  {
+    "id": "casa-scaffale-ikea-kallax",
+    "category": "casa",
+    "title": "Scaffale IKEA Kallax",
+    "subtitle": "Quattro vani, 77 x 77 cm",
+    "price": 39.95,
+    "unit": "EUR",
+    "note": "Prezzo di listino IKEA Italia nel 2024",
+    "source": "IKEA Italia, scheda Kallax"
+  },
+  {
+    "id": "casa-piumone-ikea-per-letto-matrimoniale",
+    "category": "casa",
+    "title": "Piumone IKEA per letto matrimoniale",
+    "subtitle": "Caldo, 240 x 220 cm, fascia media",
+    "price": 59.95,
+    "unit": "EUR",
+    "note": "Prezzo di listino indicativo IKEA Italia nel 2024",
+    "source": "IKEA Italia, piumoni matrimoniali"
+  },
+  {
+    "id": "casa-libreria-ikea-billy",
+    "category": "casa",
+    "title": "Libreria IKEA Billy",
+    "subtitle": "Bianca, 80 x 28 x 202 cm",
+    "price": 69.95,
+    "unit": "EUR",
+    "note": "Prezzo di listino IKEA Italia nel 2024",
+    "source": "IKEA Italia, scheda Billy"
+  },
+  {
+    "id": "casa-nespresso-essenza-mini",
+    "category": "casa",
+    "title": "Nespresso Essenza Mini",
+    "subtitle": "Macchina per capsule, senza promozioni",
+    "price": 99,
+    "unit": "EUR",
+    "note": "Prezzo consigliato indicativo in Italia nel 2024",
+    "source": "Nespresso Italia, macchine Essenza Mini"
+  },
+  {
+    "id": "casa-microonde-samsung-da-23-litri",
+    "category": "casa",
+    "title": "Microonde Samsung da 23 litri",
+    "subtitle": "Modello solo microonde, fascia base",
+    "price": 129,
+    "unit": "EUR",
+    "note": "Prezzo consigliato indicativo in Italia nel 2024",
+    "source": "Samsung Italia e listini della grande distribuzione, 2024"
+  },
+  {
+    "id": "casa-poltrona-ikea-poang",
+    "category": "casa",
+    "title": "Poltrona IKEA Poäng",
+    "subtitle": "Struttura in betulla con cuscino base",
+    "price": 129,
+    "unit": "EUR",
+    "note": "Prezzo di listino IKEA Italia nel 2024",
+    "source": "IKEA Italia, scheda Poäng"
+  },
+  {
+    "id": "casa-lavazza-a-modo-mio-idola",
+    "category": "casa",
+    "title": "Lavazza A Modo Mio Idola",
+    "subtitle": "Macchina per capsule, senza promozioni",
+    "price": 149,
+    "unit": "EUR",
+    "note": "Prezzo consigliato indicativo in Italia nel 2024",
+    "source": "Lavazza Italia, scheda Idola"
+  },
+  {
+    "id": "casa-set-coltelli-victorinox-swiss-classic",
+    "category": "casa",
+    "title": "Set coltelli Victorinox Swiss Classic",
+    "subtitle": "Blocco con sei coltelli da cucina",
+    "price": 199,
+    "unit": "EUR",
+    "note": "Prezzo consigliato indicativo in Italia nel 2024",
+    "source": "Victorinox, set Swiss Classic"
+  },
+  {
+    "id": "casa-set-di-pentole-tefal-ingenio",
+    "category": "casa",
+    "title": "Set di pentole Tefal Ingenio",
+    "subtitle": "Tredici pezzi, manico removibile",
+    "price": 199,
+    "unit": "EUR",
+    "note": "Prezzo consigliato indicativo in Italia nel 2024",
+    "source": "Tefal Italia, set Ingenio"
+  },
+  {
+    "id": "casa-lampada-smart-philips-hue-white-and-color",
+    "category": "casa",
+    "title": "Lampada smart Philips Hue White and Color",
+    "subtitle": "Starter kit con tre lampadine E27 e Bridge",
+    "price": 199.99,
+    "unit": "EUR",
+    "note": "Prezzo consigliato in Italia nel 2024",
+    "source": "Philips Hue, starter kit E27"
+  },
+  {
+    "id": "casa-philips-airfryer-essential-xl",
+    "category": "casa",
+    "title": "Philips Airfryer Essential XL",
+    "subtitle": "Friggitrice ad aria da 6,2 litri",
+    "price": 199.99,
+    "unit": "EUR",
+    "note": "Prezzo consigliato in Italia nel 2024",
+    "source": "Philips Italia, scheda Airfryer Essential XL"
+  },
+  {
+    "id": "casa-barbecue-weber-a-carbone-kettle",
+    "category": "casa",
+    "title": "Barbecue Weber a carbone Kettle",
+    "subtitle": "Diametro 57 cm, modello Master-Touch",
+    "price": 349,
+    "unit": "EUR",
+    "note": "Prezzo consigliato indicativo in Italia nel 2024",
+    "source": "Weber Italia, scheda Master-Touch GBS 57"
+  },
+  {
+    "id": "casa-dyson-supersonic",
+    "category": "casa",
+    "title": "Dyson Supersonic",
+    "subtitle": "Asciugacapelli, versione standard",
+    "price": 449,
+    "unit": "EUR",
+    "note": "Prezzo consigliato sul negozio Dyson Italia nel 2024",
+    "source": "Dyson Italia, scheda Supersonic"
+  },
+  {
+    "id": "casa-materasso-matrimoniale-in-memory-foam",
+    "category": "casa",
+    "title": "Materasso matrimoniale in memory foam",
+    "subtitle": "Fascia media, 160 x 190 cm",
+    "price": 500,
+    "unit": "EUR",
+    "note": "Prezzo medio indicativo in Italia nel 2024",
+    "source": "Listini di produttori e rivenditori di materassi, 2024"
+  },
+  {
+    "id": "casa-lavatrice-lg-da-8-kg",
+    "category": "casa",
+    "title": "Lavatrice LG da 8 kg",
+    "subtitle": "Classe energetica A, fascia media",
+    "price": 549,
+    "unit": "EUR",
+    "note": "Prezzo consigliato indicativo in Italia nel 2024",
+    "source": "LG Italia e listini della grande distribuzione, 2024"
+  },
+  {
+    "id": "casa-dyson-airwrap-complete-long",
+    "category": "casa",
+    "title": "Dyson Airwrap Complete Long",
+    "subtitle": "Styler multifunzione",
+    "price": 549.99,
+    "unit": "EUR",
+    "note": "Prezzo consigliato sul negozio Dyson Italia nel 2024",
+    "source": "Dyson Italia, scheda Airwrap Complete Long"
+  },
+  {
+    "id": "casa-frigorifero-combinato-da-libera-installazione",
+    "category": "casa",
+    "title": "Frigorifero combinato da libera installazione",
+    "subtitle": "Circa 350 litri, fascia media",
+    "price": 649,
+    "unit": "EUR",
+    "note": "Prezzo medio indicativo in Italia nel 2024 per un combinato no frost",
+    "source": "Listini della grande distribuzione elettrodomestici, 2024"
+  },
+  {
+    "id": "casa-kitchenaid-artisan",
+    "category": "casa",
+    "title": "KitchenAid Artisan",
+    "subtitle": "Planetaria da 4,8 litri",
+    "price": 699,
+    "unit": "EUR",
+    "note": "Prezzo consigliato sul negozio KitchenAid Italia nel 2024",
+    "source": "KitchenAid Italia, scheda Artisan 4,8 l"
+  },
+  {
+    "id": "casa-robot-aspirapolvere-roomba-i7",
+    "category": "casa",
+    "title": "Robot aspirapolvere Roomba i7",
+    "subtitle": "Solo robot, senza base autosvuotante",
+    "price": 699,
+    "unit": "EUR",
+    "note": "Prezzo consigliato al lancio in Italia nel 2018",
+    "source": "Comunicato e listino iRobot Italia, 2018"
+  },
+  {
+    "id": "casa-dyson-v15-detect-absolute",
+    "category": "casa",
+    "title": "Dyson V15 Detect Absolute",
+    "subtitle": "Aspirapolvere senza filo",
+    "price": 749,
+    "unit": "EUR",
+    "note": "Prezzo consigliato sul negozio Dyson Italia nel 2024",
+    "source": "Dyson Italia, scheda V15 Detect Absolute"
+  },
+  {
+    "id": "casa-divano-ikea-ektorp",
+    "category": "casa",
+    "title": "Divano IKEA Ektorp",
+    "subtitle": "Tre posti, rivestimento base",
+    "price": 799,
+    "unit": "EUR",
+    "note": "Prezzo di listino indicativo IKEA Italia nel 2024",
+    "source": "IKEA Italia, scheda Ektorp"
+  },
+  {
+    "id": "casa-bimby-tm6",
+    "category": "casa",
+    "title": "Bimby TM6",
+    "subtitle": "Robot da cucina completo degli accessori standard",
+    "price": 1499,
+    "unit": "EUR",
+    "note": "Prezzo di vendita in Italia nel 2024",
+    "source": "Vorwerk Italia, Bimby TM6"
+  },
+  {
+    "id": "svago-un-biglietto-intero-per-il-cinema",
+    "category": "svago",
+    "title": "Un biglietto intero per il cinema",
+    "subtitle": "Sala standard, giorno feriale",
+    "price": 9,
+    "unit": "EUR",
+    "note": "Prezzo medio indicativo in Italia nel 2025, senza supplementi 3D o sale premium",
+    "source": "Listini dei principali circuiti cinematografici italiani, 2025"
+  },
+  {
+    "id": "svago-gioco-di-carte-uno",
+    "category": "svago",
+    "title": "Gioco di carte UNO",
+    "subtitle": "Mazzo classico",
+    "price": 9.99,
+    "unit": "EUR",
+    "note": "Prezzo consigliato indicativo in Italia nel 2024",
+    "source": "Mattel e listini dei rivenditori italiani, 2024"
+  },
+  {
+    "id": "svago-youtube-premium",
+    "category": "svago",
+    "title": "YouTube Premium",
+    "subtitle": "Abbonamento individuale mensile",
+    "price": 13.99,
+    "unit": "EUR",
+    "note": "Prezzo mensile in Italia nel 2024",
+    "source": "YouTube Italia, piani Premium"
+  },
+  {
+    "id": "svago-una-lezione-in-palestra-di-prova",
+    "category": "svago",
+    "title": "Una lezione in palestra di prova",
+    "subtitle": "Ingresso singolo senza abbonamento",
+    "price": 15,
+    "unit": "EUR",
+    "note": "Prezzo medio indicativo in Italia nel 2025 per un ingresso giornaliero",
+    "source": "Listini di palestre e centri sportivi italiani, 2025"
+  },
+  {
+    "id": "svago-xbox-game-pass-ultimate",
+    "category": "svago",
+    "title": "Xbox Game Pass Ultimate",
+    "subtitle": "Abbonamento mensile",
+    "price": 17.99,
+    "unit": "EUR",
+    "note": "Prezzo mensile in Italia nel 2024",
+    "source": "Microsoft Store Italia, Xbox Game Pass"
+  },
+  {
+    "id": "svago-noleggio-di-un-sup-per-un-ora",
+    "category": "svago",
+    "title": "Noleggio di un SUP per un'ora",
+    "subtitle": "Tavola e pagaia, località di mare italiana",
+    "price": 20,
+    "unit": "EUR",
+    "note": "Tariffa media indicativa in Italia nell'estate 2025",
+    "source": "Listini dei centri nautici italiani, estate 2025"
+  },
+  {
+    "id": "svago-monopoly-classico",
+    "category": "svago",
+    "title": "Monopoly classico",
+    "subtitle": "Edizione standard in italiano",
+    "price": 29.99,
+    "unit": "EUR",
+    "note": "Prezzo consigliato indicativo in Italia nel 2024",
+    "source": "Hasbro e listini dei rivenditori italiani, 2024"
+  },
+  {
+    "id": "svago-ombrellone-e-due-lettini-per-un-giorno",
+    "category": "svago",
+    "title": "Ombrellone e due lettini per un giorno",
+    "subtitle": "Stabilimento balneare, prima fila esclusa",
+    "price": 30,
+    "unit": "EUR",
+    "note": "Tariffa giornaliera media indicativa in Italia nell'estate 2025",
+    "source": "Listini degli stabilimenti balneari italiani, estate 2025"
+  },
+  {
+    "id": "svago-ingresso-giornaliero-a-mirabilandia",
+    "category": "svago",
+    "title": "Ingresso giornaliero a Mirabilandia",
+    "subtitle": "Biglietto adulto intero",
+    "price": 43.9,
+    "unit": "EUR",
+    "note": "Tariffa intera indicativa nella stagione 2025",
+    "source": "Mirabilandia, listino biglietti 2025"
+  },
+  {
+    "id": "svago-abbonamento-mensile-in-palestra",
+    "category": "svago",
+    "title": "Abbonamento mensile in palestra",
+    "subtitle": "Sala pesi, senza personal trainer",
+    "price": 45,
+    "unit": "EUR",
+    "note": "Prezzo medio indicativo in Italia nel 2025, iscrizione esclusa",
+    "source": "Listini di palestre italiane, 2025"
+  },
+  {
+    "id": "svago-ingresso-giornaliero-a-gardaland",
+    "category": "svago",
+    "title": "Ingresso giornaliero a Gardaland",
+    "subtitle": "Biglietto adulto alla cassa",
+    "price": 59,
+    "unit": "EUR",
+    "note": "Tariffa intera indicativa alla cassa nella stagione 2025; online e nelle date promozionali può costare meno",
+    "source": "Gardaland Resort, listino biglietti 2025"
+  },
+  {
+    "id": "svago-mario-kart-8-deluxe-per-nintendo-switch",
+    "category": "svago",
+    "title": "Mario Kart 8 Deluxe per Nintendo Switch",
+    "subtitle": "Edizione standard",
+    "price": 59.99,
+    "unit": "EUR",
+    "note": "Prezzo consigliato sul Nintendo Store Italia nel 2024",
+    "source": "Nintendo Store Italia, scheda Mario Kart 8 Deluxe"
+  },
+  {
+    "id": "svago-biglietto-aereo-nazionale-solo-andata",
+    "category": "svago",
+    "title": "Biglietto aereo nazionale solo andata",
+    "subtitle": "Tratta italiana, prenotato in anticipo, bagaglio a mano",
+    "price": 60,
+    "unit": "EUR",
+    "note": "Prezzo medio indicativo in Italia nel 2025 per una tratta nazionale low cost",
+    "source": "Tariffe pubblicate dalle principali compagnie low cost, 2025"
+  },
+  {
+    "id": "svago-playstation-plus-essential",
+    "category": "svago",
+    "title": "PlayStation Plus Essential",
+    "subtitle": "Abbonamento di dodici mesi",
+    "price": 71.99,
+    "unit": "EUR",
+    "note": "Prezzo annuale in Italia dopo l'adeguamento del 2023, valido nel 2024",
+    "source": "PlayStation Store Italia, piani Plus"
+  },
+  {
+    "id": "svago-biglietto-per-un-concerto-pop-in-un-palazzetto",
+    "category": "svago",
+    "title": "Biglietto per un concerto pop in un palazzetto",
+    "subtitle": "Settore numerato intermedio",
+    "price": 75,
+    "unit": "EUR",
+    "note": "Prezzo medio indicativo in Italia nel 2025, prevendite e commissioni incluse in modo variabile",
+    "source": "Listini dei principali circuiti di ticketing, 2025"
+  },
+  {
+    "id": "svago-ea-sports-fc-25",
+    "category": "svago",
+    "title": "EA Sports FC 25",
+    "subtitle": "Edizione standard per PS5 al lancio",
+    "price": 79.99,
+    "unit": "EUR",
+    "note": "Prezzo consigliato al lancio in Italia, settembre 2024",
+    "source": "Electronic Arts e PlayStation Store, 2024"
+  },
+  {
+    "id": "svago-videogioco-aaa-per-playstation-5",
+    "category": "svago",
+    "title": "Videogioco AAA per PlayStation 5",
+    "subtitle": "Edizione standard fisica al lancio",
+    "price": 79.99,
+    "unit": "EUR",
+    "note": "Prezzo consigliato tipico al lancio in Italia nel 2024",
+    "source": "PlayStation Store e listini editori, 2024"
+  },
+  {
+    "id": "svago-racchetta-da-padel-per-principianti",
+    "category": "svago",
+    "title": "Racchetta da padel per principianti",
+    "subtitle": "Modello in fibra di vetro, fascia base",
+    "price": 80,
+    "unit": "EUR",
+    "note": "Prezzo medio indicativo in Italia nel 2025",
+    "source": "Listini dei principali rivenditori sportivi, 2025"
+  },
+  {
+    "id": "svago-maglia-ufficiale-di-una-squadra-di-serie-a",
+    "category": "svago",
+    "title": "Maglia ufficiale di una squadra di Serie A",
+    "subtitle": "Versione replica da gara, senza personalizzazione",
+    "price": 90,
+    "unit": "EUR",
+    "note": "Prezzo consigliato indicativo in Italia nella stagione 2024-2025",
+    "source": "Store ufficiali dei club di Serie A, 2024-2025"
+  },
+  {
+    "id": "svago-notte-in-hotel-tre-stelle-a-roma",
+    "category": "svago",
+    "title": "Notte in hotel tre stelle a Roma",
+    "subtitle": "Camera doppia, colazione esclusa",
+    "price": 140,
+    "unit": "EUR",
+    "note": "Prezzo medio indicativo per notte nel 2025, forte variazione stagionale",
+    "source": "Tariffe dei principali portali di prenotazione alberghiera, 2025"
+  },
+  {
+    "id": "svago-pallone-da-calcio-nike-flight",
+    "category": "svago",
+    "title": "Pallone da calcio Nike Flight",
+    "subtitle": "Versione da partita",
+    "price": 149.99,
+    "unit": "EUR",
+    "note": "Prezzo consigliato sul Nike Store Italia nel 2024",
+    "source": "Nike Store Italia, pallone Flight"
+  },
+  {
+    "id": "svago-pallone-ufficiale-adidas-della-champions-league",
+    "category": "svago",
+    "title": "Pallone ufficiale adidas della Champions League",
+    "subtitle": "Versione Pro da partita",
+    "price": 160,
+    "unit": "EUR",
+    "note": "Prezzo consigliato sul negozio Adidas Italia nel 2024",
+    "source": "Adidas Italia, palloni UCL Pro"
+  },
+  {
+    "id": "svago-lego-porsche-911",
+    "category": "svago",
+    "title": "LEGO Porsche 911",
+    "subtitle": "Set Icons 10295",
+    "price": 169.99,
+    "unit": "EUR",
+    "note": "Prezzo consigliato sul LEGO Store Italia nel 2024",
+    "source": "LEGO Store Italia, set 10295"
+  },
+  {
+    "id": "svago-lego-titanic",
+    "category": "svago",
+    "title": "LEGO Titanic",
+    "subtitle": "Set 10294 da 9.090 pezzi",
+    "price": 679.99,
+    "unit": "EUR",
+    "note": "Prezzo consigliato sul LEGO Store Italia nel 2024",
+    "source": "LEGO Store Italia, set 10294"
+  },
+  {
+    "id": "svago-lego-millennium-falcon",
+    "category": "svago",
+    "title": "LEGO Millennium Falcon",
+    "subtitle": "Set Ultimate Collector Series 75192",
+    "price": 849.99,
+    "unit": "EUR",
+    "note": "Prezzo consigliato sul LEGO Store Italia nel 2024",
+    "source": "LEGO Store Italia, set 75192"
+  },
+  {
     "id": "calcio-il-liverpool-compra-chiesa-dalla-juventus-2024",
     "category": "calcio",
     "title": "Il Liverpool compra Chiesa dalla Juventus (2024)",
@@ -788,6 +2218,36 @@
     "unit": "EUR",
     "note": "Parte fissa comunicata dalla Juventus, agosto 2024, pagabile in quattro esercizi; bonus fino a 3 milioni",
     "source": "Comunicato Juventus FC al mercato, 29 agosto 2024"
+  },
+  {
+    "id": "calcio-il-real-madrid-compra-camavinga-dal-rennes-2021",
+    "category": "calcio",
+    "title": "Il Real Madrid compra Camavinga dal Rennes (2021)",
+    "subtitle": null,
+    "price": 31000000,
+    "unit": "EUR",
+    "note": "Corrispettivo fisso riportato per il trasferimento di agosto 2021; bonus fino a 9 milioni",
+    "source": "Comunicati Real Madrid CF e Stade Rennais, agosto 2021"
+  },
+  {
+    "id": "calcio-la-roma-compra-abraham-dal-chelsea-2021",
+    "category": "calcio",
+    "title": "La Roma compra Abraham dal Chelsea (2021)",
+    "subtitle": null,
+    "price": 40000000,
+    "unit": "EUR",
+    "note": "Corrispettivo riportato per il trasferimento di agosto 2021, pagabile in più esercizi",
+    "source": "Comunicati AS Roma e Chelsea FC, agosto 2021"
+  },
+  {
+    "id": "calcio-la-juventus-compra-bremer-dal-torino-2022",
+    "category": "calcio",
+    "title": "La Juventus compra Bremer dal Torino (2022)",
+    "subtitle": null,
+    "price": 41000000,
+    "unit": "EUR",
+    "note": "Corrispettivo fisso comunicato dalla Juventus, luglio 2022, pagabile in tre esercizi; bonus fino a 8 milioni",
+    "source": "Comunicato Juventus FC al mercato, 20 luglio 2022"
   },
   {
     "id": "calcio-il-liverpool-compra-salah-dalla-roma-2017",
@@ -810,6 +2270,26 @@
     "source": "Comunicato FC Barcelona, luglio 2022"
   },
   {
+    "id": "calcio-il-bayern-monaco-compra-kim-min-jae-dal-napoli-2023",
+    "category": "calcio",
+    "title": "Il Bayern Monaco compra Kim Min-jae dal Napoli (2023)",
+    "subtitle": null,
+    "price": 50000000,
+    "unit": "EUR",
+    "note": "Clausola rescissoria versata al Napoli, luglio 2023",
+    "source": "Comunicati FC Bayern München e SSC Napoli, luglio 2023"
+  },
+  {
+    "id": "calcio-il-real-madrid-compra-eder-militao-dal-porto-2019",
+    "category": "calcio",
+    "title": "Il Real Madrid compra Éder Militão dal Porto (2019)",
+    "subtitle": null,
+    "price": 50000000,
+    "unit": "EUR",
+    "note": "Clausola rescissoria comunicata dal Porto, marzo 2019",
+    "source": "Comunicato FC Porto alla CMVM, marzo 2019"
+  },
+  {
     "id": "calcio-la-juventus-compra-koopmeiners-dall-atalanta-2024",
     "category": "calcio",
     "title": "La Juventus compra Koopmeiners dall'Atalanta (2024)",
@@ -820,6 +2300,16 @@
     "source": "Comunicato Juventus FC al mercato, 28 agosto 2024"
   },
   {
+    "id": "calcio-il-barcellona-compra-ferran-torres-dal-manchester-city-2022",
+    "category": "calcio",
+    "title": "Il Barcellona compra Ferran Torres dal Manchester City (2022)",
+    "subtitle": null,
+    "price": 55000000,
+    "unit": "EUR",
+    "note": "Corrispettivo fisso riportato per il trasferimento di gennaio 2022; variabili fino a 10 milioni",
+    "source": "Comunicati FC Barcelona e Manchester City, dicembre 2021-gennaio 2022"
+  },
+  {
     "id": "calcio-il-barcellona-compra-pjanic-dalla-juventus-2020",
     "category": "calcio",
     "title": "Il Barcellona compra Pjanić dalla Juventus (2020)",
@@ -828,6 +2318,26 @@
     "unit": "EUR",
     "note": "Corrispettivo comunicato dalla Juventus, giugno 2020; bonus fino a 5 milioni",
     "source": "Comunicato Juventus FC al mercato, 29 giugno 2020"
+  },
+  {
+    "id": "calcio-il-manchester-city-compra-haaland-dal-borussia-dortmund-2022",
+    "category": "calcio",
+    "title": "Il Manchester City compra Haaland dal Borussia Dortmund (2022)",
+    "subtitle": null,
+    "price": 60000000,
+    "unit": "EUR",
+    "note": "Valore della clausola rescissoria comunicato dal Borussia Dortmund, maggio 2022",
+    "source": "Comunicazione ad hoc Borussia Dortmund, 10 maggio 2022"
+  },
+  {
+    "id": "calcio-il-psg-compra-hakimi-dall-inter-2021",
+    "category": "calcio",
+    "title": "Il PSG compra Hakimi dall'Inter (2021)",
+    "subtitle": null,
+    "price": 60000000,
+    "unit": "EUR",
+    "note": "Corrispettivo fisso riportato per il trasferimento di luglio 2021; bonus fino a 11 milioni",
+    "source": "Comunicati Paris Saint-Germain e FC Internazionale, luglio 2021"
   },
   {
     "id": "calcio-il-liverpool-compra-alisson-dalla-roma-2018",
@@ -858,6 +2368,16 @@
     "unit": "EUR",
     "note": "Parte fissa comunicata dalla Juventus, luglio 2022, pagabile in quattro anni; bonus fino a 10 milioni",
     "source": "Comunicato Juventus FC al mercato, 19 luglio 2022"
+  },
+  {
+    "id": "calcio-il-newcastle-compra-isak-dalla-real-sociedad-2022",
+    "category": "calcio",
+    "title": "Il Newcastle compra Isak dalla Real Sociedad (2022)",
+    "subtitle": null,
+    "price": 70000000,
+    "unit": "EUR",
+    "note": "Corrispettivo comunicato dalla Real Sociedad, agosto 2022, record per il club spagnolo",
+    "source": "Comunicato Real Sociedad, 26 agosto 2022"
   },
   {
     "id": "calcio-la-juventus-compra-vlahovic-dalla-fiorentina-2022",
@@ -910,6 +2430,26 @@
     "source": "Comunicato Benfica alla CMVM, 14 giugno 2022"
   },
   {
+    "id": "calcio-il-manchester-united-compra-h-jlund-dall-atalanta-2023",
+    "category": "calcio",
+    "title": "Il Manchester United compra Højlund dall'Atalanta (2023)",
+    "subtitle": null,
+    "price": 75000000,
+    "unit": "EUR",
+    "note": "Parte fissa riportata per il trasferimento di agosto 2023; bonus fino a 10 milioni",
+    "source": "Comunicati Atalanta BC e Manchester United, agosto 2023"
+  },
+  {
+    "id": "calcio-il-psg-compra-kolo-muani-dall-eintracht-francoforte-2023",
+    "category": "calcio",
+    "title": "Il PSG compra Kolo Muani dall'Eintracht Francoforte (2023)",
+    "subtitle": null,
+    "price": 75000000,
+    "unit": "EUR",
+    "note": "Corrispettivo fisso comunicato dall'Eintracht, settembre 2023; variabili fino a 15 milioni",
+    "source": "Comunicato Eintracht Frankfurt, settembre 2023"
+  },
+  {
     "id": "calcio-la-juventus-compra-de-ligt-dall-ajax-2019",
     "category": "calcio",
     "title": "La Juventus compra de Ligt dall'Ajax (2019)",
@@ -918,6 +2458,16 @@
     "unit": "EUR",
     "note": "Corrispettivo comunicato dalla Juventus, luglio 2019, pagabile in cinque esercizi; oneri accessori per 10,5 milioni a parte",
     "source": "Comunicato Juventus FC al mercato, 18 luglio 2019"
+  },
+  {
+    "id": "calcio-il-real-madrid-compra-tchouameni-dal-monaco-2022",
+    "category": "calcio",
+    "title": "Il Real Madrid compra Tchouaméni dal Monaco (2022)",
+    "subtitle": null,
+    "price": 80000000,
+    "unit": "EUR",
+    "note": "Parte fissa annunciata dal Real Madrid, giugno 2022; variabili fino a 20 milioni",
+    "source": "Comunicato Real Madrid CF e AS Monaco, giugno 2022"
   },
   {
     "id": "calcio-il-manchester-united-compra-sancho-dal-borussia-dortmund-202",
@@ -940,6 +2490,16 @@
     "source": "Comunicato Juventus FC al mercato, 26 luglio 2016"
   },
   {
+    "id": "calcio-il-bayern-monaco-compra-harry-kane-dal-tottenham-2023",
+    "category": "calcio",
+    "title": "Il Bayern Monaco compra Harry Kane dal Tottenham (2023)",
+    "subtitle": null,
+    "price": 95000000,
+    "unit": "EUR",
+    "note": "Corrispettivo fisso riportato per il trasferimento di agosto 2023; bonus esclusi",
+    "source": "FC Bayern München e Tottenham Hotspur, agosto 2023"
+  },
+  {
     "id": "calcio-il-manchester-united-compra-antony-dall-ajax-2022",
     "category": "calcio",
     "title": "Il Manchester United compra Antony dall'Ajax (2022)",
@@ -948,6 +2508,16 @@
     "unit": "EUR",
     "note": "Parte fissa comunicata dall'Ajax, agosto 2022 (record olandese); bonus fino a 5 milioni",
     "source": "Comunicato Ajax (quotato su Euronext), 30 agosto 2022"
+  },
+  {
+    "id": "calcio-il-real-madrid-compra-hazard-dal-chelsea-2019",
+    "category": "calcio",
+    "title": "Il Real Madrid compra Hazard dal Chelsea (2019)",
+    "subtitle": null,
+    "price": 100000000,
+    "unit": "EUR",
+    "note": "Corrispettivo iniziale comunicato da Real Madrid e Chelsea, giugno 2019; variabili escluse",
+    "source": "Comunicato Real Madrid CF, 7 giugno 2019"
   },
   {
     "id": "calcio-la-juventus-compra-cristiano-ronaldo-dal-real-madrid-2018",
@@ -988,6 +2558,16 @@
     "unit": "EUR",
     "note": "Corrispettivo fisso comunicato dalla Juventus, agosto 2016, pagabile in due anni; bonus fino a 5 milioni a parte",
     "source": "Comunicato Juventus FC al mercato, agosto 2016"
+  },
+  {
+    "id": "calcio-il-chelsea-compra-lukaku-dall-inter-2021",
+    "category": "calcio",
+    "title": "Il Chelsea compra Lukaku dall'Inter (2021)",
+    "subtitle": null,
+    "price": 115000000,
+    "unit": "EUR",
+    "note": "Corrispettivo riportato per il trasferimento di agosto 2021, pari a 97,5 milioni di sterline",
+    "source": "Comunicati Chelsea FC e FC Internazionale, agosto 2021"
   },
   {
     "id": "calcio-il-barcellona-compra-coutinho-dal-liverpool-2018",
@@ -1080,6 +2660,16 @@
     "source": "Comunicato Amazon, 25 agosto 2014"
   },
   {
+    "id": "affari-amazon-compra-ring-2018",
+    "category": "affari",
+    "title": "Amazon compra Ring (2018)",
+    "subtitle": "Campanelli e videocamere per la casa",
+    "price": 1000000000,
+    "unit": "USD",
+    "note": "Valore riportato per l'acquisizione annunciata a febbraio 2018 e chiusa ad aprile 2018",
+    "source": "Amazon e Ring, comunicati del 2018"
+  },
+  {
     "id": "affari-facebook-compra-instagram-2012",
     "category": "affari",
     "title": "Facebook compra Instagram (2012)",
@@ -1118,6 +2708,26 @@
     "unit": "USD",
     "note": "Valore annunciato a ottobre 2006, pagato interamente in azioni",
     "source": "Comunicato Google, 9 ottobre 2006"
+  },
+  {
+    "id": "affari-facebook-compra-oculus-2014",
+    "category": "affari",
+    "title": "Facebook compra Oculus (2014)",
+    "subtitle": "La realtà virtuale di Oculus Rift",
+    "price": 2000000000,
+    "unit": "USD",
+    "note": "Valore annunciato a marzo 2014: circa 400 milioni in contanti e 1,6 miliardi in azioni, più eventuali traguardi",
+    "source": "Comunicato Facebook, 25 marzo 2014"
+  },
+  {
+    "id": "affari-google-compra-fitbit-2021",
+    "category": "affari",
+    "title": "Google compra Fitbit (2021)",
+    "subtitle": null,
+    "price": 2100000000,
+    "unit": "USD",
+    "note": "7,35 dollari per azione in contanti, annunciato a novembre 2019 e chiuso a gennaio 2021",
+    "source": "Comunicato Google, 1 novembre 2019"
   },
   {
     "id": "affari-luxottica-compra-oakley-2007",
@@ -1200,6 +2810,26 @@
     "source": "Comunicato The Walt Disney Company, 24 gennaio 2006"
   },
   {
+    "id": "affari-microsoft-compra-github-2018",
+    "category": "affari",
+    "title": "Microsoft compra GitHub (2018)",
+    "subtitle": null,
+    "price": 7500000000,
+    "unit": "USD",
+    "note": "Valore annunciato a giugno 2018, pagato in azioni Microsoft; operazione chiusa a ottobre 2018",
+    "source": "Comunicato Microsoft, 4 giugno 2018"
+  },
+  {
+    "id": "affari-microsoft-compra-zenimax-la-casa-di-bethesda-2021",
+    "category": "affari",
+    "title": "Microsoft compra ZeniMax, la casa di Bethesda (2021)",
+    "subtitle": null,
+    "price": 7500000000,
+    "unit": "USD",
+    "note": "In contanti, annunciato a settembre 2020 e chiuso a marzo 2021",
+    "source": "Comunicati Microsoft, 21 settembre 2020 e 9 marzo 2021"
+  },
+  {
     "id": "affari-amazon-compra-lo-studio-mgm-2022",
     "category": "affari",
     "title": "Amazon compra lo studio MGM (2022)",
@@ -1218,6 +2848,26 @@
     "unit": "USD",
     "note": "In contanti, annunciato a maggio 2011, chiuso a ottobre 2011",
     "source": "Comunicato Microsoft, 10 maggio 2011"
+  },
+  {
+    "id": "affari-intuit-compra-mailchimp-2021",
+    "category": "affari",
+    "title": "Intuit compra Mailchimp (2021)",
+    "subtitle": null,
+    "price": 12000000000,
+    "unit": "USD",
+    "note": "Valore in contanti e azioni annunciato a settembre 2021, operazione chiusa a novembre 2021",
+    "source": "Comunicato Intuit, 13 settembre 2021"
+  },
+  {
+    "id": "affari-google-compra-motorola-mobility-2012",
+    "category": "affari",
+    "title": "Google compra Motorola Mobility (2012)",
+    "subtitle": null,
+    "price": 12500000000,
+    "unit": "USD",
+    "note": "40 dollari per azione in contanti, annunciato ad agosto 2011 e chiuso a maggio 2012",
+    "source": "Comunicato Google, 15 agosto 2011"
   },
   {
     "id": "affari-amazon-compra-whole-foods-2017",
@@ -1260,6 +2910,16 @@
     "source": "Comunicato Microsoft, 13 giugno 2016"
   },
   {
+    "id": "affari-salesforce-compra-slack-2021",
+    "category": "affari",
+    "title": "Salesforce compra Slack (2021)",
+    "subtitle": null,
+    "price": 27700000000,
+    "unit": "USD",
+    "note": "Valore dell'operazione in contanti e azioni, annunciata a dicembre 2020 e chiusa a luglio 2021",
+    "source": "Comunicato Salesforce, 1 dicembre 2020"
+  },
+  {
     "id": "affari-google-compra-la-startup-di-cybersicurezza-wiz-2026",
     "category": "affari",
     "title": "Google compra la startup di cybersicurezza Wiz (2026)",
@@ -1268,6 +2928,16 @@
     "unit": "USD",
     "note": "In contanti, annunciato il 18 marzo 2025, chiuso a marzo 2026",
     "source": "Comunicato Alphabet/Google, 18 marzo 2025; annuncio di chiusura, marzo 2026"
+  },
+  {
+    "id": "affari-ibm-compra-red-hat-2019",
+    "category": "affari",
+    "title": "IBM compra Red Hat (2019)",
+    "subtitle": null,
+    "price": 34000000000,
+    "unit": "USD",
+    "note": "190 dollari per azione in contanti, annunciato a ottobre 2018 e chiuso a luglio 2019",
+    "source": "Comunicato IBM, 28 ottobre 2018"
   },
   {
     "id": "affari-mars-compra-kellanova-il-produttore-delle-pringles-2025",
@@ -1288,6 +2958,16 @@
     "unit": "USD",
     "note": "54,20 dollari per azione, accordo di aprile 2022, chiuso il 27 ottobre 2022",
     "source": "Comunicato Twitter, 25 aprile 2022"
+  },
+  {
+    "id": "affari-dell-compra-emc-2016",
+    "category": "affari",
+    "title": "Dell compra EMC (2016)",
+    "subtitle": null,
+    "price": 67000000000,
+    "unit": "USD",
+    "note": "Valore annunciato a ottobre 2015, operazione chiusa a settembre 2016: record per il settore tecnologico all'epoca",
+    "source": "Comunicato Dell, 12 ottobre 2015"
   },
   {
     "id": "affari-microsoft-compra-activision-blizzard-2023",
@@ -1380,6 +3060,36 @@
     "source": "Cinetel (via AGI e Rolling Stone Italia, maggio 2026)"
   },
   {
+    "id": "cinema-quanto-e-costato-girare-oppenheimer",
+    "category": "cinema",
+    "title": "Quanto è costato girare Oppenheimer",
+    "subtitle": "Il budget di produzione",
+    "price": 100000000,
+    "unit": "USD",
+    "note": "Budget di produzione dichiarato per il film del 2023 (Box Office Mojo)",
+    "source": "Box Office Mojo"
+  },
+  {
+    "id": "cinema-quanto-e-costato-girare-barbie",
+    "category": "cinema",
+    "title": "Quanto è costato girare Barbie",
+    "subtitle": "Il budget di produzione",
+    "price": 145000000,
+    "unit": "USD",
+    "note": "Budget di produzione dichiarato per il film del 2023 (Box Office Mojo)",
+    "source": "Box Office Mojo"
+  },
+  {
+    "id": "cinema-quanto-e-costato-girare-dune",
+    "category": "cinema",
+    "title": "Quanto è costato girare Dune",
+    "subtitle": "Il primo film di Denis Villeneuve del 2021",
+    "price": 165000000,
+    "unit": "USD",
+    "note": "Budget di produzione dichiarato per il film del 2021 (Box Office Mojo)",
+    "source": "Box Office Mojo"
+  },
+  {
     "id": "cinema-quanto-e-costato-girare-titanic-1997",
     "category": "cinema",
     "title": "Quanto è costato girare Titanic (1997)",
@@ -1397,6 +3107,26 @@
     "price": 237000000,
     "unit": "USD",
     "note": "Budget di produzione ufficialmente dichiarato, film del 2009 (Box Office Mojo)",
+    "source": "Box Office Mojo"
+  },
+  {
+    "id": "cinema-quanto-e-costato-girare-avengers-endgame",
+    "category": "cinema",
+    "title": "Quanto è costato girare Avengers: Endgame",
+    "subtitle": "Il budget di produzione",
+    "price": 356000000,
+    "unit": "USD",
+    "note": "Budget di produzione dichiarato per il film del 2019 (Box Office Mojo)",
+    "source": "Box Office Mojo"
+  },
+  {
+    "id": "cinema-quanto-e-costato-girare-pirati-dei-caraibi-oltre-i-confini-d",
+    "category": "cinema",
+    "title": "Quanto è costato girare Pirati dei Caraibi: Oltre i confini del mare",
+    "subtitle": "Il budget di produzione",
+    "price": 379000000,
+    "unit": "USD",
+    "note": "Budget di produzione dichiarato per il film del 2011 (Box Office Mojo)",
     "source": "Box Office Mojo"
   },
   {
@@ -1420,6 +3150,16 @@
     "source": "Box Office Mojo"
   },
   {
+    "id": "cinema-incasso-mondiale-de-il-cavaliere-oscuro",
+    "category": "cinema",
+    "title": "Incasso mondiale de Il cavaliere oscuro",
+    "subtitle": "Film di Christopher Nolan del 2008",
+    "price": 1005934907,
+    "unit": "USD",
+    "note": "Incasso mondiale complessivo del film del 2008, riedizioni comprese (Box Office Mojo)",
+    "source": "Box Office Mojo"
+  },
+  {
     "id": "cinema-incasso-mondiale-di-lilo-stitch-2025",
     "category": "cinema",
     "title": "Incasso mondiale di Lilo & Stitch (2025)",
@@ -1437,6 +3177,26 @@
     "price": 1078958629,
     "unit": "USD",
     "note": "Incasso mondiale complessivo (Box Office Mojo, 2019)",
+    "source": "Box Office Mojo"
+  },
+  {
+    "id": "cinema-incasso-mondiale-di-frozen",
+    "category": "cinema",
+    "title": "Incasso mondiale di Frozen",
+    "subtitle": "Il primo film di Elsa e Anna, 2013",
+    "price": 1290000000,
+    "unit": "USD",
+    "note": "Incasso mondiale complessivo del film del 2013, riedizioni comprese (Box Office Mojo)",
+    "source": "Box Office Mojo"
+  },
+  {
+    "id": "cinema-incasso-mondiale-di-harry-potter-e-i-doni-della-morte-parte-",
+    "category": "cinema",
+    "title": "Incasso mondiale di Harry Potter e i Doni della Morte - Parte 2",
+    "subtitle": "Film del 2011",
+    "price": 1342511219,
+    "unit": "USD",
+    "note": "Incasso mondiale complessivo del film del 2011, riedizioni comprese (Box Office Mojo)",
     "source": "Box Office Mojo"
   },
   {
@@ -1460,6 +3220,16 @@
     "source": "Box Office Mojo"
   },
   {
+    "id": "cinema-incasso-mondiale-di-frozen-ii",
+    "category": "cinema",
+    "title": "Incasso mondiale di Frozen II",
+    "subtitle": "Il regno di Arendelle, film del 2019",
+    "price": 1450026933,
+    "unit": "USD",
+    "note": "Incasso mondiale complessivo del film del 2019 (Box Office Mojo)",
+    "source": "Box Office Mojo"
+  },
+  {
     "id": "cinema-incasso-mondiale-di-top-gun-maverick-2022",
     "category": "cinema",
     "title": "Incasso mondiale di Top Gun: Maverick (2022)",
@@ -1467,6 +3237,36 @@
     "price": 1503260455,
     "unit": "USD",
     "note": "Incasso mondiale complessivo (Box Office Mojo, 2022)",
+    "source": "Box Office Mojo"
+  },
+  {
+    "id": "cinema-incasso-mondiale-di-fast-furious-7",
+    "category": "cinema",
+    "title": "Incasso mondiale di Fast & Furious 7",
+    "subtitle": "Film del 2015",
+    "price": 1516045911,
+    "unit": "USD",
+    "note": "Incasso mondiale complessivo del film del 2015 (Box Office Mojo)",
+    "source": "Box Office Mojo"
+  },
+  {
+    "id": "cinema-incasso-mondiale-de-il-re-leone",
+    "category": "cinema",
+    "title": "Incasso mondiale de Il re leone",
+    "subtitle": "Remake in computer grafica del 2019",
+    "price": 1663075401,
+    "unit": "USD",
+    "note": "Incasso mondiale complessivo del film del 2019 (Box Office Mojo)",
+    "source": "Box Office Mojo"
+  },
+  {
+    "id": "cinema-incasso-mondiale-di-jurassic-world",
+    "category": "cinema",
+    "title": "Incasso mondiale di Jurassic World",
+    "subtitle": "Film del 2015",
+    "price": 1671537444,
+    "unit": "USD",
+    "note": "Incasso mondiale complessivo del film del 2015 (Box Office Mojo)",
     "source": "Box Office Mojo"
   },
   {
@@ -1497,6 +3297,26 @@
     "price": 1921426073,
     "unit": "USD",
     "note": "Incasso mondiale complessivo, riedizioni comprese (Box Office Mojo, dato 2026)",
+    "source": "Box Office Mojo"
+  },
+  {
+    "id": "cinema-incasso-mondiale-di-avengers-infinity-war",
+    "category": "cinema",
+    "title": "Incasso mondiale di Avengers: Infinity War",
+    "subtitle": "Film del 2018",
+    "price": 2048359754,
+    "unit": "USD",
+    "note": "Incasso mondiale complessivo del film del 2018 (Box Office Mojo)",
+    "source": "Box Office Mojo"
+  },
+  {
+    "id": "cinema-incasso-mondiale-di-star-wars-il-risveglio-della-forza",
+    "category": "cinema",
+    "title": "Incasso mondiale di Star Wars: Il risveglio della Forza",
+    "subtitle": "Film del 2015",
+    "price": 2071310218,
+    "unit": "USD",
+    "note": "Incasso mondiale complessivo del film del 2015 (Box Office Mojo)",
     "source": "Box Office Mojo"
   },
   {
@@ -1548,6 +3368,46 @@
     "unit": "USD",
     "note": "Incasso mondiale complessivo, riedizioni comprese fino al 2025 (Box Office Mojo, dato ottobre 2026)",
     "source": "Box Office Mojo"
+  },
+  {
+    "id": "aste-la-chitarra-blackie-di-eric-clapton",
+    "category": "aste",
+    "title": "La chitarra Blackie di Eric Clapton",
+    "subtitle": "Fender Stratocaster assemblata, Christie's New York, 2004",
+    "price": 959500,
+    "unit": "USD",
+    "note": "Prezzo finale con commissioni, Christie's New York, 24 giugno 2004; vendita a favore del centro Crossroads",
+    "source": "Christie's"
+  },
+  {
+    "id": "aste-il-pianoforte-di-freddie-mercury",
+    "category": "aste",
+    "title": "Il pianoforte di Freddie Mercury",
+    "subtitle": "Yamaha baby grand, Sotheby's Londra, 2023",
+    "price": 2170000,
+    "unit": "USD",
+    "note": "Valore in dollari riportato per il prezzo finale con commissioni di 1,742 milioni di sterline, Sotheby's Londra, settembre 2023",
+    "source": "Sotheby's, vendita Freddie Mercury: A World of His Own"
+  },
+  {
+    "id": "aste-la-porsche-911-sally-di-cars",
+    "category": "aste",
+    "title": "La Porsche 911 Sally di Cars",
+    "subtitle": "Esemplare unico ispirato a Sally Carrera, RM Sotheby's, 2022",
+    "price": 3600000,
+    "unit": "USD",
+    "note": "Prezzo finale dell'asta benefica RM Sotheby's Monterey, 20 agosto 2022",
+    "source": "RM Sotheby's e Porsche"
+  },
+  {
+    "id": "aste-l-abito-bianco-di-marilyn-monroe",
+    "category": "aste",
+    "title": "L'abito bianco di Marilyn Monroe",
+    "subtitle": "Quello della scena della metropolitana, Profiles in History, 2011",
+    "price": 4600000,
+    "unit": "USD",
+    "note": "Prezzo finale con commissioni dell'asta Profiles in History, giugno 2011",
+    "source": "Profiles in History"
   },
   {
     "id": "aste-la-chitarra-di-kurt-cobain-del-mtv-unplugged",
@@ -1668,6 +3528,16 @@
     "unit": "EUR",
     "note": "Prezzo finale con commissioni, Artcurial a Parigi (Rétromobile), 5 febbraio 2016",
     "source": "Artcurial"
+  },
+  {
+    "id": "aste-le-scarpette-rosse-di-judy-garland-ne-il-mago-di-oz",
+    "category": "aste",
+    "title": "Le scarpette rosse di Judy Garland ne Il mago di Oz",
+    "subtitle": "Uno dei quattro paia superstiti, Heritage Auctions, 2024",
+    "price": 32500000,
+    "unit": "USD",
+    "note": "Prezzo finale con commissioni, Heritage Auctions, 7 dicembre 2024: record per un cimelio cinematografico",
+    "source": "Heritage Auctions"
   },
   {
     "id": "aste-lo-scheletro-di-stegosauro-apex",

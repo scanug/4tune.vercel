@@ -228,7 +228,7 @@
     },
     "wikiUrl": "https://it.wikipedia.org/wiki/Volo_Malaysia_Airlines_17",
     "qid": "Q17374096",
-    "source": "wikidata:P585"
+    "source": "manual"
   },
   {
     "id": "attualita-il-bisagno-esonda-di-nuovo-e-allaga-genova",
@@ -1052,7 +1052,7 @@
     "title": "Muore Avicii",
     "subtitle": "Il DJ di Wake Me Up e Levels",
     "year": 2018,
-    "description": "disc jockey e produttore discografico svedese (1989–2018)",
+    "description": "disc jockey e produttore discografico svedese (1989-2018)",
     "image": {
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Avicii%202014%20003cr.jpg?width=480",
       "credit": "https://commons.wikimedia.org/wiki/File:Avicii_2014_003cr.jpg"
@@ -2288,7 +2288,7 @@
     "title": "Muore Jimmy Carter",
     "subtitle": "Il presidente USA più longevo",
     "year": 2024,
-    "description": "politico statunitense (1924–2024), 39º presidente degli Stati Uniti d'America (1977–1981)",
+    "description": "politico statunitense (1924-2024), 39º presidente degli Stati Uniti d'America (1977-1981)",
     "image": {
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/JimmyCarterPortrait2.jpg?width=480",
       "credit": "https://commons.wikimedia.org/wiki/File:JimmyCarterPortrait2.jpg"
@@ -3941,14 +3941,11 @@
     "title": "Viene fondata la Pirelli",
     "subtitle": "Gomma e pneumatici a Milano",
     "year": 1872,
-    "description": "multinazionale produttrice di pneumatici con quartier generale a Milano, Italia",
-    "image": {
-      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2020%20Pirelli%20headquarters.jpg?width=480",
-      "credit": "https://commons.wikimedia.org/wiki/File:2020_Pirelli_headquarters.jpg"
-    },
-    "wikiUrl": "https://it.wikipedia.org/wiki/Pirelli_(azienda)",
-    "qid": "Q207770",
-    "source": "wikidata:P571"
+    "description": "pagina di disambiguazione di un progetto Wikimedia",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Pirelli",
+    "qid": "Q1278579",
+    "source": "manual"
   },
   {
     "id": "invenzioni-graham-bell-brevetta-il-telefono",
@@ -4178,7 +4175,7 @@
     "title": "I coniugi Curie scoprono il radio",
     "subtitle": "L'elemento radioattivo di Marie e Pierre",
     "year": 1898,
-    "description": "Ra - Elemento chimico con numero atomico 88",
+    "description": "elemento chimico con numero atomico 88",
     "image": {
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Radium226.jpg?width=480",
       "credit": "https://commons.wikimedia.org/wiki/File:Radium226.jpg"
@@ -4978,8 +4975,8 @@
     "year": 1965,
     "description": "azienda di abbigliamento italiana",
     "image": {
-      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/United%20Colors%20of%20Benetton%20in%20Prague.jpg?width=480",
-      "credit": "https://commons.wikimedia.org/wiki/File:United_Colors_of_Benetton_in_Prague.jpg"
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%91%D0%B5%D0%BD%D0%B5%D1%82%D0%BE%D0%BD-%D0%93%D0%B5%D1%82%D0%B8%D0%BD%D0%B3%D0%B5%D0%BD.jpg?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B5%D0%BD%D0%B5%D1%82%D0%BE%D0%BD-%D0%93%D0%B5%D1%82%D0%B8%D0%BD%D0%B3%D0%B5%D0%BD.jpg"
     },
     "wikiUrl": "https://it.wikipedia.org/wiki/Benetton_(azienda)",
     "qid": "Q817139",
@@ -5325,6 +5322,21 @@
     "source": "wikidata:P571"
   },
   {
+    "id": "invenzioni-ryanair-inizia-la-sua-attivita",
+    "category": "invenzioni",
+    "title": "Ryanair inizia la sua attività",
+    "subtitle": "La compagnia aerea low cost irlandese",
+    "year": 1985,
+    "description": "Compagnia aerea low cost irlandese",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ryanair%20Boeing%20737-800%20EI-EBX.jpg?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:Ryanair_Boeing_737-800_EI-EBX.jpg"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/Ryanair",
+    "qid": "Q170614",
+    "source": "wikidata:P571"
+  },
+  {
     "id": "invenzioni-nasce-nespresso",
     "category": "invenzioni",
     "title": "Nasce Nespresso",
@@ -5577,6 +5589,21 @@
     "source": "wikidata:P577"
   },
   {
+    "id": "invenzioni-nasce-booking-com",
+    "category": "invenzioni",
+    "title": "Nasce Booking.com",
+    "subtitle": "Il sito per prenotare hotel e alloggi",
+    "year": 1996,
+    "description": "sito per prenotazioni sistemazioni alberghiere",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Booking.com%20Headquarters2.JPG?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:Booking.com_Headquarters2.JPG"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/Booking.com",
+    "qid": "Q4035313",
+    "source": "wikidata:P571"
+  },
+  {
     "id": "invenzioni-nasce-la-pecora-dolly",
     "category": "invenzioni",
     "title": "Nasce la pecora Dolly",
@@ -5622,6 +5649,36 @@
     "source": "wikidata:P571"
   },
   {
+<<<<<<< Updated upstream
+=======
+<<<<<<< HEAD
+    "id": "invenzioni-nasce-netflix",
+    "category": "invenzioni",
+    "title": "Nasce Netflix",
+    "subtitle": "All'inizio noleggiava DVD per posta",
+    "year": 1997,
+    "description": "azienda operante nella distribuzione via Internet di film e serie televisive",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Netflix",
+    "qid": "Q907311",
+    "source": "manual"
+  },
+  {
+    "id": "invenzioni-nasce-paypal",
+    "category": "invenzioni",
+    "title": "Nasce PayPal",
+    "subtitle": "Il servizio di pagamenti online",
+    "year": 1998,
+    "description": "società americana che offre servizi di pagamento digitale e di trasferimento di denaro tramite Internet",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/PayPal",
+    "qid": "Q483959",
+    "source": "wikidata:P571"
+  },
+  {
+=======
+>>>>>>> 377ac7010cda5d54a56d68788cd2c61d05620670
+>>>>>>> Stashed changes
     "id": "invenzioni-viene-fondata-google",
     "category": "invenzioni",
     "title": "Viene fondata Google",
@@ -5667,6 +5724,21 @@
     "source": "wikidata:P577"
   },
   {
+    "id": "invenzioni-nasce-tripadvisor",
+    "category": "invenzioni",
+    "title": "Nasce Tripadvisor",
+    "subtitle": "Recensioni di viaggiatori su hotel e ristoranti",
+    "year": 2000,
+    "description": "sito web statunitense di recensioni",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/TripAdvisor%20Headquarters%20in%20Needham%2C%20MA.jpg?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:TripAdvisor_Headquarters_in_Needham%2C_MA.jpg"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/Tripadvisor",
+    "qid": "Q1770710",
+    "source": "wikidata:P571"
+  },
+  {
     "id": "invenzioni-viene-presentato-il-nokia-3310",
     "category": "invenzioni",
     "title": "Viene presentato il Nokia 3310",
@@ -5710,6 +5782,21 @@
     "wikiUrl": "https://it.wikipedia.org/wiki/Xbox",
     "qid": "Q132020",
     "source": "wikidata:P577"
+  },
+  {
+    "id": "invenzioni-nasce-just-eat",
+    "category": "invenzioni",
+    "title": "Nasce Just Eat",
+    "subtitle": "La piattaforma per ordinare cibo a domicilio",
+    "year": 2001,
+    "description": "azienda britannica di consegne di cibo a domicilio",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Just%20Eat%20Takeaway%20Logo%206.2020.svg?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:Just_Eat_Takeaway_Logo_6.2020.svg"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/Just_Eat",
+    "qid": "Q6315697",
+    "source": "manual"
   },
   {
     "id": "invenzioni-nasce-wikipedia",
@@ -6006,6 +6093,18 @@
     "source": "wikidata:P571"
   },
   {
+    "id": "invenzioni-nasce-vinted",
+    "category": "invenzioni",
+    "title": "Nasce Vinted",
+    "subtitle": "L'app per comprare e vendere vestiti usati",
+    "year": 2008,
+    "description": "Piattaforma di vendita online lituana",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Vinted",
+    "qid": "Q11935495",
+    "source": "wikidata:P571"
+  },
+  {
     "id": "invenzioni-nasce-il-bitcoin",
     "category": "invenzioni",
     "title": "Nasce il Bitcoin",
@@ -6015,6 +6114,18 @@
     "image": null,
     "wikiUrl": "https://it.wikipedia.org/wiki/Bitcoin",
     "qid": "Q131723",
+    "source": "wikidata:P571"
+  },
+  {
+    "id": "invenzioni-nasce-kickstarter",
+    "category": "invenzioni",
+    "title": "Nasce Kickstarter",
+    "subtitle": "Il crowdfunding per progetti creativi",
+    "year": 2009,
+    "description": "sito web di crowd funding",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Kickstarter",
+    "qid": "Q34755",
     "source": "wikidata:P571"
   },
   {
@@ -6060,6 +6171,18 @@
     "source": "wikidata:P577"
   },
   {
+    "id": "invenzioni-nasce-gofundme",
+    "category": "invenzioni",
+    "title": "Nasce GoFundMe",
+    "subtitle": "La piattaforma delle raccolte fondi",
+    "year": 2010,
+    "description": "piattaforma di crowdfunding",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/GoFundMe",
+    "qid": "Q5574625",
+    "source": "wikidata:P571"
+  },
+  {
     "id": "invenzioni-nasce-instagram",
     "category": "invenzioni",
     "title": "Nasce Instagram",
@@ -6085,6 +6208,21 @@
     "wikiUrl": "https://it.wikipedia.org/wiki/Pinterest",
     "qid": "Q255381",
     "source": "wikidata:P571"
+  },
+  {
+    "id": "invenzioni-nasce-duolingo",
+    "category": "invenzioni",
+    "title": "Nasce Duolingo",
+    "subtitle": "L'app per imparare le lingue col gufo verde",
+    "year": 2011,
+    "description": "piattaforma per l'apprendimento di lingue",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Duolingo%2C%20mem-referenco%2C%201.jpeg?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:Duolingo%2C_mem-referenco%2C_1.jpeg"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/Duolingo",
+    "qid": "Q2918660",
+    "source": "manual"
   },
   {
     "id": "invenzioni-nasce-snapchat",
@@ -6156,6 +6294,69 @@
     "source": "wikidata:P577"
   },
   {
+    "id": "invenzioni-nasce-canva",
+    "category": "invenzioni",
+    "title": "Nasce Canva",
+    "subtitle": "La piattaforma per grafiche e presentazioni",
+    "year": 2013,
+    "description": "Piattaforma online per la progettazione grafica",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Canva",
+    "qid": "Q23498528",
+    "source": "wikidata:P571"
+  },
+  {
+    "id": "invenzioni-nasce-deliveroo",
+    "category": "invenzioni",
+    "title": "Nasce Deliveroo",
+    "subtitle": "La consegna di cibo a domicilio",
+    "year": 2013,
+    "description": "compagnia di consegna di cibo a domicilio britannica",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A%20Deliveroo%20cyclist%20in%20London%2C%20UK.jpg?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:A_Deliveroo_cyclist_in_London%2C_UK.jpg"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/Deliveroo",
+    "qid": "Q22000919",
+    "source": "wikidata:P571"
+  },
+  {
+    "id": "invenzioni-nasce-patreon",
+    "category": "invenzioni",
+    "title": "Nasce Patreon",
+    "subtitle": "Il sostegno in abbonamento ai creatori",
+    "year": 2013,
+    "description": "piattaforma di crowdfunding",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Patreon",
+    "qid": "Q15861362",
+    "source": "wikidata:P571"
+  },
+  {
+    "id": "invenzioni-nasce-satispay",
+    "category": "invenzioni",
+    "title": "Nasce Satispay",
+    "subtitle": "L'app italiana per pagare dal telefono",
+    "year": 2013,
+    "description": "società italiana fondata nel 2013",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Satispay",
+    "qid": "Q63515764",
+    "source": "wikidata:P571"
+  },
+  {
+    "id": "invenzioni-nasce-slack",
+    "category": "invenzioni",
+    "title": "Nasce Slack",
+    "subtitle": "La chat di gruppo per il lavoro",
+    "year": 2013,
+    "description": "Software",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Slack_(software)",
+    "qid": "Q17130715",
+    "source": "wikidata:P571"
+  },
+  {
     "id": "invenzioni-nasce-telegram",
     "category": "invenzioni",
     "title": "Nasce Telegram",
@@ -6169,6 +6370,36 @@
     "wikiUrl": "https://it.wikipedia.org/wiki/Telegram",
     "qid": "Q15616276",
     "source": "wikidata:P571"
+  },
+  {
+    "id": "invenzioni-nasce-zoom",
+    "category": "invenzioni",
+    "title": "Nasce Zoom",
+    "subtitle": "La piattaforma delle videochiamate",
+    "year": 2013,
+    "description": "software",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zoom%20participants%20Bubrikh%20readings%202020%20conference.png?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:Zoom_participants_Bubrikh_readings_2020_conference.png"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/Zoom_(software)",
+    "qid": "Q94979732",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "invenzioni-viene-lanciato-apple-pay",
+    "category": "invenzioni",
+    "title": "Viene lanciato Apple Pay",
+    "subtitle": "I pagamenti contactless di Apple",
+    "year": 2014,
+    "description": "metodo di pagamento",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Apple-payment-square.jpg?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:Apple-payment-square.jpg"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/Apple_Pay",
+    "qid": "Q18010990",
+    "source": "manual"
   },
   {
     "id": "invenzioni-esce-il-primo-apple-watch",
@@ -6196,6 +6427,36 @@
     "wikiUrl": "https://it.wikipedia.org/wiki/Discord",
     "qid": "Q22907849",
     "source": "wikidata:P571"
+  },
+  {
+    "id": "invenzioni-nasce-glovo",
+    "category": "invenzioni",
+    "title": "Nasce Glovo",
+    "subtitle": "Le consegne a domicilio con i corrieri in giallo",
+    "year": 2015,
+    "description": "startup spagnola di consegne di cibo a domicilio",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Glovo%20Rider%20-%20Gran%20Via%20-%20Madrid%2002.jpg?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:Glovo_Rider_-_Gran_Via_-_Madrid_02.jpg"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/Glovo",
+    "qid": "Q30899488",
+    "source": "manual"
+  },
+  {
+    "id": "invenzioni-nasce-revolut",
+    "category": "invenzioni",
+    "title": "Nasce Revolut",
+    "subtitle": "L'app per pagamenti e cambio valuta",
+    "year": 2015,
+    "description": "societa che offre servizi di pagamento e investimenti internazionali",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/London%20Revolut.jpg?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:London_Revolut.jpg"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/Revolut",
+    "qid": "Q22908307",
+    "source": "manual"
   },
   {
     "id": "invenzioni-viene-fondata-openai",
@@ -6243,6 +6504,33 @@
     "source": "wikidata:P571"
   },
   {
+    "id": "invenzioni-nasce-figma",
+    "category": "invenzioni",
+    "title": "Nasce Figma",
+    "subtitle": "Il design di interfacce direttamente nel browser",
+    "year": 2016,
+    "description": null,
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Figma%20Mirai%20Pre-orders%20Open!.jpg?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:Figma_Mirai_Pre-orders_Open!.jpg"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/Figma",
+    "qid": "Q307650",
+    "source": "manual"
+  },
+  {
+    "id": "invenzioni-nasce-onlyfans",
+    "category": "invenzioni",
+    "title": "Nasce OnlyFans",
+    "subtitle": "La piattaforma dei contenuti in abbonamento",
+    "year": 2016,
+    "description": "sito Internet di servizi su abbonamento",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/OnlyFans",
+    "qid": "Q61707579",
+    "source": "wikidata:P571"
+  },
+  {
     "id": "invenzioni-esce-il-nintendo-switch",
     "category": "invenzioni",
     "title": "Esce il Nintendo Switch",
@@ -6255,6 +6543,60 @@
     },
     "wikiUrl": "https://it.wikipedia.org/wiki/Nintendo_Switch",
     "qid": "Q19610114",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "invenzioni-nasce-microsoft-teams",
+    "category": "invenzioni",
+    "title": "Nasce Microsoft Teams",
+    "subtitle": "Le chat e le videochiamate di Microsoft",
+    "year": 2017,
+    "description": "client di messaggistica istantanea",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Microsoft_Teams",
+    "qid": "Q28406404",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "invenzioni-esce-il-primo-samsung-galaxy-fold",
+    "category": "invenzioni",
+    "title": "Esce il primo Samsung Galaxy Fold",
+    "subtitle": "Lo smartphone con schermo pieghevole",
+    "year": 2019,
+    "description": "smartphone Samsung del 2019",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Galaxy%20Fold%20-%201.jpg?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:Galaxy_Fold_-_1.jpg"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/Samsung_Galaxy_Fold",
+    "qid": "Q61783122",
+    "source": "manual"
+  },
+  {
+    "id": "invenzioni-nasce-bereal",
+    "category": "invenzioni",
+    "title": "Nasce BeReal",
+    "subtitle": "Una foto al giorno, quando arriva la notifica",
+    "year": 2019,
+    "description": "applicazione mobile",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/BeReal",
+    "qid": "Q111947460",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "invenzioni-tesla-presenta-il-cybertruck",
+    "category": "invenzioni",
+    "title": "Tesla presenta il Cybertruck",
+    "subtitle": "Il pick-up elettrico dalle linee spigolose",
+    "year": 2019,
+    "description": null,
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2024%20Tesla%20Cybertruck%20Foundation%20Series%2C%20front%20left%20(Greenwich).jpg?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:2024_Tesla_Cybertruck_Foundation_Series%2C_front_left_(Greenwich).jpg"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/Tesla_Cybertruck",
+    "qid": "Q66311587",
     "source": "wikidata:P577"
   },
   {
@@ -6273,6 +6615,33 @@
     "source": "wikidata:P577"
   },
   {
+    "id": "invenzioni-nasce-clubhouse",
+    "category": "invenzioni",
+    "title": "Nasce Clubhouse",
+    "subtitle": "Il social delle stanze audio",
+    "year": 2020,
+    "description": null,
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Clubhouse_(app)",
+    "qid": "Q104101703",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "invenzioni-esce-apple-airtag",
+    "category": "invenzioni",
+    "title": "Esce Apple AirTag",
+    "subtitle": "Il piccolo localizzatore per chiavi e oggetti",
+    "year": 2021,
+    "description": "dispositivo per rintracciare oggetti",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Apple%20AirTag.svg?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:Apple_AirTag.svg"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/AirTag",
+    "qid": "Q96371582",
+    "source": "manual"
+  },
+  {
     "id": "invenzioni-viene-lanciato-chatgpt",
     "category": "invenzioni",
     "title": "Viene lanciato ChatGPT",
@@ -6285,6 +6654,93 @@
     },
     "wikiUrl": "https://it.wikipedia.org/wiki/ChatGPT",
     "qid": "Q115564437",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "invenzioni-nasce-threads",
+    "category": "invenzioni",
+    "title": "Nasce Threads",
+    "subtitle": "Il social di Meta collegato a Instagram",
+    "year": 2023,
+    "description": "social network di microblogging sviluppato da Meta",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Threads.ing.jpg?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:Threads.ing.jpg"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/Threads_(social_network)",
+    "qid": "Q120281745",
+    "source": "wikidata:P571"
+  },
+  {
+    "id": "invenzioni-viene-fondata-deepseek",
+    "category": "invenzioni",
+    "title": "Viene fondata DeepSeek",
+    "subtitle": "L'azienda cinese di intelligenza artificiale",
+    "year": 2023,
+    "description": "azienda cinese di intelligenza artificiale",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/DeepSeek",
+    "qid": "Q131577453",
+    "source": "wikidata:P571"
+  },
+  {
+    "id": "invenzioni-viene-lanciato-microsoft-copilot",
+    "category": "invenzioni",
+    "title": "Viene lanciato Microsoft Copilot",
+    "subtitle": "L'assistente di intelligenza artificiale di Microsoft",
+    "year": 2023,
+    "description": "chatbot di Microsoft",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wikipedia%20Bing%20Chat%20Feature.png?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:Wikipedia_Bing_Chat_Feature.png"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/Microsoft_Copilot",
+    "qid": "Q116793893",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "invenzioni-esce-apple-vision-pro",
+    "category": "invenzioni",
+    "title": "Esce Apple Vision Pro",
+    "subtitle": "Il visore per la realtà mista di Apple",
+    "year": 2024,
+    "description": "occhiali per la realtà mista di Apple",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Apple%20Vision%20Pro%20with%20charger%20(cropped).jpg?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:Apple_Vision_Pro_with_charger_(cropped).jpg"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/Apple_Vision_Pro",
+    "qid": "Q117715451",
+    "source": "manual"
+  },
+  {
+    "id": "invenzioni-esce-l-iphone-16",
+    "category": "invenzioni",
+    "title": "Esce l'iPhone 16",
+    "subtitle": "La generazione Apple con Camera Control",
+    "year": 2024,
+    "description": "smartphone dell'Apple",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/IPhone%2016%20Vector.svg?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:IPhone_16_Vector.svg"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/IPhone_16",
+    "qid": "Q130267745",
+    "source": "manual"
+  },
+  {
+    "id": "invenzioni-esce-il-nintendo-switch-2",
+    "category": "invenzioni",
+    "title": "Esce il Nintendo Switch 2",
+    "subtitle": "La console ibrida successiva a Switch",
+    "year": 2025,
+    "description": "console ibrida per videogiochi prodotta da Nintendo",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nintendo%20Switch%202%20console%20in%20handheld%20mode.png?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_console_in_handheld_mode.png"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/Nintendo_Switch_2",
+    "qid": "Q122761124",
     "source": "wikidata:P577"
   },
   {
@@ -6345,6 +6801,21 @@
     },
     "wikiUrl": "https://it.wikipedia.org/wiki/Ladri_di_biciclette",
     "qid": "Q172837",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "media-esce-al-cinema-poveri-ma-belli",
+    "category": "media",
+    "title": "Esce al cinema Poveri ma belli",
+    "subtitle": "Il film di Dino Risi con Renato Salvatori",
+    "year": 1957,
+    "description": "film del 1957 diretto da Dino Risi",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Poveri%20ma%20belli.png?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:Poveri_ma_belli.png"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/Poveri_ma_belli",
+    "qid": "Q1074846",
     "source": "wikidata:P577"
   },
   {
@@ -6459,6 +6930,21 @@
     },
     "wikiUrl": "https://it.wikipedia.org/wiki/Pong",
     "qid": "Q216293",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "media-esce-al-cinema-amici-miei",
+    "category": "media",
+    "title": "Esce al cinema Amici miei",
+    "subtitle": "Il capolavoro di Mario Monicelli",
+    "year": 1975,
+    "description": "film del 1975 diretto da Mario Monicelli",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Amici%20miei%2018.png?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:Amici_miei_18.png"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/Amici_miei",
+    "qid": "Q80617",
     "source": "wikidata:P577"
   },
   {
@@ -6627,6 +7113,18 @@
     "source": "wikidata:P580"
   },
   {
+    "id": "media-esce-al-cinema-una-poltrona-per-due",
+    "category": "media",
+    "title": "Esce al cinema Una poltrona per due",
+    "subtitle": "Eddie Murphy e Dan Aykroyd",
+    "year": 1983,
+    "description": "film del 1983 diretto da John Landis",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Una_poltrona_per_due",
+    "qid": "Q504151",
+    "source": "wikidata:P577"
+  },
+  {
     "id": "media-esce-al-cinema-vacanze-di-natale",
     "category": "media",
     "title": "Esce al cinema Vacanze di Natale",
@@ -6678,6 +7176,8 @@
     "source": "wikidata:P577"
   },
   {
+<<<<<<< HEAD
+=======
     "id": "media-esce-il-videogioco-tetris",
     "category": "media",
     "title": "Esce il videogioco Tetris",
@@ -6693,6 +7193,7 @@
     "source": "manual"
   },
   {
+>>>>>>> 377ac7010cda5d54a56d68788cd2c61d05620670
     "id": "media-esce-al-cinema-ritorno-al-futuro",
     "category": "media",
     "title": "Esce al cinema Ritorno al futuro",
@@ -6717,6 +7218,21 @@
     },
     "wikiUrl": "https://it.wikipedia.org/wiki/Super_Mario_Bros.",
     "qid": "Q11168",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "media-esce-il-videogioco-tetris",
+    "category": "media",
+    "title": "Esce il videogioco Tetris",
+    "subtitle": "Di Aleksej Pažitnov",
+    "year": 1985,
+    "description": "videogioco di logica e ragionamento",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Emacs%20Tetris%20vector%20based%20detail.svg?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:Emacs_Tetris_vector_based_detail.svg"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/Tetris",
+    "qid": "Q71910",
     "source": "wikidata:P577"
   },
   {
@@ -6831,6 +7347,21 @@
     "source": "wikidata:P580"
   },
   {
+    "id": "media-esce-al-cinema-batman",
+    "category": "media",
+    "title": "Esce al cinema Batman",
+    "subtitle": "Il film di Tim Burton con Michael Keaton",
+    "year": 1989,
+    "description": "film del 1989 diretto da Tim Burton",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Batman%20cossplay.JPG?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:Batman_cossplay.JPG"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/Batman_(film_1989)",
+    "qid": "Q116852",
+    "source": "wikidata:P577"
+  },
+  {
     "id": "media-debutta-la-serie-beverly-hills-90210",
     "category": "media",
     "title": "Debutta la serie Beverly Hills 90210",
@@ -6870,6 +7401,21 @@
     "source": "wikidata:P580"
   },
   {
+    "id": "media-esce-al-cinema-ghost-fantasma",
+    "category": "media",
+    "title": "Esce al cinema Ghost - Fantasma",
+    "subtitle": "Patrick Swayze e Demi Moore",
+    "year": 1990,
+    "description": "film del 1990 diretto da Jerry Zucker",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ghost%20opening%20title.jpg?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:Ghost_opening_title.jpg"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/Ghost_-_Fantasma",
+    "qid": "Q49003",
+    "source": "wikidata:P577"
+  },
+  {
     "id": "media-esce-al-cinema-mamma-ho-perso-l-aereo",
     "category": "media",
     "title": "Esce al cinema Mamma, ho perso l'aereo",
@@ -6895,6 +7441,18 @@
     "wikiUrl": "https://it.wikipedia.org/wiki/Mai_dire_Gol",
     "qid": "Q3843474",
     "source": "wikidata:P580"
+  },
+  {
+    "id": "media-esce-al-cinema-hook-capitan-uncino",
+    "category": "media",
+    "title": "Esce al cinema Hook - Capitan Uncino",
+    "subtitle": "Robin Williams è Peter Pan",
+    "year": 1991,
+    "description": "film del 1991 diretto da Steven Spielberg",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Hook_-_Capitan_Uncino",
+    "qid": "Q646389",
+    "source": "wikidata:P577"
   },
   {
     "id": "media-esce-al-cinema-il-silenzio-degli-innocenti",
@@ -6972,6 +7530,30 @@
     "source": "wikidata:P580"
   },
   {
+    "id": "media-esce-al-cinema-aladdin",
+    "category": "media",
+    "title": "Esce al cinema Aladdin",
+    "subtitle": "Il classico Disney del Genio",
+    "year": 1992,
+    "description": "film d'animazione del 1992 diretto da John Musker e Ron Clements",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Aladdin_(film_1992)",
+    "qid": "Q215518",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "media-esce-al-cinema-dracula-di-bram-stoker",
+    "category": "media",
+    "title": "Esce al cinema Dracula di Bram Stoker",
+    "subtitle": "Il film di Francis Ford Coppola",
+    "year": 1992,
+    "description": "film del 1992 diretto da Francis Ford Coppola",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Dracula_di_Bram_Stoker",
+    "qid": "Q107325",
+    "source": "wikidata:P577"
+  },
+  {
     "id": "media-esce-il-videogioco-mortal-kombat",
     "category": "media",
     "title": "Esce il videogioco Mortal Kombat",
@@ -7023,6 +7605,18 @@
     "image": null,
     "wikiUrl": "https://it.wikipedia.org/wiki/Jurassic_Park_(film)",
     "qid": "Q167726",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "media-esce-al-cinema-mrs-doubtfire",
+    "category": "media",
+    "title": "Esce al cinema Mrs. Doubtfire",
+    "subtitle": "Robin Williams travestito da tata",
+    "year": 1993,
+    "description": "film del 1993 diretto da Chris Columbus",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Mrs._Doubtfire_-_Mammo_per_sempre",
+    "qid": "Q483852",
     "source": "wikidata:P577"
   },
   {
@@ -7107,6 +7701,33 @@
     "source": "wikidata:P577"
   },
   {
+    "id": "media-esce-al-cinema-speed",
+    "category": "media",
+    "title": "Esce al cinema Speed",
+    "subtitle": "Keanu Reeves e Sandra Bullock sull'autobus",
+    "year": 1994,
+    "description": "film del 1994 diretto da Jan de Bont",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Speed_(film_1994)",
+    "qid": "Q108006",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "media-esce-al-cinema-braveheart",
+    "category": "media",
+    "title": "Esce al cinema Braveheart",
+    "subtitle": "Mel Gibson è William Wallace",
+    "year": 1995,
+    "description": "film del 1995 diretto da Mel Gibson",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mel%20Gibson%20on%20the%20set%20of%20Braveheart%2C%201995.jpg?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:Mel_Gibson_on_the_set_of_Braveheart%2C_1995.jpg"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/Braveheart_-_Cuore_impavido",
+    "qid": "Q162729",
+    "source": "wikidata:P577"
+  },
+  {
     "id": "media-esce-al-cinema-toy-story",
     "category": "media",
     "title": "Esce al cinema Toy Story",
@@ -7140,6 +7761,18 @@
     "image": null,
     "wikiUrl": "https://it.wikipedia.org/wiki/Il_ciclone_(film)",
     "qid": "Q3793425",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "media-esce-al-cinema-mission-impossible",
+    "category": "media",
+    "title": "Esce al cinema Mission: Impossible",
+    "subtitle": "Il primo film con Ethan Hunt",
+    "year": 1996,
+    "description": "film del 1996 diretto da Brian De Palma",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Mission%3A_Impossible",
+    "qid": "Q1741232",
     "source": "wikidata:P577"
   },
   {
@@ -7236,6 +7869,18 @@
     "image": null,
     "wikiUrl": "https://it.wikipedia.org/wiki/La_vita_%C3%A8_bella",
     "qid": "Q19355",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "media-esce-al-cinema-men-in-black",
+    "category": "media",
+    "title": "Esce al cinema Men in Black",
+    "subtitle": "Will Smith e Tommy Lee Jones",
+    "year": 1997,
+    "description": "film del 1997 diretto da Barry Sonnenfeld",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Men_in_Black_(film_1997)",
+    "qid": "Q51416",
     "source": "wikidata:P577"
   },
   {
@@ -7338,6 +7983,33 @@
     "source": "wikidata:P580"
   },
   {
+    "id": "media-esce-al-cinema-armageddon",
+    "category": "media",
+    "title": "Esce al cinema Armageddon",
+    "subtitle": "Bruce Willis contro l'asteroide",
+    "year": 1998,
+    "description": "film del 1998 diretto da Michael Bay",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ArmageddonPremiere98.jpg?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:ArmageddonPremiere98.jpg"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/Armageddon_-_Giudizio_finale",
+    "qid": "Q208344",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "media-esce-al-cinema-salvate-il-soldato-ryan",
+    "category": "media",
+    "title": "Esce al cinema Salvate il soldato Ryan",
+    "subtitle": "Il film di guerra di Steven Spielberg",
+    "year": 1998,
+    "description": "film del 1998 diretto da Steven Spielberg",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Salvate_il_soldato_Ryan",
+    "qid": "Q165817",
+    "source": "wikidata:P577"
+  },
+  {
     "id": "media-esce-il-videogioco-half-life",
     "category": "media",
     "title": "Esce il videogioco Half-Life",
@@ -7371,6 +8043,18 @@
     "image": null,
     "wikiUrl": "https://it.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Ocarina_of_Time",
     "qid": "Q213911",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "media-escono-in-europa-i-videogiochi-pokemon-rosso-e-blu",
+    "category": "media",
+    "title": "Escono in Europa i videogiochi Pokémon Rosso e Blu",
+    "subtitle": "La prima generazione arriva su Game Boy",
+    "year": 1998,
+    "description": "videogiochi del 1998",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Pok%C3%A9mon_Rosso_e_Blu",
+    "qid": "Q637137",
     "source": "wikidata:P577"
   },
   {
@@ -7423,6 +8107,18 @@
     "wikiUrl": "https://it.wikipedia.org/wiki/SpongeBob",
     "qid": "Q83279",
     "source": "wikidata:P580"
+  },
+  {
+    "id": "media-esce-al-cinema-american-beauty",
+    "category": "media",
+    "title": "Esce al cinema American Beauty",
+    "subtitle": "Kevin Spacey, premio Oscar al miglior film",
+    "year": 1999,
+    "description": "film del 1999 diretto da Sam Mendes",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/American_Beauty",
+    "qid": "Q25139",
+    "source": "wikidata:P577"
   },
   {
     "id": "media-esce-al-cinema-fight-club",
@@ -7500,6 +8196,18 @@
     "image": null,
     "wikiUrl": "https://it.wikipedia.org/wiki/Il_gladiatore",
     "qid": "Q128518",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "media-esce-al-cinema-x-men",
+    "category": "media",
+    "title": "Esce al cinema X-Men",
+    "subtitle": "Il primo film degli X-Men",
+    "year": 2000,
+    "description": "film del 2000 diretto da Bryan Singer",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/X-Men_(film)",
+    "qid": "Q106182",
     "source": "wikidata:P577"
   },
   {
@@ -7590,6 +8298,21 @@
     "source": "wikidata:P577"
   },
   {
+    "id": "media-esce-al-cinema-ocean-s-eleven",
+    "category": "media",
+    "title": "Esce al cinema Ocean's Eleven",
+    "subtitle": "George Clooney e la rapina al casinò",
+    "year": 2001,
+    "description": "film del 2001 diretto da Steven Soderbergh",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pitt%20Clooney%20Damon.jpg?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:Pitt_Clooney_Damon.jpg"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/Ocean's_Eleven_-_Fate_il_vostro_gioco",
+    "qid": "Q205447",
+    "source": "wikidata:P577"
+  },
+  {
     "id": "media-esce-al-cinema-shrek",
     "category": "media",
     "title": "Esce al cinema Shrek",
@@ -7629,6 +8352,18 @@
     "source": "wikidata:P577"
   },
   {
+    "id": "media-esce-al-cinema-the-ring",
+    "category": "media",
+    "title": "Esce al cinema The Ring",
+    "subtitle": "La videocassetta e Samara",
+    "year": 2002,
+    "description": "film del 2002 diretto da Gore Verbinski",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/The_Ring_(film_2002)",
+    "qid": "Q212804",
+    "source": "wikidata:P577"
+  },
+  {
     "id": "media-esce-il-videogioco-grand-theft-auto-vice-city",
     "category": "media",
     "title": "Esce il videogioco Grand Theft Auto: Vice City",
@@ -7658,7 +8393,7 @@
     "title": "Esce al cinema Alla ricerca di Nemo",
     "subtitle": "Il pesce pagliaccio della Pixar",
     "year": 2003,
-    "description": "film d'animazione del 2003 diretto da Andrew Stanton e Lee Unkrich",
+    "description": "film d'animazione del 2003 diretto da Andrew Stanton",
     "image": null,
     "wikiUrl": "https://it.wikipedia.org/wiki/Alla_ricerca_di_Nemo",
     "qid": "Q132863",
@@ -7729,6 +8464,51 @@
     "wikiUrl": "https://it.wikipedia.org/wiki/Lost_(serie_televisiva)",
     "qid": "Q23567",
     "source": "wikidata:P580"
+  },
+  {
+    "id": "media-esce-al-cinema-gli-incredibili",
+    "category": "media",
+    "title": "Esce al cinema Gli Incredibili",
+    "subtitle": "La famiglia di supereroi Pixar",
+    "year": 2004,
+    "description": "film d'animazione del 2004 diretto da Brad Bird",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Disney%20on%20Ice%20-%20The%20Incredibles.jpg?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:Disney_on_Ice_-_The_Incredibles.jpg"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/Gli_Incredibili_-_Una_%22normale%22_famiglia_di_supereroi",
+    "qid": "Q213326",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "media-esce-al-cinema-kill-bill-volume-2",
+    "category": "media",
+    "title": "Esce al cinema Kill Bill: Volume 2",
+    "subtitle": "La sposa di Uma Thurman contro Bill",
+    "year": 2004,
+    "description": "film del 2004 diretto da Quentin Tarantino",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Killbill-vol2-logo.svg?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:Killbill-vol2-logo.svg"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/Kill_Bill%3A_Volume_2",
+    "qid": "Q928019",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "media-esce-al-cinema-million-dollar-baby",
+    "category": "media",
+    "title": "Esce al cinema Million Dollar Baby",
+    "subtitle": "Clint Eastwood e Hilary Swank",
+    "year": 2004,
+    "description": "film del 2004 diretto da Clint Eastwood",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Maggie'%20boxing%20gloves%20(Million%20dollar%20baby)%20Warner%20Bros.%20Studio%20Tour%20Hollywood.jpg?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:Maggie'_boxing_gloves_(Million_dollar_baby)_Warner_Bros._Studio_Tour_Hollywood.jpg"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/Million_Dollar_Baby",
+    "qid": "Q184255",
+    "source": "wikidata:P577"
   },
   {
     "id": "media-esce-al-cinema-tre-metri-sopra-il-cielo",
@@ -7806,6 +8586,21 @@
     "source": "wikidata:P580"
   },
   {
+    "id": "media-esce-al-cinema-la-fabbrica-di-cioccolato",
+    "category": "media",
+    "title": "Esce al cinema La fabbrica di cioccolato",
+    "subtitle": "Johnny Depp è Willy Wonka",
+    "year": 2005,
+    "description": "film del 2005 diretto da Tim Burton",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dragon%20Con%202016%20Charlie%20and%20the%20Chocolate%20Factory%20cosplayers.jpg?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:Dragon_Con_2016_Charlie_and_the_Chocolate_Factory_cosplayers.jpg"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/La_fabbrica_di_cioccolato_(film)",
+    "qid": "Q218235",
+    "source": "wikidata:P577"
+  },
+  {
     "id": "media-esce-il-videogioco-god-of-war",
     "category": "media",
     "title": "Esce il videogioco God of War",
@@ -7854,6 +8649,18 @@
     "source": "wikidata:P577"
   },
   {
+    "id": "media-esce-al-cinema-the-departed",
+    "category": "media",
+    "title": "Esce al cinema The Departed",
+    "subtitle": "Scorsese, DiCaprio e Matt Damon",
+    "year": 2006,
+    "description": "film del 2006 diretto da Martin Scorsese",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/The_Departed_-_Il_bene_e_il_male",
+    "qid": "Q172975",
+    "source": "wikidata:P577"
+  },
+  {
     "id": "media-esce-il-videogioco-wii-sports",
     "category": "media",
     "title": "Esce il videogioco Wii Sports",
@@ -7897,6 +8704,30 @@
     "wikiUrl": "https://it.wikipedia.org/wiki/The_Big_Bang_Theory",
     "qid": "Q8539",
     "source": "wikidata:P580"
+  },
+  {
+    "id": "media-esce-al-cinema-300",
+    "category": "media",
+    "title": "Esce al cinema 300",
+    "subtitle": "Gerard Butler è Leonida",
+    "year": 2007,
+    "description": "film del 2007 diretto da Zack Snyder",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/300_(film)",
+    "qid": "Q131390",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "media-esce-al-cinema-ratatouille",
+    "category": "media",
+    "title": "Esce al cinema Ratatouille",
+    "subtitle": "Remy, il topo chef della Pixar",
+    "year": 2007,
+    "description": "film d'animazione del 2007 diretto da Brad Bird e Jan Pinkava",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Ratatouille_(film)",
+    "qid": "Q170035",
+    "source": "wikidata:P577"
   },
   {
     "id": "media-esce-il-videogioco-assassin-s-creed",
@@ -7959,6 +8790,21 @@
     "source": "wikidata:P580"
   },
   {
+    "id": "media-esce-al-cinema-gran-torino",
+    "category": "media",
+    "title": "Esce al cinema Gran Torino",
+    "subtitle": "Clint Eastwood e la sua Ford Gran Torino",
+    "year": 2008,
+    "description": "film del 2008 diretto da Clint Eastwood",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gran-torino-509e76b22e77f.png?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:Gran-torino-509e76b22e77f.png"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/Gran_Torino",
+    "qid": "Q126699",
+    "source": "wikidata:P577"
+  },
+  {
     "id": "media-esce-al-cinema-il-cavaliere-oscuro",
     "category": "media",
     "title": "Esce al cinema Il cavaliere oscuro",
@@ -7980,6 +8826,30 @@
     "image": null,
     "wikiUrl": "https://it.wikipedia.org/wiki/Il_divo_(film)",
     "qid": "Q115385",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "media-esce-al-cinema-iron-man",
+    "category": "media",
+    "title": "Esce al cinema Iron Man",
+    "subtitle": "Robert Downey Jr. è Tony Stark",
+    "year": 2008,
+    "description": "film del 2008 diretto da Jon Favreau",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Iron_Man_(film)",
+    "qid": "Q192724",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "media-esce-al-cinema-the-millionaire",
+    "category": "media",
+    "title": "Esce al cinema The Millionaire",
+    "subtitle": "Slumdog Millionaire di Danny Boyle",
+    "year": 2008,
+    "description": "film del 2008 diretto da Danny Boyle",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/The_Millionaire_(film_2008)",
+    "qid": "Q125076",
     "source": "wikidata:P577"
   },
   {
@@ -8007,6 +8877,36 @@
     },
     "wikiUrl": "https://it.wikipedia.org/wiki/Avatar_(film_2009)",
     "qid": "Q24871",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "media-esce-al-cinema-benvenuti-a-zombieland",
+    "category": "media",
+    "title": "Esce al cinema Benvenuti a Zombieland",
+    "subtitle": "Woody Harrelson e Jesse Eisenberg",
+    "year": 2009,
+    "description": "film del 2009 diretto da Ruben Fleischer",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zombieland%20panel.jpg?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:Zombieland_panel.jpg"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/Benvenuti_a_Zombieland",
+    "qid": "Q219810",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "media-esce-al-cinema-una-notte-da-leoni",
+    "category": "media",
+    "title": "Esce al cinema Una notte da leoni",
+    "subtitle": "La prima folle trasferta a Las Vegas",
+    "year": 2009,
+    "description": "film del 2009 diretto da Todd Phillips",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20hangover.svg?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:The_hangover.svg"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/Una_notte_da_leoni",
+    "qid": "Q219315",
     "source": "wikidata:P577"
   },
   {
@@ -8079,6 +8979,18 @@
     "source": "wikidata:P577"
   },
   {
+    "id": "media-esce-al-cinema-dragon-trainer",
+    "category": "media",
+    "title": "Esce al cinema Dragon Trainer",
+    "subtitle": "Hiccup e il drago Sdentato",
+    "year": 2010,
+    "description": "film d'animazione del 2010 diretto da Chris Sanders e Dean DeBlois",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Dragon_Trainer_(film_2010)",
+    "qid": "Q373096",
+    "source": "wikidata:P577"
+  },
+  {
     "id": "media-esce-al-cinema-inception",
     "category": "media",
     "title": "Esce al cinema Inception",
@@ -8091,6 +9003,18 @@
     },
     "wikiUrl": "https://it.wikipedia.org/wiki/Inception",
     "qid": "Q25188",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "media-esce-al-cinema-the-social-network",
+    "category": "media",
+    "title": "Esce al cinema The Social Network",
+    "subtitle": "Il film su Mark Zuckerberg e Facebook",
+    "year": 2010,
+    "description": "film del 2010 diretto da David Fincher",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/The_Social_Network",
+    "qid": "Q185888",
     "source": "wikidata:P577"
   },
   {
@@ -8133,6 +9057,21 @@
     "source": "wikidata:P577"
   },
   {
+    "id": "media-esce-al-cinema-harry-potter-e-i-doni-della-morte-parte-2",
+    "category": "media",
+    "title": "Esce al cinema Harry Potter e i Doni della Morte - Parte 2",
+    "subtitle": "La battaglia finale contro Voldemort",
+    "year": 2011,
+    "description": "film del 2011 diretto da David Yates",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gringotts%20Dragon%20(42428027095).jpg?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:Gringotts_Dragon_(42428027095).jpg"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/Harry_Potter_e_i_Doni_della_Morte_-_Parte_2",
+    "qid": "Q232009",
+    "source": "wikidata:P577"
+  },
+  {
     "id": "media-esce-il-videogioco-dark-souls",
     "category": "media",
     "title": "Esce il videogioco Dark Souls",
@@ -8145,6 +9084,21 @@
     "source": "wikidata:P577"
   },
   {
+    "id": "media-esce-il-videogioco-portal-2",
+    "category": "media",
+    "title": "Esce il videogioco Portal 2",
+    "subtitle": "Chell, Wheatley e GLaDOS",
+    "year": 2011,
+    "description": "videogioco del 2011",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portal%202%20pax%20prime%202010.jpg?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:Portal_2_pax_prime_2010.jpg"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/Portal_2",
+    "qid": "Q279446",
+    "source": "wikidata:P577"
+  },
+  {
     "id": "media-esce-il-videogioco-the-elder-scrolls-v-skyrim",
     "category": "media",
     "title": "Esce il videogioco The Elder Scrolls V: Skyrim",
@@ -8154,6 +9108,30 @@
     "image": null,
     "wikiUrl": "https://it.wikipedia.org/wiki/The_Elder_Scrolls_V%3A_Skyrim",
     "qid": "Q323862",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "media-esce-al-cinema-django-unchained",
+    "category": "media",
+    "title": "Esce al cinema Django Unchained",
+    "subtitle": "Quentin Tarantino con Jamie Foxx",
+    "year": 2012,
+    "description": "film del 2012 diretto da Quentin Tarantino",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Django_Unchained",
+    "qid": "Q571032",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "media-esce-al-cinema-the-avengers",
+    "category": "media",
+    "title": "Esce al cinema The Avengers",
+    "subtitle": "I supereroi Marvel si riuniscono",
+    "year": 2012,
+    "description": "film del 2012 diretto da Joss Whedon",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/The_Avengers_(film_2012)",
+    "qid": "Q182218",
     "source": "wikidata:P577"
   },
   {
@@ -8208,6 +9186,21 @@
     "source": "wikidata:P577"
   },
   {
+    "id": "media-esce-al-cinema-gravity",
+    "category": "media",
+    "title": "Esce al cinema Gravity",
+    "subtitle": "Sandra Bullock nello spazio",
+    "year": 2013,
+    "description": "film del 2013 diretto da Alfonso Cuarón",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Warner%20Brothers%20studio%20tour%20(13084977233).jpg?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:Warner_Brothers_studio_tour_(13084977233).jpg"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/Gravity_(film)",
+    "qid": "Q2579784",
+    "source": "wikidata:P577"
+  },
+  {
     "id": "media-esce-al-cinema-la-grande-bellezza",
     "category": "media",
     "title": "Esce al cinema La grande bellezza",
@@ -8244,10 +9237,7 @@
     "subtitle": "Scorsese con Leonardo DiCaprio",
     "year": 2013,
     "description": "film del 2013 diretto da Martin Scorsese",
-    "image": {
-      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonardo%20DiCaprio%202010.jpg?width=480",
-      "credit": "https://commons.wikimedia.org/wiki/File:Leonardo_DiCaprio_2010.jpg"
-    },
+    "image": null,
     "wikiUrl": "https://it.wikipedia.org/wiki/The_Wolf_of_Wall_Street",
     "qid": "Q1392744",
     "source": "wikidata:P577"
@@ -8289,6 +9279,18 @@
     "source": "wikidata:P580"
   },
   {
+    "id": "media-esce-al-cinema-guardiani-della-galassia",
+    "category": "media",
+    "title": "Esce al cinema Guardiani della Galassia",
+    "subtitle": "Star-Lord, Gamora, Rocket e Groot",
+    "year": 2014,
+    "description": "film del 2014 diretto da James Gunn",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Guardiani_della_Galassia_(film)",
+    "qid": "Q5887360",
+    "source": "wikidata:P577"
+  },
+  {
     "id": "media-esce-al-cinema-interstellar",
     "category": "media",
     "title": "Esce al cinema Interstellar",
@@ -8313,6 +9315,45 @@
     "source": "wikidata:P577"
   },
   {
+    "id": "media-esce-al-cinema-whiplash",
+    "category": "media",
+    "title": "Esce al cinema Whiplash",
+    "subtitle": "Miles Teller e J.K. Simmons",
+    "year": 2014,
+    "description": "film del 2014 diretto da Damien Chazelle",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Cooper%2C%20Damien%20Chazelle%20and%20Miles%20Teller%20(12026652416).jpg?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:John_Cooper%2C_Damien_Chazelle_and_Miles_Teller_(12026652416).jpg"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/Whiplash_(film_2014)",
+    "qid": "Q15648198",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "media-debutta-la-serie-better-call-saul",
+    "category": "media",
+    "title": "Debutta la serie Better Call Saul",
+    "subtitle": "Lo spin-off di Breaking Bad",
+    "year": 2015,
+    "description": "serie televisiva statunitense (2015-2022)",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Better_Call_Saul",
+    "qid": "Q14925221",
+    "source": "wikidata:P580"
+  },
+  {
+    "id": "media-debutta-la-serie-narcos",
+    "category": "media",
+    "title": "Debutta la serie Narcos",
+    "subtitle": "Pablo Escobar e i narcos colombiani",
+    "year": 2015,
+    "description": "serie televisiva statunitense nata nel 2015",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Narcos_(serie_televisiva)",
+    "qid": "Q20642206",
+    "source": "wikidata:P580"
+  },
+  {
     "id": "media-esce-al-cinema-inside-out",
     "category": "media",
     "title": "Esce al cinema Inside Out",
@@ -8334,6 +9375,18 @@
     "image": null,
     "wikiUrl": "https://it.wikipedia.org/wiki/Lo_chiamavano_Jeeg_Robot",
     "qid": "Q21313531",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "media-esce-al-cinema-mad-max-fury-road",
+    "category": "media",
+    "title": "Esce al cinema Mad Max: Fury Road",
+    "subtitle": "Tom Hardy e Charlize Theron nel deserto",
+    "year": 2015,
+    "description": "film del 2015 diretto da George Miller",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Mad_Max%3A_Fury_Road",
+    "qid": "Q1757288",
     "source": "wikidata:P577"
   },
   {
@@ -8389,6 +9442,51 @@
     "wikiUrl": "https://it.wikipedia.org/wiki/Stranger_Things",
     "qid": "Q19798734",
     "source": "wikidata:P577"
+<<<<<<< Updated upstream
+=======
+<<<<<<< HEAD
+  },
+  {
+    "id": "media-debutta-la-serie-the-crown",
+    "category": "media",
+    "title": "Debutta la serie The Crown",
+    "subtitle": "La famiglia reale britannica su Netflix",
+    "year": 2016,
+    "description": "serie televisiva anglo-statunitense (2016-2023)",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/The_Crown_(serie_televisiva)",
+    "qid": "Q20707362",
+    "source": "wikidata:P580"
+=======
+>>>>>>> 377ac7010cda5d54a56d68788cd2c61d05620670
+  },
+  {
+    "id": "media-esce-al-cinema-arrival",
+    "category": "media",
+    "title": "Esce al cinema Arrival",
+    "subtitle": "Amy Adams e il contatto con gli alieni",
+    "year": 2016,
+    "description": "pagina di disambiguazione di un progetto Wikimedia",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Arrival",
+    "qid": "Q417213",
+    "source": "manual"
+  },
+  {
+    "id": "media-esce-al-cinema-deadpool",
+    "category": "media",
+    "title": "Esce al cinema Deadpool",
+    "subtitle": "Ryan Reynolds è il mercenario chiacchierone",
+    "year": 2016,
+    "description": "film del 2016 diretto da Tim Miller",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Deadpool%2C%20Georgia%20Viaduct%2C%20Vancouver%2C%20April%206%202015%20-%203.jpg?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:Deadpool%2C_Georgia_Viaduct%2C_Vancouver%2C_April_6_2015_-_3.jpg"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/Deadpool_(film)",
+    "qid": "Q19347291",
+    "source": "wikidata:P577"
+>>>>>>> Stashed changes
   },
   {
     "id": "media-esce-al-cinema-la-la-land",
@@ -8457,6 +9555,18 @@
     "source": "wikidata:P577"
   },
   {
+    "id": "media-debutta-la-serie-dark",
+    "category": "media",
+    "title": "Debutta la serie Dark",
+    "subtitle": "Viaggi nel tempo nella città di Winden",
+    "year": 2017,
+    "description": "serie televisiva tedesca (2017-2020)",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Dark_(serie_televisiva)",
+    "qid": "Q28443710",
+    "source": "wikidata:P580"
+  },
+  {
     "id": "media-debutta-la-serie-la-casa-de-papel",
     "category": "media",
     "title": "Debutta la serie La casa de papel",
@@ -8484,6 +9594,18 @@
     "source": "wikidata:P577"
   },
   {
+    "id": "media-esce-al-cinema-scappa-get-out",
+    "category": "media",
+    "title": "Esce al cinema Scappa - Get Out",
+    "subtitle": "Il thriller di Jordan Peele",
+    "year": 2017,
+    "description": "film del 2017 diretto da Jordan Peele",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Scappa_-_Get_Out",
+    "qid": "Q25136235",
+    "source": "wikidata:P577"
+  },
+  {
     "id": "media-esce-il-videogioco-fortnite",
     "category": "media",
     "title": "Esce il videogioco Fortnite",
@@ -8493,6 +9615,18 @@
     "image": null,
     "wikiUrl": "https://it.wikipedia.org/wiki/Fortnite",
     "qid": "Q349375",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "media-esce-il-videogioco-hollow-knight",
+    "category": "media",
+    "title": "Esce il videogioco Hollow Knight",
+    "subtitle": "Il cavaliere insetto di Hallownest",
+    "year": 2017,
+    "description": "videogioco Metroidvania del 2017",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Hollow_Knight",
+    "qid": "Q29300592",
     "source": "wikidata:P577"
   },
   {
@@ -8532,6 +9666,57 @@
     "source": "wikidata:P577"
   },
   {
+    "id": "media-debutta-la-serie-succession",
+    "category": "media",
+    "title": "Debutta la serie Succession",
+    "subtitle": "La famiglia Roy e l'impero Waystar",
+    "year": 2018,
+    "description": "serie televisiva statunitense del 2018",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Succession",
+    "qid": "Q30599007",
+    "source": "wikidata:P580"
+  },
+  {
+    "id": "media-debutta-la-serie-the-haunting",
+    "category": "media",
+    "title": "Debutta la serie The Haunting",
+    "subtitle": "La famiglia Crain e Hill House",
+    "year": 2018,
+    "description": "serie televisiva antologica del 2018",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/The_Haunting_(serie_televisiva)",
+    "qid": "Q100234981",
+    "source": "wikidata:P580"
+  },
+  {
+    "id": "media-esce-al-cinema-a-quiet-place",
+    "category": "media",
+    "title": "Esce al cinema A Quiet Place",
+    "subtitle": "Un mondo in cui bisogna restare in silenzio",
+    "year": 2018,
+    "description": "film del 2018 diretto da John Krasinski",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/A_Quiet_Place_-_Un_posto_tranquillo",
+    "qid": "Q39070473",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "media-esce-al-cinema-bohemian-rhapsody",
+    "category": "media",
+    "title": "Esce al cinema Bohemian Rhapsody",
+    "subtitle": "Rami Malek è Freddie Mercury",
+    "year": 2018,
+    "description": "film del 2018 diretto da Bryan Singer",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bohemian%20Rhapsody%20poster.png?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:Bohemian_Rhapsody_poster.png"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/Bohemian_Rhapsody_(film)",
+    "qid": "Q27894574",
+    "source": "wikidata:P577"
+  },
+  {
     "id": "media-esce-il-videogioco-among-us",
     "category": "media",
     "title": "Esce il videogioco Among Us",
@@ -8556,6 +9741,18 @@
     "source": "wikidata:P577"
   },
   {
+    "id": "media-debutta-la-miniserie-chernobyl",
+    "category": "media",
+    "title": "Debutta la miniserie Chernobyl",
+    "subtitle": "Il disastro nucleare raccontato da HBO",
+    "year": 2019,
+    "description": "miniserie televisiva anglo-statunitense del 2019",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Chernobyl_(miniserie_televisiva)",
+    "qid": "Q48741246",
+    "source": "wikidata:P577"
+  },
+  {
     "id": "media-debutta-la-serie-euphoria",
     "category": "media",
     "title": "Debutta la serie Euphoria",
@@ -8568,6 +9765,45 @@
     "source": "wikidata:P577"
   },
   {
+    "id": "media-debutta-la-serie-the-boys",
+    "category": "media",
+    "title": "Debutta la serie The Boys",
+    "subtitle": "I supereroi corrotti della Vought",
+    "year": 2019,
+    "description": "serie televisiva statunitense (2019-2026)",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/The_Boys_(serie_televisiva_2019)",
+    "qid": "Q48796994",
+    "source": "wikidata:P580"
+  },
+  {
+    "id": "media-debutta-la-serie-the-mandalorian",
+    "category": "media",
+    "title": "Debutta la serie The Mandalorian",
+    "subtitle": "Il cacciatore di taglie e Grogu",
+    "year": 2019,
+    "description": "serie televisiva statunitense del 2020, parte dell'universo di Guerre Stellari",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%E6%9B%BC%E8%BE%BE%E6%B4%9B%E4%BA%BA%E5%88%B0%E4%B8%8A%E6%B5%B7%E7%A7%91%E6%8A%80%E9%A6%86.png?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:%E6%9B%BC%E8%BE%BE%E6%B4%9B%E4%BA%BA%E5%88%B0%E4%B8%8A%E6%B5%B7%E7%A7%91%E6%8A%80%E9%A6%86.png"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/The_Mandalorian",
+    "qid": "Q56876444",
+    "source": "wikidata:P580"
+  },
+  {
+    "id": "media-debutta-la-serie-the-witcher",
+    "category": "media",
+    "title": "Debutta la serie The Witcher",
+    "subtitle": "Henry Cavill è Geralt di Rivia",
+    "year": 2019,
+    "description": "serie televisiva polacco-statunitense del 2019",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/The_Witcher_(serie_televisiva)",
+    "qid": "Q47500433",
+    "source": "wikidata:P580"
+  },
+  {
     "id": "media-esce-al-cinema-avengers-endgame",
     "category": "media",
     "title": "Esce al cinema Avengers: Endgame",
@@ -8577,6 +9813,21 @@
     "image": null,
     "wikiUrl": "https://it.wikipedia.org/wiki/Avengers%3A_Endgame",
     "qid": "Q23781155",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "media-esce-al-cinema-jojo-rabbit",
+    "category": "media",
+    "title": "Esce al cinema Jojo Rabbit",
+    "subtitle": "Il film di Taika Waititi",
+    "year": 2019,
+    "description": "film del 2019 diretto da Taika Waititi",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jojo%20Rabbit%2001%20(48810532492).jpg?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:Jojo_Rabbit_01_(48810532492).jpg"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/Jojo_Rabbit",
+    "qid": "Q54862508",
     "source": "wikidata:P577"
   },
   {
@@ -8604,6 +9855,21 @@
     "source": "wikidata:P577"
   },
   {
+    "id": "media-debutta-la-miniserie-la-regina-degli-scacchi",
+    "category": "media",
+    "title": "Debutta la miniserie La regina degli scacchi",
+    "subtitle": "Anya Taylor-Joy è Beth Harmon",
+    "year": 2020,
+    "description": "miniserie televisiva statunitense del 2020",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/TheQueensGambitCropped.png?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:TheQueensGambitCropped.png"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/La_regina_degli_scacchi_(miniserie_televisiva)",
+    "qid": "Q85808226",
+    "source": "wikidata:P580"
+  },
+  {
     "id": "media-debutta-la-serie-bridgerton",
     "category": "media",
     "title": "Debutta la serie Bridgerton",
@@ -8628,6 +9894,21 @@
     "source": "wikidata:P580"
   },
   {
+    "id": "media-debutta-la-serie-ted-lasso",
+    "category": "media",
+    "title": "Debutta la serie Ted Lasso",
+    "subtitle": "L'allenatore americano dell'AFC Richmond",
+    "year": 2020,
+    "description": "serie televisiva statunitense del 2020",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cast%20of%20Ted%20Lasso%20with%20Jill%20and%20Joe%20Biden%20(2023).jpg?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:Cast_of_Ted_Lasso_with_Jill_and_Joe_Biden_(2023).jpg"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/Ted_Lasso",
+    "qid": "Q96407897",
+    "source": "wikidata:P580"
+  },
+  {
     "id": "media-esce-il-videogioco-animal-crossing-new-horizons",
     "category": "media",
     "title": "Esce il videogioco Animal Crossing: New Horizons",
@@ -8637,6 +9918,18 @@
     "image": null,
     "wikiUrl": "https://it.wikipedia.org/wiki/Animal_Crossing%3A_New_Horizons",
     "qid": "Q64566657",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "media-esce-il-videogioco-cyberpunk-2077",
+    "category": "media",
+    "title": "Esce il videogioco Cyberpunk 2077",
+    "subtitle": "V e Johnny Silverhand a Night City",
+    "year": 2020,
+    "description": "videogioco del 2020",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Cyberpunk_2077",
+    "qid": "Q3182559",
     "source": "wikidata:P577"
   },
   {
@@ -8664,6 +9957,42 @@
     "source": "wikidata:P577"
   },
   {
+    "id": "media-debutta-la-serie-animata-arcane",
+    "category": "media",
+    "title": "Debutta la serie animata Arcane",
+    "subtitle": "Vi e Jinx nel mondo di League of Legends",
+    "year": 2021,
+    "description": "pagina di disambiguazione di un progetto Wikimedia",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Arcane",
+    "qid": "Q2859933",
+    "source": "manual"
+  },
+  {
+    "id": "media-debutta-la-serie-loki",
+    "category": "media",
+    "title": "Debutta la serie Loki",
+    "subtitle": "Tom Hiddleston e la TVA",
+    "year": 2021,
+    "description": "serie televisiva statunitense (2021-2023)",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Loki_(serie_televisiva)",
+    "qid": "Q64349029",
+    "source": "wikidata:P580"
+  },
+  {
+    "id": "media-debutta-la-serie-occhio-di-falco",
+    "category": "media",
+    "title": "Debutta la serie Occhio di Falco",
+    "subtitle": "Jeremy Renner e Hailee Steinfeld",
+    "year": 2021,
+    "description": "miniserie televisiva statunitense del 2021",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Hawkeye_(miniserie_televisiva)",
+    "qid": "Q65980843",
+    "source": "wikidata:P580"
+  },
+  {
     "id": "media-debutta-la-serie-squid-game",
     "category": "media",
     "title": "Debutta la serie Squid Game",
@@ -8674,6 +10003,66 @@
     "wikiUrl": "https://it.wikipedia.org/wiki/Squid_Game",
     "qid": "Q106582931",
     "source": "wikidata:P580"
+  },
+  {
+    "id": "media-debutta-la-serie-the-white-lotus",
+    "category": "media",
+    "title": "Debutta la serie The White Lotus",
+    "subtitle": "Vacanze e misteri in resort di lusso",
+    "year": 2021,
+    "description": "serie televisiva statunitense del 2021",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/The_White_Lotus",
+    "qid": "Q106679014",
+    "source": "wikidata:P580"
+  },
+  {
+    "id": "media-debutta-la-serie-wandavision",
+    "category": "media",
+    "title": "Debutta la serie WandaVision",
+    "subtitle": "Wanda e Visione in una sitcom",
+    "year": 2021,
+    "description": "miniserie televisiva statunitense del 2021",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/WandaVision",
+    "qid": "Q65980217",
+    "source": "wikidata:P580"
+  },
+  {
+    "id": "media-debutta-la-serie-yellowjackets",
+    "category": "media",
+    "title": "Debutta la serie Yellowjackets",
+    "subtitle": "Una squadra di calcio dispersa nei boschi",
+    "year": 2021,
+    "description": "serie televisiva statunitense del 2021",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Yellowjackets_(serie_televisiva)",
+    "qid": "Q106830311",
+    "source": "wikidata:P580"
+  },
+  {
+    "id": "media-esce-al-cinema-dune",
+    "category": "media",
+    "title": "Esce al cinema Dune",
+    "subtitle": "Denis Villeneuve, Timothée Chalamet è Paul Atreides",
+    "year": 2021,
+    "description": "film del 2021 diretto da Denis Villeneuve",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Dune_(film_2021)",
+    "qid": "Q60834962",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "media-esce-il-videogioco-it-takes-two",
+    "category": "media",
+    "title": "Esce il videogioco It Takes Two",
+    "subtitle": "Un'avventura cooperativa per due giocatori",
+    "year": 2021,
+    "description": "videogioco del 2021",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/It_Takes_Two_(videogioco)",
+    "qid": "Q105038239",
+    "source": "wikidata:P577"
   },
   {
     "id": "media-debutta-la-serie-mercoledi",
@@ -8688,6 +10077,30 @@
     "source": "wikidata:P580"
   },
   {
+    "id": "media-debutta-la-serie-the-bear",
+    "category": "media",
+    "title": "Debutta la serie The Bear",
+    "subtitle": "Carmy e il ristorante di Chicago",
+    "year": 2022,
+    "description": "serie televisiva statunitense del 2022",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/The_Bear_(serie_televisiva)",
+    "qid": "Q112761982",
+    "source": "wikidata:P580"
+  },
+  {
+    "id": "media-esce-al-cinema-everything-everywhere-all-at-once",
+    "category": "media",
+    "title": "Esce al cinema Everything Everywhere All at Once",
+    "subtitle": "Michelle Yeoh e il multiverso",
+    "year": 2022,
+    "description": "film del 2022 scritto e diretto da Daniel Kwan e Daniel Scheinert",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Everything_Everywhere_All_at_Once",
+    "qid": "Q83808444",
+    "source": "wikidata:P577"
+  },
+  {
     "id": "media-esce-il-videogioco-elden-ring",
     "category": "media",
     "title": "Esce il videogioco Elden Ring",
@@ -8698,6 +10111,30 @@
     "wikiUrl": "https://it.wikipedia.org/wiki/Elden_Ring",
     "qid": "Q64826862",
     "source": "wikidata:P577"
+  },
+  {
+    "id": "media-debutta-la-serie-one-piece",
+    "category": "media",
+    "title": "Debutta la serie One Piece",
+    "subtitle": "Il live action di Rufy e la sua ciurma",
+    "year": 2023,
+    "description": "serie televisiva nippo-statunitense del 2023",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/One_Piece_(serie_televisiva)",
+    "qid": "Q109526557",
+    "source": "wikidata:P580"
+  },
+  {
+    "id": "media-debutta-la-serie-the-last-of-us",
+    "category": "media",
+    "title": "Debutta la serie The Last of Us",
+    "subtitle": "Pedro Pascal e Bella Ramsey",
+    "year": 2023,
+    "description": "serie televisiva statunitense del 2023",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/The_Last_of_Us_(serie_televisiva)",
+    "qid": "Q87131973",
+    "source": "wikidata:P580"
   },
   {
     "id": "media-esce-al-cinema-barbie",
@@ -8727,6 +10164,30 @@
     "source": "wikidata:P577"
   },
   {
+    "id": "media-esce-al-cinema-povere-creature",
+    "category": "media",
+    "title": "Esce al cinema Povere creature!",
+    "subtitle": "Emma Stone, diretta da Yorgos Lanthimos",
+    "year": 2023,
+    "description": "film del 2023 diretto da Yorgos Lanthimos",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Povere_creature!",
+    "qid": "Q108760382",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "media-esce-al-cinema-super-mario-bros-il-film",
+    "category": "media",
+    "title": "Esce al cinema Super Mario Bros. - Il film",
+    "subtitle": "Mario e Luigi nel Regno dei Funghi",
+    "year": 2023,
+    "description": "film d'animazione del 2023 diretto da Aaron Horvath e Michael Jelenic",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Super_Mario_Bros._-_Il_film",
+    "qid": "Q108671102",
+    "source": "wikidata:P577"
+  },
+  {
     "id": "media-esce-il-videogioco-hogwarts-legacy",
     "category": "media",
     "title": "Esce il videogioco Hogwarts Legacy",
@@ -8740,6 +10201,180 @@
     "wikiUrl": "https://it.wikipedia.org/wiki/Hogwarts_Legacy",
     "qid": "Q99397854",
     "source": "wikidata:P577"
+  },
+  {
+    "id": "media-esce-il-videogioco-super-mario-bros-wonder",
+    "category": "media",
+    "title": "Esce il videogioco Super Mario Bros. Wonder",
+    "subtitle": "I fiori meraviglia su Nintendo Switch",
+    "year": 2023,
+    "description": "videogioco del 2023",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Super_Mario_Bros._Wonder",
+    "qid": "Q119819453",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "media-esce-il-videogioco-zelda-tears-of-the-kingdom",
+    "category": "media",
+    "title": "Esce il videogioco Zelda: Tears of the Kingdom",
+    "subtitle": "Link torna a Hyrule",
+    "year": 2023,
+    "description": "videogioco del 2023",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Tears_of_the_Kingdom",
+    "qid": "Q64577191",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "media-debutta-la-miniserie-baby-reindeer",
+    "category": "media",
+    "title": "Debutta la miniserie Baby Reindeer",
+    "subtitle": "Donny e Martha, dal monologo di Richard Gadd",
+    "year": 2024,
+    "description": "miniserie televisiva britannica",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Baby_Reindeer",
+    "qid": "Q115516641",
+    "source": "wikidata:P580"
+  },
+  {
+    "id": "media-debutta-la-miniserie-the-penguin",
+    "category": "media",
+    "title": "Debutta la miniserie The Penguin",
+    "subtitle": "Colin Farrell è Oz Cobb a Gotham",
+    "year": 2024,
+    "description": "miniserie televisiva statunitense del 2024",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/The_Penguin",
+    "qid": "Q111189743",
+    "source": "wikidata:P580"
+  },
+  {
+    "id": "media-debutta-la-serie-fallout",
+    "category": "media",
+    "title": "Debutta la serie Fallout",
+    "subtitle": "Lucy esce dal Vault nel deserto post-apocalittico",
+    "year": 2024,
+    "description": "serie televisiva statunitense",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Fallout_(serie_televisiva)",
+    "qid": "Q113127312",
+    "source": "wikidata:P580"
+  },
+  {
+    "id": "media-debutta-la-serie-shogun",
+    "category": "media",
+    "title": "Debutta la serie Shōgun",
+    "subtitle": "Il signore feudale Yoshii Toranaga in Giappone",
+    "year": 2024,
+    "description": "serie televisiva statunitense del 2024",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%E2%80%9CShogun%E2%80%9D%20big%20hit%20prayer%20event%20at%20Zojoji%201.jpg?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:%E2%80%9CShogun%E2%80%9D_big_hit_prayer_event_at_Zojoji_1.jpg"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/Sh%C5%8Dgun_(serie_televisiva_2024)",
+    "qid": "Q56276181",
+    "source": "wikidata:P580"
+  },
+  {
+    "id": "media-esce-al-cinema-conclave",
+    "category": "media",
+    "title": "Esce al cinema Conclave",
+    "subtitle": "Ralph Fiennes e l'elezione del papa",
+    "year": 2024,
+    "description": "film del 2024 diretto da Edward Berger",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ConclaveBFILFF101024%20(31%20of%2044)%20(54062063801).jpg?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:ConclaveBFILFF101024_(31_of_44)_(54062063801).jpg"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/Conclave_(film)",
+    "qid": "Q116701124",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "media-esce-al-cinema-deadpool-wolverine",
+    "category": "media",
+    "title": "Esce al cinema Deadpool & Wolverine",
+    "subtitle": "Ryan Reynolds e Hugh Jackman",
+    "year": 2024,
+    "description": "film del 2024 diretto da Shawn Levy",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Deadpool_%26_Wolverine",
+    "qid": "Q102180106",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "media-esce-al-cinema-dune-parte-due",
+    "category": "media",
+    "title": "Esce al cinema Dune: Parte due",
+    "subtitle": "Paul Atreides su Arrakis",
+    "year": 2024,
+    "description": "film del 2024 diretto da Denis Villeneuve",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Dune_-_Parte_due",
+    "qid": "Q109228991",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "media-esce-al-cinema-inside-out-2",
+    "category": "media",
+    "title": "Esce al cinema Inside Out 2",
+    "subtitle": "Arriva Ansia tra le emozioni di Riley",
+    "year": 2024,
+    "description": "film d'animazione del 2024 diretto da Kelsey Mann",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Inside_Out_2",
+    "qid": "Q113877606",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "media-esce-al-cinema-wicked",
+    "category": "media",
+    "title": "Esce al cinema Wicked",
+    "subtitle": "Cynthia Erivo e Ariana Grande a Oz",
+    "year": 2024,
+    "description": "film del 2024 diretto da Jon M. Chu",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Wicked_(film)",
+    "qid": "Q24797403",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "media-esce-il-videogioco-astro-bot",
+    "category": "media",
+    "title": "Esce il videogioco Astro Bot",
+    "subtitle": "Il piccolo robot protagonista su PS5",
+    "year": 2024,
+    "description": "videogioco del 2024",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Astro_Bot",
+    "qid": "Q126199700",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "media-esce-il-videogioco-black-myth-wukong",
+    "category": "media",
+    "title": "Esce il videogioco Black Myth: Wukong",
+    "subtitle": "Il Destinato e il mito di Sun Wukong",
+    "year": 2024,
+    "description": "videogioco del 2024",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Black_Myth%3A_Wukong",
+    "qid": "Q98582386",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "media-esce-il-videogioco-helldivers-2",
+    "category": "media",
+    "title": "Esce il videogioco Helldivers 2",
+    "subtitle": "La guerra cooperativa per la Super Terra",
+    "year": 2024,
+    "description": "videogioco del 2024",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Helldivers_2",
+    "qid": "Q118645527",
+    "source": "manual"
   },
   {
     "id": "musica-esce-la-canzone-nel-blu-dipinto-di-blu",
@@ -10047,6 +11682,33 @@
     "source": "wikidata:P577"
   },
   {
+    "id": "musica-esce-la-canzone-poker-face",
+    "category": "musica",
+    "title": "Esce la canzone Poker Face",
+    "subtitle": "Di Lady Gaga",
+    "year": 2008,
+    "description": "singolo di Lady Gaga del 2008",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Poker_Face_(Lady_Gaga)",
+    "qid": "Q153029",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "musica-esce-la-canzone-single-ladies",
+    "category": "musica",
+    "title": "Esce la canzone Single Ladies",
+    "subtitle": "Di Beyoncé, con il celebre video in bianco e nero",
+    "year": 2008,
+    "description": "singolo di Beyoncé del 2008",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beyonce%20with%20two%20female%20dancers%202013.jpg?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:Beyonce_with_two_female_dancers_2013.jpg"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/Single_Ladies_(Put_a_Ring_on_It)",
+    "qid": "Q147409",
+    "source": "wikidata:P577"
+  },
+  {
     "id": "musica-esce-la-canzone-bad-romance",
     "category": "musica",
     "title": "Esce la canzone Bad Romance",
@@ -10122,6 +11784,42 @@
     "source": "wikidata:P585"
   },
   {
+    "id": "musica-esce-l-album-21",
+    "category": "musica",
+    "title": "Esce l'album 21",
+    "subtitle": "Di Adele, con Rolling in the Deep",
+    "year": 2011,
+    "description": "album di Adele del 2011",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/21_(Adele)",
+    "qid": "Q155169",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "musica-esce-la-canzone-call-me-maybe",
+    "category": "musica",
+    "title": "Esce la canzone Call Me Maybe",
+    "subtitle": "Di Carly Rae Jepsen",
+    "year": 2011,
+    "description": "singolo di Carly Rae Jepsen del 2011",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Call_Me_Maybe",
+    "qid": "Q326835",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "musica-esce-la-canzone-someone-like-you",
+    "category": "musica",
+    "title": "Esce la canzone Someone like You",
+    "subtitle": "Di Adele",
+    "year": 2011,
+    "description": "singolo di Adele del 2011",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Someone_like_You_(Adele)",
+    "qid": "Q166904",
+    "source": "wikidata:P577"
+  },
+  {
     "id": "musica-roberto-vecchioni-vince-sanremo-con-chiamami-ancora-amore",
     "category": "musica",
     "title": "Roberto Vecchioni vince Sanremo con Chiamami ancora amore",
@@ -10194,6 +11892,30 @@
     "source": "wikidata:P585"
   },
   {
+    "id": "musica-esce-l-album-random-access-memories",
+    "category": "musica",
+    "title": "Esce l'album Random Access Memories",
+    "subtitle": "Dei Daft Punk, con Get Lucky",
+    "year": 2013,
+    "description": "album dei Daft Punk del 2013",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Random_Access_Memories",
+    "qid": "Q8119033",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "musica-esce-la-canzone-get-lucky",
+    "category": "musica",
+    "title": "Esce la canzone Get Lucky",
+    "subtitle": "Dei Daft Punk con Pharrell Williams",
+    "year": 2013,
+    "description": "singolo dei Daft Punk del 2013",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Get_Lucky_(Daft_Punk)",
+    "qid": "Q11510350",
+    "source": "wikidata:P577"
+  },
+  {
     "id": "musica-esce-la-canzone-happy",
     "category": "musica",
     "title": "Esce la canzone Happy",
@@ -10246,6 +11968,18 @@
     "wikiUrl": "https://it.wikipedia.org/wiki/Eurovision_Song_Contest_2014",
     "qid": "Q5354210",
     "source": "wikidata:P585"
+  },
+  {
+    "id": "musica-esce-l-album-1989",
+    "category": "musica",
+    "title": "Esce l'album 1989",
+    "subtitle": "Di Taylor Swift",
+    "year": 2014,
+    "description": "album di Taylor Swift del 2014",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/1989_(Taylor_Swift)",
+    "qid": "Q17544553",
+    "source": "wikidata:P577"
   },
   {
     "id": "musica-esce-la-canzone-shake-it-off",
@@ -10338,6 +12072,18 @@
     "source": "wikidata:P571"
   },
   {
+    "id": "musica-esce-l-album-damn",
+    "category": "musica",
+    "title": "Esce l'album DAMN.",
+    "subtitle": "Di Kendrick Lamar",
+    "year": 2017,
+    "description": "album di Kendrick Lamar del 2017",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Damn_(Kendrick_Lamar)",
+    "qid": "Q29349514",
+    "source": "wikidata:P577"
+  },
+  {
     "id": "musica-esce-la-canzone-despacito",
     "category": "musica",
     "title": "Esce la canzone Despacito",
@@ -10347,6 +12093,18 @@
     "image": null,
     "wikiUrl": "https://it.wikipedia.org/wiki/Despacito",
     "qid": "Q28572509",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "musica-esce-la-canzone-havana",
+    "category": "musica",
+    "title": "Esce la canzone Havana",
+    "subtitle": "Di Camila Cabello con Young Thug",
+    "year": 2017,
+    "description": "singolo di Camila Cabello del 2017",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Havana_(Camila_Cabello)",
+    "qid": "Q35282195",
     "source": "wikidata:P577"
   },
   {
@@ -10524,6 +12282,18 @@
     "source": "wikidata:P577"
   },
   {
+    "id": "musica-esce-l-album-future-nostalgia",
+    "category": "musica",
+    "title": "Esce l'album Future Nostalgia",
+    "subtitle": "Di Dua Lipa",
+    "year": 2020,
+    "description": "album di Dua Lipa del 2020",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Future_Nostalgia",
+    "qid": "Q76962209",
+    "source": "wikidata:P577"
+  },
+  {
     "id": "musica-esce-la-canzone-dynamite",
     "category": "musica",
     "title": "Esce la canzone Dynamite",
@@ -10536,6 +12306,42 @@
     },
     "wikiUrl": "https://it.wikipedia.org/wiki/Dynamite_(BTS)",
     "qid": "Q98073193",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "musica-esce-la-canzone-levitating",
+    "category": "musica",
+    "title": "Esce la canzone Levitating",
+    "subtitle": "Di Dua Lipa",
+    "year": 2020,
+    "description": "singolo di Dua Lipa del 2020",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Levitating",
+    "qid": "Q90599924",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "musica-esce-la-canzone-sincero",
+    "category": "musica",
+    "title": "Esce la canzone Sincero",
+    "subtitle": "Di Bugo, presentata a Sanremo con Morgan",
+    "year": 2020,
+    "description": "singolo di Bugo e Morgan del 2020",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Sincero_(Bugo_e_Morgan)",
+    "qid": "Q84451988",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "musica-esce-l-album-sour",
+    "category": "musica",
+    "title": "Esce l'album Sour",
+    "subtitle": "Di Olivia Rodrigo",
+    "year": 2021,
+    "description": "album di Olivia Rodrigo del 2021",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Sour_(Olivia_Rodrigo)",
+    "qid": "Q106316694",
     "source": "wikidata:P577"
   },
   {
@@ -10602,6 +12408,45 @@
     "source": "wikidata:P580"
   },
   {
+    "id": "musica-esce-l-album-harry-s-house",
+    "category": "musica",
+    "title": "Esce l'album Harry's House",
+    "subtitle": "Di Harry Styles",
+    "year": 2022,
+    "description": "album di Harry Styles del 2022",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Harry's_House",
+    "qid": "Q111343757",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "musica-esce-l-album-midnights",
+    "category": "musica",
+    "title": "Esce l'album Midnights",
+    "subtitle": "Di Taylor Swift",
+    "year": 2022,
+    "description": "album di Taylor Swift del 2022",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Midnights",
+    "qid": "Q113640799",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "musica-esce-l-album-renaissance",
+    "category": "musica",
+    "title": "Esce l'album Renaissance",
+    "subtitle": "Di Beyoncé",
+    "year": 2022,
+    "description": "album di Beyoncé del 2022",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Album%20cover%20for%20Renaissance%20by%20Beyonc%C3%A9.jpg?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:Album_cover_for_Renaissance_by_Beyonc%C3%A9.jpg"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/Renaissance_(Beyonc%C3%A9)",
+    "qid": "Q112595827",
+    "source": "wikidata:P577"
+  },
+  {
     "id": "musica-esce-l-album-sirio",
     "category": "musica",
     "title": "Esce l'album Sirio",
@@ -10635,6 +12480,18 @@
     "image": null,
     "wikiUrl": "https://it.wikipedia.org/wiki/Brividi_(singolo)",
     "qid": "Q110659215",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "musica-esce-la-canzone-ciao-ciao",
+    "category": "musica",
+    "title": "Esce la canzone Ciao ciao",
+    "subtitle": "De La Rappresentante di Lista",
+    "year": 2022,
+    "description": "singolo de La Rappresentante di Lista del 2022",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Ciao_ciao_(singolo_La_Rappresentante_di_Lista)",
+    "qid": "Q110659208",
     "source": "wikidata:P577"
   },
   {
@@ -10689,6 +12546,30 @@
     "source": "wikidata:P577"
   },
   {
+    "id": "musica-esce-la-canzone-il-bene-nel-male",
+    "category": "musica",
+    "title": "Esce la canzone Il bene nel male",
+    "subtitle": "Di Madame",
+    "year": 2023,
+    "description": "singolo di Madame del 2023",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Il_bene_nel_male",
+    "qid": "Q116695004",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "musica-esce-la-canzone-mon-amour",
+    "category": "musica",
+    "title": "Esce la canzone Mon amour",
+    "subtitle": "Di Annalisa",
+    "year": 2023,
+    "description": "singolo di Annalisa del 2023",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Mon_Amour_(Annalisa)",
+    "qid": "Q117349398",
+    "source": "wikidata:P577"
+  },
+  {
     "id": "musica-esce-la-canzone-tango",
     "category": "musica",
     "title": "Esce la canzone Tango",
@@ -10725,6 +12606,42 @@
     "source": "wikidata:P585"
   },
   {
+    "id": "musica-esce-l-album-hit-me-hard-and-soft",
+    "category": "musica",
+    "title": "Esce l'album Hit Me Hard and Soft",
+    "subtitle": "Di Billie Eilish",
+    "year": 2024,
+    "description": "album di Billie Eilish del 2024",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Hit_Me_Hard_and_Soft",
+    "qid": "Q125392346",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "musica-esce-l-album-short-n-sweet",
+    "category": "musica",
+    "title": "Esce l'album Short n' Sweet",
+    "subtitle": "Di Sabrina Carpenter",
+    "year": 2024,
+    "description": "album di Sabrina Carpenter del 2024",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Short_n'_Sweet",
+    "qid": "Q126327826",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "musica-esce-l-album-the-tortured-poets-department",
+    "category": "musica",
+    "title": "Esce l'album The Tortured Poets Department",
+    "subtitle": "Di Taylor Swift",
+    "year": 2024,
+    "description": "album di Taylor Swift del 2024",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/The_Tortured_Poets_Department",
+    "qid": "Q124426354",
+    "source": "wikidata:P577"
+  },
+  {
     "id": "musica-esce-la-canzone-apt",
     "category": "musica",
     "title": "Esce la canzone APT.",
@@ -10758,6 +12675,18 @@
     "image": null,
     "wikiUrl": "https://it.wikipedia.org/wiki/I_p'_me%2C_tu_p'_te",
     "qid": "Q124444726",
+    "source": "wikidata:P577"
+  },
+  {
+    "id": "musica-esce-la-canzone-la-noia",
+    "category": "musica",
+    "title": "Esce la canzone La noia",
+    "subtitle": "Di Angelina Mango, vincitrice di Sanremo",
+    "year": 2024,
+    "description": "singolo di Angelina Mango del 2024",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/La_noia_(Angelina_Mango)",
+    "qid": "Q124444683",
     "source": "wikidata:P577"
   },
   {
@@ -11702,7 +13631,7 @@
     "title": "Nasce Claude Monet",
     "subtitle": "Pittore delle \"Ninfee\"",
     "year": 1840,
-    "description": "pittore impressionista francese (1840-1926)",
+    "description": "pittore francese (1840-1926)",
     "image": {
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Claude%20Monet%201899%20Nadar%20crop.jpg?width=480",
       "credit": "https://commons.wikimedia.org/wiki/File:Claude_Monet_1899_Nadar_crop.jpg"
@@ -12452,7 +14381,7 @@
     "title": "Nasce Adriano Celentano",
     "subtitle": "Il Molleggiato",
     "year": 1938,
-    "description": "cantante, showman, attore, regista, sceneggiatore, compositore, conduttore televisivo, umorista, comico, produttore discografico italiano (1938-)",
+    "description": "cantante, showman, attore, regista, sceneggiatore, conduttore televisivo, produttore discografico italiano (1938-)",
     "image": {
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Celentano%201961%20Salsomaggiore%20Terme.jpg?width=480",
       "credit": "https://commons.wikimedia.org/wiki/File:Celentano_1961_Salsomaggiore_Terme.jpg"
@@ -12812,7 +14741,7 @@
     "title": "Nasce Steve Jobs",
     "subtitle": "Cofondatore di Apple",
     "year": 1955,
-    "description": "imprenditore e inventore statunitense (1955–2011)",
+    "description": "imprenditore e inventore statunitense (1955-2011)",
     "image": {
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Steve%20Jobs%20Headshot%202010-CROP2.jpg?width=480",
       "credit": "https://commons.wikimedia.org/wiki/File:Steve_Jobs_Headshot_2010-CROP2.jpg"
@@ -13639,8 +15568,18 @@
     "year": 1984,
     "description": "informatico e imprenditore statunitense",
     "image": {
+<<<<<<< Updated upstream
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mark%20Zuckerberg%20(2025)%20(cropped).jpg?width=480",
       "credit": "https://commons.wikimedia.org/wiki/File:Mark_Zuckerberg_(2025)_(cropped).jpg"
+=======
+<<<<<<< HEAD
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/P20260929DT-1655%20(55561811540)%20(cropped%202).jpg?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:P20260929DT-1655_(55561811540)_(cropped_2).jpg"
+=======
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mark%20Zuckerberg%20(2025)%20(cropped).jpg?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:Mark_Zuckerberg_(2025)_(cropped).jpg"
+>>>>>>> 377ac7010cda5d54a56d68788cd2c61d05620670
+>>>>>>> Stashed changes
     },
     "wikiUrl": "https://it.wikipedia.org/wiki/Mark_Zuckerberg",
     "qid": "Q36215",
@@ -13744,8 +15683,8 @@
     "year": 1986,
     "description": "rapper, cantautore e produttore discografico canadese (1986-)",
     "image": {
-      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Drake%20July%202016.jpg?width=480",
-      "credit": "https://commons.wikimedia.org/wiki/File:Drake_July_2016.jpg"
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Drake%20in%202017.jpg?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:Drake_in_2017.jpg"
     },
     "wikiUrl": "https://it.wikipedia.org/wiki/Drake_(rapper)",
     "qid": "Q33240",
@@ -14089,8 +16028,8 @@
     "year": 1993,
     "description": "cantautrice, attrice, produttrice discografica e imprenditrice statunitense (1993-)",
     "image": {
-      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ariana%20Grande%20promoting%20Wicked%20(2024).jpg?width=480",
-      "credit": "https://commons.wikimedia.org/wiki/File:Ariana_Grande_promoting_Wicked_(2024).jpg"
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ArianaGrande-byPhilipRomano2.jpg?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:ArianaGrande-byPhilipRomano2.jpg"
     },
     "wikiUrl": "https://it.wikipedia.org/wiki/Ariana_Grande",
     "qid": "Q151892",
@@ -14192,7 +16131,15 @@
     "title": "Nasce Dua Lipa",
     "subtitle": "Popstar di \"Levitating\"",
     "year": 1995,
+<<<<<<< Updated upstream
     "description": "cantante e compositrice britannica",
+=======
+<<<<<<< HEAD
+    "description": "cantautrice britannica (1995-)",
+=======
+    "description": "cantante e compositrice britannica",
+>>>>>>> 377ac7010cda5d54a56d68788cd2c61d05620670
+>>>>>>> Stashed changes
     "image": {
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dua%20Lipa-69798%20(cropped).jpg?width=480",
       "credit": "https://commons.wikimedia.org/wiki/File:Dua_Lipa-69798_(cropped).jpg"
@@ -14252,7 +16199,7 @@
     "title": "Nasce Tom Holland",
     "subtitle": "Spider-Man del Marvel Universe",
     "year": 1996,
-    "description": "Attore inglese (nato nel 1996)",
+    "description": "attore britannico (1996-)",
     "image": {
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/TomHolland-byPhilipRomano.jpg?width=480",
       "credit": "https://commons.wikimedia.org/wiki/File:TomHolland-byPhilipRomano.jpg"
@@ -17400,6 +19347,21 @@
     "source": "wikidata:P585"
   },
   {
+    "id": "sport-il-chelsea-vince-la-champions-ai-rigori-a-monaco",
+    "category": "sport",
+    "title": "Il Chelsea vince la Champions ai rigori a Monaco",
+    "subtitle": "Drogba decide contro il Bayern",
+    "year": 2012,
+    "description": null,
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Didier%20Drogba%20Champions%20League%20Winner.jpg?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:Didier_Drogba_Champions_League_Winner.jpg"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/Finale_della_UEFA_Champions_League_2011-2012",
+    "qid": "Q719820",
+    "source": "wikidata:P585"
+  },
+  {
     "id": "sport-la-juve-di-conte-vince-il-primo-di-nove-scudetti-di-fila",
     "category": "sport",
     "title": "La Juve di Conte vince il primo di nove scudetti di fila",
@@ -17424,6 +19386,21 @@
     },
     "wikiUrl": "https://it.wikipedia.org/wiki/Campionato_europeo_maschile_di_calcio_2012",
     "qid": "Q22669",
+    "source": "wikidata:P585"
+  },
+  {
+    "id": "sport-il-real-madrid-vince-la-decima-nel-derby-di-madrid",
+    "category": "sport",
+    "title": "Il Real Madrid vince la Decima nel derby di Madrid",
+    "subtitle": "Sergio Ramos pareggia al 93° contro l'Atlético",
+    "year": 2014,
+    "description": "59ª finale per il titolo di campione d'Europa di calcio di club",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Final%20Champions%20League%202014%20Real%20Madrid%20-%20Atl%C3%A9tico%20de%20Madrid%20(14081181609).jpg?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:Final_Champions_League_2014_Real_Madrid_-_Atl%C3%A9tico_de_Madrid_(14081181609).jpg"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/Finale_della_UEFA_Champions_League_2013-2014",
+    "qid": "Q2614328",
     "source": "wikidata:P585"
   },
   {
@@ -17484,6 +19461,21 @@
     "source": "wikidata:P580"
   },
   {
+    "id": "sport-il-barcellona-di-messi-vince-la-champions-a-berlino",
+    "category": "sport",
+    "title": "Il Barcellona di Messi vince la Champions a Berlino",
+    "subtitle": "La Juventus battuta 3-1",
+    "year": 2015,
+    "description": "60ª finale per il titolo di campione d'Europa di calcio di club",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moment%20of%20the%20Champions%20League%20final%20FC%20Barcelona%20-%20Juventus%202015.jpg?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:Moment_of_the_Champions_League_final_FC_Barcelona_-_Juventus_2015.jpg"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/Finale_della_UEFA_Champions_League_2014-2015",
+    "qid": "Q13557593",
+    "source": "wikidata:P585"
+  },
+  {
     "id": "sport-pennetta-batte-vinci-nella-finale-tutta-italiana",
     "category": "sport",
     "title": "Pennetta batte Vinci nella finale tutta italiana",
@@ -17493,6 +19485,21 @@
     "image": null,
     "wikiUrl": "https://it.wikipedia.org/wiki/US_Open_2015_-_Singolare_femminile",
     "qid": "Q20822300",
+    "source": "wikidata:P585"
+  },
+  {
+    "id": "sport-i-cavaliers-di-lebron-rimontano-i-warriors",
+    "category": "sport",
+    "title": "I Cavaliers di LeBron rimontano i Warriors",
+    "subtitle": "NBA da 1-3 a 4-3, titolo per Cleveland",
+    "year": 2016,
+    "description": "playoffs del 70° campionato NBA (2015-16)",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cleveland%20Cavaliers%20(25889595883).jpg?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:Cleveland_Cavaliers_(25889595883).jpg"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/NBA_Playoffs_2016",
+    "qid": "Q21189698",
     "source": "wikidata:P585"
   },
   {
@@ -17556,6 +19563,21 @@
     "source": "wikidata:P585"
   },
   {
+    "id": "sport-il-real-madrid-vince-la-terza-champions-di-fila",
+    "category": "sport",
+    "title": "Il Real Madrid vince la terza Champions di fila",
+    "subtitle": "Bale segna in rovesciata contro il Liverpool",
+    "year": 2018,
+    "description": "63ª finale per il titolo di campione d'Europa di calcio di club",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Real%20Madrid%20C.F.%20the%20Winner%20Of%20The%20Champions%20League%20in%202018%20(1).jpg?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:Real_Madrid_C.F._the_Winner_Of_The_Champions_League_in_2018_(1).jpg"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/Finale_della_UEFA_Champions_League_2017-2018",
+    "qid": "Q26897857",
+    "source": "wikidata:P585"
+  },
+  {
     "id": "sport-la-francia-vince-il-mondiale-in-russia",
     "category": "sport",
     "title": "La Francia vince il Mondiale in Russia",
@@ -17586,6 +19608,21 @@
     "source": "wikidata:P585"
   },
   {
+    "id": "sport-il-liverpool-vince-la-champions-a-madrid",
+    "category": "sport",
+    "title": "Il Liverpool vince la Champions a Madrid",
+    "subtitle": "Salah e Origi battono il Tottenham",
+    "year": 2019,
+    "description": "64ª finale per il titolo di campione d'Europa di calcio di club",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Liverpool%20fans%20celebrating%20the%202018-2019%20Champions%20League%20title%20in%20Goya%2C%20Madrid.jpg?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:Liverpool_fans_celebrating_the_2018-2019_Champions_League_title_in_Goya%2C_Madrid.jpg"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/Finale_della_UEFA_Champions_League_2018-2019",
+    "qid": "Q28842926",
+    "source": "wikidata:P585"
+  },
+  {
     "id": "sport-leclerc-vince-a-monza-con-la-ferrari",
     "category": "sport",
     "title": "Leclerc vince a Monza con la Ferrari",
@@ -17601,6 +19638,48 @@
     "source": "wikidata:P585"
   },
   {
+    "id": "sport-i-chiefs-di-mahomes-vincono-il-super-bowl-liv",
+    "category": "sport",
+    "title": "I Chiefs di Mahomes vincono il Super Bowl LIV",
+    "subtitle": "Rimonta sui San Francisco 49ers",
+    "year": 2020,
+    "description": null,
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chiefs%20Win%20(49607205781).jpg?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:Chiefs_Win_(49607205781).jpg"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/Super_Bowl_LIV",
+    "qid": "Q20204363",
+    "source": "wikidata:P585"
+  },
+  {
+    "id": "sport-i-lakers-di-lebron-vincono-il-titolo-nella-bolla",
+    "category": "sport",
+    "title": "I Lakers di LeBron vincono il titolo nella bolla",
+    "subtitle": "NBA contro i Miami Heat",
+    "year": 2020,
+    "description": "playoffs del 74° campionato NBA (2019-20)",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/NBA_Playoffs_2020",
+    "qid": "Q86359233",
+    "source": "wikidata:P582"
+  },
+  {
+    "id": "sport-il-bayern-vince-la-champions-a-porte-chiuse",
+    "category": "sport",
+    "title": "Il Bayern vince la Champions a porte chiuse",
+    "subtitle": "Coman decide la finale contro il PSG",
+    "year": 2020,
+    "description": "65ª finale per il titolo di campione d'Europa di calcio di club",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S7000272%202.JPG?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:S7000272_2.JPG"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/Finale_della_UEFA_Champions_League_2019-2020",
+    "qid": "Q46569648",
+    "source": "wikidata:P585"
+  },
+  {
     "id": "sport-la-juventus-vince-il-nono-scudetto-consecutivo",
     "category": "sport",
     "title": "La Juventus vince il nono scudetto consecutivo",
@@ -17613,6 +19692,21 @@
     "source": "wikidata:P582"
   },
   {
+    "id": "sport-il-chelsea-vince-la-champions-contro-il-manchester-city",
+    "category": "sport",
+    "title": "Il Chelsea vince la Champions contro il Manchester City",
+    "subtitle": "Decide Havertz a Porto",
+    "year": 2021,
+    "description": "66ª finale per il titolo di campione d'Europa di calcio di club",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Estadio%20do%20Dragao%20-%20panoramio.jpg?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:Estadio_do_Dragao_-_panoramio.jpg"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/Finale_della_UEFA_Champions_League_2020-2021",
+    "qid": "Q59667065",
+    "source": "wikidata:P585"
+  },
+  {
     "id": "sport-jacobs-oro-olimpico-nei-100-metri-a-tokyo",
     "category": "sport",
     "title": "Jacobs oro olimpico nei 100 metri a Tokyo",
@@ -17622,6 +19716,18 @@
     "image": null,
     "wikiUrl": "https://it.wikipedia.org/wiki/Giochi_della_XXXII_Olimpiade",
     "qid": "Q181278",
+    "source": "wikidata:P585"
+  },
+  {
+    "id": "sport-l-argentina-di-messi-vince-la-copa-america-al-maracana",
+    "category": "sport",
+    "title": "L'Argentina di Messi vince la Copa América al Maracanã",
+    "subtitle": "Di María decide la finale contro il Brasile",
+    "year": 2021,
+    "description": "47ª edizione della Copa América",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/Copa_Am%C3%A9rica_2021",
+    "qid": "Q58039558",
     "source": "wikidata:P585"
   },
   {
@@ -17649,6 +19755,33 @@
     "source": "wikidata:P585"
   },
   {
+    "id": "sport-i-rams-vincono-il-super-bowl-in-casa",
+    "category": "sport",
+    "title": "I Rams vincono il Super Bowl in casa",
+    "subtitle": "Battuti i Cincinnati Bengals",
+    "year": 2022,
+    "description": null,
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/DHS%20Secretary%20Alejandro%20Mayorkas%20Tours%20SoFi%20Stadium%20(51874338839).jpg?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:DHS_Secretary_Alejandro_Mayorkas_Tours_SoFi_Stadium_(51874338839).jpg"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/Super_Bowl_LVI",
+    "qid": "Q30114464",
+    "source": "wikidata:P585"
+  },
+  {
+    "id": "sport-i-warriors-di-curry-vincono-di-nuovo-il-titolo-nba",
+    "category": "sport",
+    "title": "I Warriors di Curry vincono di nuovo il titolo NBA",
+    "subtitle": "Battuti i Boston Celtics",
+    "year": 2022,
+    "description": "finale di campionato 2022",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/NBA_Finals_2022",
+    "qid": "Q112083544",
+    "source": "wikidata:P585"
+  },
+  {
     "id": "sport-il-milan-di-pioli-vince-lo-scudetto",
     "category": "sport",
     "title": "Il Milan di Pioli vince lo scudetto",
@@ -17662,6 +19795,21 @@
     "wikiUrl": "https://it.wikipedia.org/wiki/Serie_A_2021-2022",
     "qid": "Q104599603",
     "source": "wikidata:P582"
+  },
+  {
+    "id": "sport-il-real-madrid-vince-la-champions-a-parigi",
+    "category": "sport",
+    "title": "Il Real Madrid vince la Champions a Parigi",
+    "subtitle": "Courtois para tutto contro il Liverpool",
+    "year": 2022,
+    "description": "67ª finale per il titolo di campione d'Europa di calcio di club",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ofrenda%20de%20la%20Liga%20y%20la%20Champions-57-L.Mill%C3%A1n%20(52109310843).jpg?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:Ofrenda_de_la_Liga_y_la_Champions-57-L.Mill%C3%A1n_(52109310843).jpg"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/Finale_della_UEFA_Champions_League_2021-2022",
+    "qid": "Q67593010",
+    "source": "wikidata:P585"
   },
   {
     "id": "sport-l-argentina-di-messi-vince-il-mondiale-in-qatar",
@@ -17706,6 +19854,51 @@
     "source": "wikidata:P585"
   },
   {
+    "id": "sport-i-chiefs-vincono-il-super-bowl-lvii",
+    "category": "sport",
+    "title": "I Chiefs vincono il Super Bowl LVII",
+    "subtitle": "Mahomes batte i Philadelphia Eagles",
+    "year": 2023,
+    "description": null,
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/State%20Farm%20Stadium%20Super%20Bowl%20LVII%20by%20Gage%20Skidmore%202.jpg?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:State_Farm_Stadium_Super_Bowl_LVII_by_Gage_Skidmore_2.jpg"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/Super_Bowl_LVII",
+    "qid": "Q54196526",
+    "source": "wikidata:P585"
+  },
+  {
+    "id": "sport-i-denver-nuggets-vincono-il-loro-primo-titolo-nba",
+    "category": "sport",
+    "title": "I Denver Nuggets vincono il loro primo titolo NBA",
+    "subtitle": "Jokić guida la vittoria su Miami",
+    "year": 2023,
+    "description": "playoffs del 77° campionato NBA (2022-23)",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Isaac%20Okoro%20And%20Jalen%20Brunson.jpg?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:Isaac_Okoro_And_Jalen_Brunson.jpg"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/NBA_Playoffs_2023",
+    "qid": "Q117160155",
+    "source": "wikidata:P582"
+  },
+  {
+    "id": "sport-il-manchester-city-vince-la-sua-prima-champions",
+    "category": "sport",
+    "title": "Il Manchester City vince la sua prima Champions",
+    "subtitle": "Rodri decide la finale contro l'Inter",
+    "year": 2023,
+    "description": "68ª finale per il titolo di campione d'Europa di calcio di club",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Istanbul%20Atat%C3%BCrk%20Olympic%20Stadium%202.jpg?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:Istanbul_Atat%C3%BCrk_Olympic_Stadium_2.jpg"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/Finale_della_UEFA_Champions_League_2022-2023",
+    "qid": "Q67593285",
+    "source": "wikidata:P585"
+  },
+  {
     "id": "sport-il-napoli-di-spalletti-vince-il-terzo-scudetto",
     "category": "sport",
     "title": "Il Napoli di Spalletti vince il terzo scudetto",
@@ -17730,6 +19923,48 @@
     },
     "wikiUrl": "https://it.wikipedia.org/wiki/Coppa_Davis_2023",
     "qid": "Q115464672",
+    "source": "wikidata:P585"
+  },
+  {
+    "id": "sport-i-boston-celtics-vincono-il-diciottesimo-titolo-nba",
+    "category": "sport",
+    "title": "I Boston Celtics vincono il diciottesimo titolo NBA",
+    "subtitle": "Tatum e Brown battono Dallas",
+    "year": 2024,
+    "description": "playoffs del 78° campionato NBA (2023-24)",
+    "image": null,
+    "wikiUrl": "https://it.wikipedia.org/wiki/NBA_Playoffs_2024",
+    "qid": "Q124566029",
+    "source": "wikidata:P582"
+  },
+  {
+    "id": "sport-i-chiefs-vincono-il-super-bowl-ai-supplementari",
+    "category": "sport",
+    "title": "I Chiefs vincono il Super Bowl ai supplementari",
+    "subtitle": "Secondo titolo di fila, battuti i 49ers",
+    "year": 2024,
+    "description": null,
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Thunderbirds%20kick%20off%20Super%20Bowl%20LVIII%20(8245718).jpg?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:Thunderbirds_kick_off_Super_Bowl_LVIII_(8245718).jpg"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/Super_Bowl_LVIII",
+    "qid": "Q54196525",
+    "source": "wikidata:P585"
+  },
+  {
+    "id": "sport-il-real-madrid-vince-la-quindicesima-champions",
+    "category": "sport",
+    "title": "Il Real Madrid vince la quindicesima Champions",
+    "subtitle": "Carvajal e Vinícius battono il Borussia Dortmund",
+    "year": 2024,
+    "description": "69ª finale per il titolo di campione d'Europa di calcio di club",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/London%20Wembley.jpg?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:London_Wembley.jpg"
+    },
+    "wikiUrl": "https://it.wikipedia.org/wiki/Finale_della_UEFA_Champions_League_2023-2024",
+    "qid": "Q96371011",
     "source": "wikidata:P585"
   },
   {
@@ -17784,7 +20019,7 @@
     "image": null,
     "wikiUrl": "https://it.wikipedia.org/wiki/Campionato_europeo_maschile_di_calcio_2024",
     "qid": "Q15098367",
-    "source": "wikidata:P580"
+    "source": "wikidata:P585"
   },
   {
     "id": "sport-parigi-ospita-le-olimpiadi",
@@ -18187,8 +20422,8 @@
     "year": 1431,
     "description": "eroina francese e santa cattolica",
     "image": {
-      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Contemporaine%20afb%20jeanne%20d%20arc.png?width=480",
-      "credit": "https://commons.wikimedia.org/wiki/File:Contemporaine_afb_jeanne_d_arc.png"
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Albert%20Lynch%20-%20Jeanne%20d'Arc.png?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:Albert_Lynch_-_Jeanne_d'Arc.png"
     },
     "wikiUrl": "https://it.wikipedia.org/wiki/Giovanna_d'Arco",
     "qid": "Q7226",
@@ -19724,7 +21959,7 @@
     "title": "Mao proclama la Repubblica Popolare Cinese",
     "subtitle": "In piazza Tienanmen, a Pechino",
     "year": 1949,
-    "description": "fondazione della Repubblica popolare cinese (1° ottobre 1949)",
+    "description": "fondazione della Repubblica Popolare Cinese",
     "image": null,
     "wikiUrl": "https://it.wikipedia.org/wiki/Proclamazione_della_Repubblica_Popolare_Cinese",
     "qid": "Q10872057",

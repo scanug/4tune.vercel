@@ -13,8 +13,20 @@ import { GameError, sanitizeName, shuffle } from '../engine.js';
 import { ANNO_CATEGORIES, ANNO_SCORING, currentYear, distancePoints, pickRange } from '../games/anno.js';
 import { addDays, dayNumber, nextRomeMidnight, romeDay } from './time.js';
 
+<<<<<<< Updated upstream
 // 10 carte, ognuna da una categoria diversa estratta per il giorno.
 export const DAILY_TOTAL = 10;
+=======
+<<<<<<< HEAD
+// 10 carte: una per categoria, una seconda carta media e due extra.
+// Film, serie e videogiochi compaiono quindi almeno due volte al giorno.
+export const DAILY_TOTAL = 10;
+const DEEP_HISTORY_INTERVAL = 3;
+=======
+// 10 carte, ognuna da una categoria diversa estratta per il giorno.
+export const DAILY_TOTAL = 10;
+>>>>>>> 377ac7010cda5d54a56d68788cd2c61d05620670
+>>>>>>> Stashed changes
 export const MAX_SCORE = DAILY_TOTAL * (ANNO_SCORING.maxDistancePoints + ANNO_SCORING.exactBonus);
 const LEADERBOARD_SIZE = 50;
 
@@ -61,6 +73,14 @@ export function nameKey(name) {
 
 export function cardPoints(distance, span) {
   return distancePoints(distance, span) + (distance === 0 ? ANNO_SCORING.exactBonus : 0);
+}
+
+// Scoperte ed eventi molto antichi restano una presenza occasionale: possono
+// uscire solo un giorno su tre. Negli altri giorni storia e invenzioni pescano
+// dal Novecento in poi, mentre tutte le altre categorie restano disponibili.
+export function isDailyCardEligible(card, day) {
+  if (card.year >= 1900 || !['storia', 'invenzioni'].includes(card.category)) return true;
+  return dayNumber(day) % DEEP_HISTORY_INTERVAL === 0;
 }
 
 // Quadratino per la condivisione: dice quanto ci sei andato vicino senza svelare l'anno.
@@ -161,11 +181,23 @@ export function createDailyService({ db, deck, now = Date.now, rng = Math.random
 
   // ---------- carte del giorno ----------
 
+<<<<<<< Updated upstream
+=======
+<<<<<<< HEAD
+  // Una carta per categoria, una seconda media e due extra da categorie a
+  // caso. Le carte storiche/scientifiche anteriori al 1900 sono ammesse solo
+  // un giorno su tre. Si evitano quelle già uscite nei giorni precedenti
+  // (riconosciute anche dal titolo: una carta spostata di categoria cambia id).
+  // Finite le carte nuove di una categoria si ricomincia da quella intera.
+  async function pickCards(day) {
+=======
+>>>>>>> Stashed changes
   // Dieci categorie diverse al giorno: con l'ampliamento del mazzo cambiano
   // anche gli abbinamenti, non solo le carte. Si evitano le carte già uscite
   // nei giorni precedenti (riconosciute anche dal titolo: una carta spostata
   // di categoria cambia id); finite quelle nuove si ricomincia dalla categoria.
   async function pickCards() {
+>>>>>>> 377ac7010cda5d54a56d68788cd2c61d05620670
     const { rows } = await db.query('SELECT cards FROM daily_days');
     const usedIds = new Set(rows.flatMap((r) => r.cards.map((c) => c.id)));
     const usedTitles = new Set(rows.flatMap((r) => r.cards.map((c) => c.title)));
@@ -174,7 +206,7 @@ export function createDailyService({ db, deck, now = Date.now, rng = Math.random
 
     const pools = shuffle(ANNO_CATEGORIES, rng)
       .map(({ id }) => {
-        const all = deck.filter((c) => c.category === id);
+        const all = deck.filter((c) => c.category === id && isDailyCardEligible(c, day));
         const fresh = all.filter((c) => !isUsed(c));
         return { id, cards: shuffle(fresh.length >= 1 ? fresh : all, rng) };
       })
@@ -183,6 +215,16 @@ export function createDailyService({ db, deck, now = Date.now, rng = Math.random
     if (pools.length === 0) throw new GameError('Mazzo non disponibile', 'deck');
 
     const picked = pools.map((p) => p.cards.shift());
+<<<<<<< Updated upstream
+=======
+<<<<<<< HEAD
+    const mediaPool = pools.find((p) => p.id === 'media');
+    if (picked.length < DAILY_TOTAL && mediaPool?.cards.length) picked.push(mediaPool.cards.shift());
+    const extraFrom = shuffle(pools.filter((p) => p.cards.length > 0), rng).slice(0, Math.max(0, DAILY_TOTAL - picked.length));
+    for (const p of extraFrom) picked.push(p.cards.shift());
+=======
+>>>>>>> 377ac7010cda5d54a56d68788cd2c61d05620670
+>>>>>>> Stashed changes
 
     return spreadCategories(shuffle(picked, rng)).map((c) => {
       const { span } = categoryOf.get(c.category);
@@ -206,7 +248,7 @@ export function createDailyService({ db, deck, now = Date.now, rng = Math.random
   async function cardsFor(day) {
     const found = await db.query('SELECT cards FROM daily_days WHERE day = $1', [day]);
     if (found.rows[0]) return found.rows[0].cards;
-    const cards = await pickCards();
+    const cards = await pickCards(day);
     await db.query('INSERT INTO daily_days (day, cards) VALUES ($1, $2) ON CONFLICT (day) DO NOTHING', [day, JSON.stringify(cards)]);
     const { rows } = await db.query('SELECT cards FROM daily_days WHERE day = $1', [day]);
     return rows[0].cards;

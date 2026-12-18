@@ -183,5 +183,19 @@
     "unit": "USD",
     "note": "Incasso nel solo mercato nordamericano (USA e Canada) dell'uscita del 1998-1999; nel mondo circa 230 milioni di dollari (Box Office Mojo)",
     "source": "Box Office Mojo"
-  }
+  },
+  {"title":"Incasso mondiale di Star Wars: Il risveglio della Forza","subtitle":"Film del 2015","price":2071310218,"unit":"USD","note":"Incasso mondiale complessivo del film del 2015 (Box Office Mojo)","source":"Box Office Mojo"},
+  {"title":"Incasso mondiale di Avengers: Infinity War","subtitle":"Film del 2018","price":2048359754,"unit":"USD","note":"Incasso mondiale complessivo del film del 2018 (Box Office Mojo)","source":"Box Office Mojo"},
+  {"title":"Incasso mondiale di Jurassic World","subtitle":"Film del 2015","price":1671537444,"unit":"USD","note":"Incasso mondiale complessivo del film del 2015 (Box Office Mojo)","source":"Box Office Mojo"},
+  {"title":"Incasso mondiale de Il re leone","subtitle":"Remake in computer grafica del 2019","price":1663075401,"unit":"USD","note":"Incasso mondiale complessivo del film del 2019 (Box Office Mojo)","source":"Box Office Mojo"},
+  {"title":"Incasso mondiale di Fast & Furious 7","subtitle":"Film del 2015","price":1516045911,"unit":"USD","note":"Incasso mondiale complessivo del film del 2015 (Box Office Mojo)","source":"Box Office Mojo"},
+  {"title":"Incasso mondiale di Frozen II","subtitle":"Il regno di Arendelle, film del 2019","price":1450026933,"unit":"USD","note":"Incasso mondiale complessivo del film del 2019 (Box Office Mojo)","source":"Box Office Mojo"},
+  {"title":"Incasso mondiale di Harry Potter e i Doni della Morte - Parte 2","subtitle":"Film del 2011","price":1342511219,"unit":"USD","note":"Incasso mondiale complessivo del film del 2011, riedizioni comprese (Box Office Mojo)","source":"Box Office Mojo"},
+  {"title":"Incasso mondiale di Frozen","subtitle":"Il primo film di Elsa e Anna, 2013","price":1290000000,"unit":"USD","note":"Incasso mondiale complessivo del film del 2013, riedizioni comprese (Box Office Mojo)","source":"Box Office Mojo"},
+  {"title":"Incasso mondiale de Il cavaliere oscuro","subtitle":"Film di Christopher Nolan del 2008","price":1005934907,"unit":"USD","note":"Incasso mondiale complessivo del film del 2008, riedizioni comprese (Box Office Mojo)","source":"Box Office Mojo"},
+  {"title":"Quanto è costato girare Avengers: Endgame","subtitle":"Il budget di produzione","price":356000000,"unit":"USD","note":"Budget di produzione dichiarato per il film del 2019 (Box Office Mojo)","source":"Box Office Mojo"},
+  {"title":"Quanto è costato girare Pirati dei Caraibi: Oltre i confini del mare","subtitle":"Il budget di produzione","price":379000000,"unit":"USD","note":"Budget di produzione dichiarato per il film del 2011 (Box Office Mojo)","source":"Box Office Mojo"},
+  {"title":"Quanto è costato girare Dune","subtitle":"Il primo film di Denis Villeneuve del 2021","price":165000000,"unit":"USD","note":"Budget di produzione dichiarato per il film del 2021 (Box Office Mojo)","source":"Box Office Mojo"},
+  {"title":"Quanto è costato girare Barbie","subtitle":"Il budget di produzione","price":145000000,"unit":"USD","note":"Budget di produzione dichiarato per il film del 2023 (Box Office Mojo)","source":"Box Office Mojo"},
+  {"title":"Quanto è costato girare Oppenheimer","subtitle":"Il budget di produzione","price":100000000,"unit":"USD","note":"Budget di produzione dichiarato per il film del 2023 (Box Office Mojo)","source":"Box Office Mojo"}
 ]

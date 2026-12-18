@@ -222,5 +222,10 @@
     "unit": "USD",
     "note": "Prezzo finale con commissioni, Julien's Auctions, 20 giugno 2020",
     "source": "Julien's Auctions"
-  }
+  },
+  {"title":"Le scarpette rosse di Judy Garland ne Il mago di Oz","subtitle":"Uno dei quattro paia superstiti, Heritage Auctions, 2024","price":32500000,"unit":"USD","note":"Prezzo finale con commissioni, Heritage Auctions, 7 dicembre 2024: record per un cimelio cinematografico","source":"Heritage Auctions"},
+  {"title":"Il pianoforte di Freddie Mercury","subtitle":"Yamaha baby grand, Sotheby's Londra, 2023","price":2170000,"unit":"USD","note":"Valore in dollari riportato per il prezzo finale con commissioni di 1,742 milioni di sterline, Sotheby's Londra, settembre 2023","source":"Sotheby's, vendita Freddie Mercury: A World of His Own"},
+  {"title":"L'abito bianco di Marilyn Monroe","subtitle":"Quello della scena della metropolitana, Profiles in History, 2011","price":4600000,"unit":"USD","note":"Prezzo finale con commissioni dell'asta Profiles in History, giugno 2011","source":"Profiles in History"},
+  {"title":"La chitarra Blackie di Eric Clapton","subtitle":"Fender Stratocaster assemblata, Christie's New York, 2004","price":959500,"unit":"USD","note":"Prezzo finale con commissioni, Christie's New York, 24 giugno 2004; vendita a favore del centro Crossroads","source":"Christie's"},
+  {"title":"La Porsche 911 Sally di Cars","subtitle":"Esemplare unico ispirato a Sally Carrera, RM Sotheby's, 2022","price":3600000,"unit":"USD","note":"Prezzo finale dell'asta benefica RM Sotheby's Monterey, 20 agosto 2022","source":"RM Sotheby's e Porsche"}
 ]

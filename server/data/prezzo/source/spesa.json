@@ -174,5 +174,19 @@
     "unit": "EUR",
     "note": "Prezzo medio indicativo in Italia, 2025",
     "source": "Listini online della grande distribuzione, 2025"
-  }
+  },
+  {"title":"Una mozzarella da 125 grammi","subtitle":"Confezione singola, al supermercato","price":1.5,"unit":"EUR","note":"Prezzo medio indicativo in Italia, 2025","source":"Listini online della grande distribuzione, 2025"},
+  {"title":"Un etto di prosciutto crudo al banco","subtitle":"Prosciutto stagionato di fascia media","price":3.5,"unit":"EUR","note":"Prezzo medio indicativo in Italia, 2025","source":"Listini online della grande distribuzione, 2025"},
+  {"title":"Un chilo di pomodori","subtitle":"Pomodori da insalata, al supermercato","price":2.5,"unit":"EUR","note":"Prezzo medio indicativo in Italia, 2025, con variazioni stagionali","source":"Listini online della grande distribuzione, 2025"},
+  {"title":"Un chilo di patate","subtitle":"Patate comuni, al supermercato","price":1.2,"unit":"EUR","note":"Prezzo medio indicativo in Italia, 2025","source":"Listini online della grande distribuzione, 2025"},
+  {"title":"Un pollo intero da un chilo","subtitle":"Al banco del supermercato","price":7,"unit":"EUR","note":"Prezzo medio indicativo in Italia, 2025","source":"Listini online della grande distribuzione, 2025"},
+  {"title":"Un trancio di salmone da 300 grammi","subtitle":"Salmone fresco al banco","price":8,"unit":"EUR","note":"Prezzo medio indicativo in Italia, 2025","source":"Listini online della grande distribuzione, 2025"},
+  {"title":"Un sacchetto di riso da un chilo","subtitle":"Riso per risotti di marca","price":2.8,"unit":"EUR","note":"Prezzo medio indicativo in Italia, 2025","source":"Listini online della grande distribuzione, 2025"},
+  {"title":"Una confezione di biscotti","subtitle":"Frollini da 350 grammi, marca nota","price":2.5,"unit":"EUR","note":"Prezzo medio indicativo in Italia, 2025","source":"Listini online della grande distribuzione, 2025"},
+  {"title":"Una vaschetta di gelato da mezzo chilo","subtitle":"Gusto crema, marca industriale","price":4,"unit":"EUR","note":"Prezzo medio indicativo in Italia, 2025","source":"Listini online della grande distribuzione, 2025"},
+  {"title":"Una pizza margherita surgelata","subtitle":"Pizza singola, al supermercato","price":3.5,"unit":"EUR","note":"Prezzo medio indicativo in Italia, 2025","source":"Listini online della grande distribuzione, 2025"},
+  {"title":"Una confezione di detersivo per piatti","subtitle":"Flacone da 500 ml, marca nota","price":2.2,"unit":"EUR","note":"Prezzo medio indicativo in Italia, 2025","source":"Listini online della grande distribuzione, 2025"},
+  {"title":"Una confezione di carta igienica","subtitle":"Quattro rotoli, due veli","price":2.5,"unit":"EUR","note":"Prezzo medio indicativo in Italia, 2025","source":"Listini online della grande distribuzione, 2025"},
+  {"title":"Uno shampoo da 250 ml","subtitle":"Marca da supermercato, fascia media","price":3.5,"unit":"EUR","note":"Prezzo medio indicativo in Italia, 2025","source":"Listini online della grande distribuzione, 2025"},
+  {"title":"Un dentifricio da 75 ml","subtitle":"Marca nota, senza offerte","price":2.8,"unit":"EUR","note":"Prezzo medio indicativo in Italia, 2025","source":"Listini online della grande distribuzione, 2025"}
 ]
