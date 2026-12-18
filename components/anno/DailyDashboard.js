@@ -101,7 +101,7 @@ function Row({ rank, name, score, days, me }) {
   );
 }
 
-export default function DailyDashboard({ hasIdentity, refreshKey = 0 }) {
+export default function DailyDashboard({ hasIdentity, refreshKey = 0, client = daily }) {
   const [tab, setTab] = useState('today');
   const [data, setData] = useState({});
   const [error, setError] = useState('');
@@ -109,12 +109,12 @@ export default function DailyDashboard({ hasIdentity, refreshKey = 0 }) {
   const load = useCallback(async (which) => {
     setError('');
     try {
-      const payload = which === 'me' ? await daily.stats() : await daily.leaderboard(which);
+      const payload = which === 'me' ? await client.stats() : await client.leaderboard(which);
       setData((d) => ({ ...d, [which]: payload }));
     } catch (err) {
       setError(err.message);
     }
-  }, []);
+  }, [client]);
 
   useEffect(() => {
     if (tab === 'me' && !hasIdentity) return undefined;

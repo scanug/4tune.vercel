@@ -113,15 +113,7 @@ test('spreadCategories: mai due carte della stessa categoria vicine', () => {
   }
 });
 
-<<<<<<< Updated upstream
-test('sfida: 10 categorie diverse, carte uguali per tutti e senza anno prima della risposta', async () => {
-=======
-<<<<<<< HEAD
-test('sfida: 10 carte, almeno una per categoria e due media, uguali per tutti e senza anno prima della risposta', async () => {
-=======
-test('sfida: 10 categorie diverse, carte uguali per tutti e senza anno prima della risposta', async () => {
->>>>>>> 377ac7010cda5d54a56d68788cd2c61d05620670
->>>>>>> Stashed changes
+test('sfida: 10 carte, nove categorie e due media, uguali per tutti e senza anno prima della risposta', async () => {
   const { service } = await setup();
   const a = await service.register('A');
   const b = await service.register('B');
@@ -140,22 +132,10 @@ test('sfida: 10 categorie diverse, carte uguali per tutti e senza anno prima del
     card = r.next;
   }
   assert.equal(review.length, DAILY_TOTAL);
-<<<<<<< Updated upstream
-  assert.equal(new Set(review).size, DAILY_TOTAL);
+  assert.equal(new Set(review).size, DAILY_TOTAL - 1);
+  assert.equal(review.filter((category) => category === 'media').length, 2);
   assert.ok(review.every((category) => ANNO_CATEGORIES.some((c) => c.id === category)));
-=======
-<<<<<<< HEAD
-  for (const { id } of ANNO_CATEGORIES) {
-    const n = review.filter((c) => c === id).length;
-    assert.ok(n >= 1 && n <= (id === 'media' ? 3 : 2), `${id}: ${n} carte`);
-  }
-  assert.ok(review.filter((c) => c === 'media').length >= 2);
   for (let i = 1; i < review.length; i++) assert.notEqual(review[i], review[i - 1]);
-=======
-  assert.equal(new Set(review).size, DAILY_TOTAL);
-  assert.ok(review.every((category) => ANNO_CATEGORIES.some((c) => c.id === category)));
->>>>>>> 377ac7010cda5d54a56d68788cd2c61d05620670
->>>>>>> Stashed changes
 });
 
 test('risposte: ordine obbligato, niente doppioni, anno dentro l\'intervallo, punteggio sommato', async () => {

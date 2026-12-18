@@ -1,22 +1,8 @@
-<<<<<<< Updated upstream
-=======
-<<<<<<< HEAD
 // Server di gioco 4Tune: HTTP per Deezer, mazzi dell'Anno e di Costle,
-// Anno del Giorno e health check; Socket.IO per le stanze (GTS sul namespace
+// giochi quotidiani e health check; Socket.IO per le stanze (GTS sul namespace
 // "/", Indovina l'Anno su "/anno", Costle su "/prezzo"). Le stanze
-// vivono in memoria finché dura la partita (un redeploy le azzera); solo
-// l'Anno del Giorno e il profilo condiviso tra dispositivi salvano su Postgres.
-=======
->>>>>>> Stashed changes
-// Server di gioco 4Tune: HTTP per Deezer, mazzi dell'Anno e di Quanto costa?,
-// Yeardle, Abisso e health check; Socket.IO per le stanze (GTS sul namespace
-// "/", Indovina l'Anno su "/anno", Quanto costa? su "/prezzo"). Le stanze
-// vivono in memoria finché dura la partita (un redeploy le azzera); Anno del
-// Giorno, Abisso, profilo e catalogo di Completa la barra salvano su Postgres.
-<<<<<<< Updated upstream
-=======
->>>>>>> 377ac7010cda5d54a56d68788cd2c61d05620670
->>>>>>> Stashed changes
+// vivono in memoria finché dura la partita (un redeploy le azzera); giochi
+// quotidiani, profilo e catalogo di Completa la barra salvano su Postgres.
 //
 // Variabili d'ambiente:
 //   PORT            porta di ascolto (Render e Railway la impostano da soli)
@@ -41,6 +27,8 @@ import { categorySummary as prezzoCategorySummary, createPrezzoGame, loadDeck as
 import { connectDailyDb } from './daily/db.js';
 import { createDailyService } from './daily/service.js';
 import { createDailyRoutes } from './daily/http.js';
+import { createCostleDailyService } from './daily/costle.js';
+import { createCostleDailyRoutes } from './daily/costleHttp.js';
 import { createAbissoService, loadAbissoPrompts } from './abisso/service.js';
 import { createAbissoRoutes } from './abisso/http.js';
 import { createProfileService } from './profile/service.js';
@@ -95,13 +83,15 @@ function readJsonBody(req) {
   });
 }
 
-// Yeardle parte appena il database risponde; se non risponde
-// (Neon in avvio, rete) si riprova ogni 30 secondi e intanto le sue rotte danno 503.
+// Yeardle e Costle Daily partono appena il database risponde; se non risponde
+// (Neon in avvio, rete) si riprova ogni 30 secondi e intanto le loro rotte danno 503.
 // Il profilo condiviso e Abisso usano lo stesso database e la stessa identità.
 let dailyService = null;
+let costleDailyService = null;
 let profileService = null;
 let abissoService = null;
 const dailyRoutes = createDailyRoutes(() => dailyService);
+const costleDailyRoutes = createCostleDailyRoutes(() => costleDailyService);
 const profileRoutes = createProfileRoutes(() => profileService);
 const abissoRoutes = createAbissoRoutes(() => abissoService);
 
@@ -117,9 +107,11 @@ const barraRoutes = createBarraRoutes({
 async function startDaily() {
   try {
     const conn = await connectDailyDb();
-    if (!conn) { console.warn('[daily] nessun database configurato: Yeardle disattivato'); return; }
+    if (!conn) { console.warn('[daily] nessun database configurato: giochi quotidiani disattivati'); return; }
     const service = createDailyService({ db: conn.db, deck: annoDeck });
     await service.init();
+    const costle = createCostleDailyService({ db: conn.db, deck: prezzoDeck, auth: service.auth });
+    await costle.init();
     const abisso = createAbissoService({ db: conn.db, prompts: abissoPrompts, auth: service.auth });
     await abisso.init();
     const profiles = createProfileService({ db: conn.db, auth: service.auth });
@@ -128,6 +120,7 @@ async function startDaily() {
     await catalog.init();
     await catalog.seed(barraSeed);
     dailyService = service;
+    costleDailyService = costle;
     profileService = profiles;
     abissoService = abisso;
     barraCatalog = catalog;
@@ -152,10 +145,12 @@ async function handleHttp(req, res) {
     return res.end();
   }
 
-  if (url.pathname.startsWith('/daily/') || url.pathname.startsWith('/profile/')) {
+  if (url.pathname.startsWith('/daily/') || url.pathname.startsWith('/prezzo/daily/') || url.pathname.startsWith('/profile/')) {
     try {
       const body = req.method === 'POST' ? await readJsonBody(req) : null;
-      const routes = url.pathname.startsWith('/daily/') ? dailyRoutes : profileRoutes;
+      const routes = url.pathname.startsWith('/daily/')
+        ? dailyRoutes
+        : url.pathname.startsWith('/prezzo/daily/') ? costleDailyRoutes : profileRoutes;
       const { status, payload } = await routes(req, url, body);
       return sendJson(req, res, status, payload, { 'Cache-Control': 'no-store' });
     } catch (err) {
@@ -185,6 +180,7 @@ async function handleHttp(req, res) {
         prezzoCards: prezzoDeck.length,
         abissoPrompts: abissoPrompts.length,
         daily: !!dailyService,
+        costleDaily: !!costleDailyService,
         abisso: !!abissoService,
         barra: !!barraCatalog,
         uptime: process.uptime(),

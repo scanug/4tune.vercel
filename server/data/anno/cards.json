@@ -3165,7 +3165,10 @@
     "subtitle": "La rana nasce nel fumetto Boy's Club",
     "year": 2005,
     "description": "meme di Internet",
-    "image": null,
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pepe%20the%20Frog%20Jack-o-lantern.jpg?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:Pepe_the_Frog_Jack-o-lantern.jpg"
+    },
     "wikiUrl": "https://it.wikipedia.org/wiki/Pepe_the_Frog",
     "qid": "Q21994166",
     "source": "wikidata:P571"
@@ -3443,7 +3446,7 @@
     "title": "Nasce Substack",
     "subtitle": "Newsletter e podcast direttamente dagli autori",
     "year": 2017,
-    "description": null,
+    "description": "piattaforma online statunitense",
     "image": null,
     "wikiUrl": "https://it.wikipedia.org/wiki/Substack",
     "qid": "Q63435709",
@@ -3454,12 +3457,12 @@
     "category": "internet",
     "title": "Arriva BeReal",
     "subtitle": "Una foto al giorno, davanti e dietro, senza filtri",
-    "year": 2020,
+    "year": 2019,
     "description": "applicazione mobile",
     "image": null,
     "wikiUrl": "https://it.wikipedia.org/wiki/BeReal",
     "qid": "Q111947460",
-    "source": "manual"
+    "source": "wikidata:P577"
   },
   {
     "id": "internet-arriva-clubhouse",
@@ -5649,36 +5652,6 @@
     "source": "wikidata:P571"
   },
   {
-<<<<<<< Updated upstream
-=======
-<<<<<<< HEAD
-    "id": "invenzioni-nasce-netflix",
-    "category": "invenzioni",
-    "title": "Nasce Netflix",
-    "subtitle": "All'inizio noleggiava DVD per posta",
-    "year": 1997,
-    "description": "azienda operante nella distribuzione via Internet di film e serie televisive",
-    "image": null,
-    "wikiUrl": "https://it.wikipedia.org/wiki/Netflix",
-    "qid": "Q907311",
-    "source": "manual"
-  },
-  {
-    "id": "invenzioni-nasce-paypal",
-    "category": "invenzioni",
-    "title": "Nasce PayPal",
-    "subtitle": "Il servizio di pagamenti online",
-    "year": 1998,
-    "description": "società americana che offre servizi di pagamento digitale e di trasferimento di denaro tramite Internet",
-    "image": null,
-    "wikiUrl": "https://it.wikipedia.org/wiki/PayPal",
-    "qid": "Q483959",
-    "source": "wikidata:P571"
-  },
-  {
-=======
->>>>>>> 377ac7010cda5d54a56d68788cd2c61d05620670
->>>>>>> Stashed changes
     "id": "invenzioni-viene-fondata-google",
     "category": "invenzioni",
     "title": "Viene fondata Google",
@@ -6117,18 +6090,6 @@
     "source": "wikidata:P571"
   },
   {
-    "id": "invenzioni-nasce-kickstarter",
-    "category": "invenzioni",
-    "title": "Nasce Kickstarter",
-    "subtitle": "Il crowdfunding per progetti creativi",
-    "year": 2009,
-    "description": "sito web di crowd funding",
-    "image": null,
-    "wikiUrl": "https://it.wikipedia.org/wiki/Kickstarter",
-    "qid": "Q34755",
-    "source": "wikidata:P571"
-  },
-  {
     "id": "invenzioni-nasce-uber",
     "category": "invenzioni",
     "title": "Nasce Uber",
@@ -6210,21 +6171,6 @@
     "source": "wikidata:P571"
   },
   {
-    "id": "invenzioni-nasce-duolingo",
-    "category": "invenzioni",
-    "title": "Nasce Duolingo",
-    "subtitle": "L'app per imparare le lingue col gufo verde",
-    "year": 2011,
-    "description": "piattaforma per l'apprendimento di lingue",
-    "image": {
-      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Duolingo%2C%20mem-referenco%2C%201.jpeg?width=480",
-      "credit": "https://commons.wikimedia.org/wiki/File:Duolingo%2C_mem-referenco%2C_1.jpeg"
-    },
-    "wikiUrl": "https://it.wikipedia.org/wiki/Duolingo",
-    "qid": "Q2918660",
-    "source": "manual"
-  },
-  {
     "id": "invenzioni-nasce-snapchat",
     "category": "invenzioni",
     "title": "Nasce Snapchat",
@@ -6294,18 +6240,6 @@
     "source": "wikidata:P577"
   },
   {
-    "id": "invenzioni-nasce-canva",
-    "category": "invenzioni",
-    "title": "Nasce Canva",
-    "subtitle": "La piattaforma per grafiche e presentazioni",
-    "year": 2013,
-    "description": "Piattaforma online per la progettazione grafica",
-    "image": null,
-    "wikiUrl": "https://it.wikipedia.org/wiki/Canva",
-    "qid": "Q23498528",
-    "source": "wikidata:P571"
-  },
-  {
     "id": "invenzioni-nasce-deliveroo",
     "category": "invenzioni",
     "title": "Nasce Deliveroo",
@@ -6321,18 +6255,6 @@
     "source": "wikidata:P571"
   },
   {
-    "id": "invenzioni-nasce-patreon",
-    "category": "invenzioni",
-    "title": "Nasce Patreon",
-    "subtitle": "Il sostegno in abbonamento ai creatori",
-    "year": 2013,
-    "description": "piattaforma di crowdfunding",
-    "image": null,
-    "wikiUrl": "https://it.wikipedia.org/wiki/Patreon",
-    "qid": "Q15861362",
-    "source": "wikidata:P571"
-  },
-  {
     "id": "invenzioni-nasce-satispay",
     "category": "invenzioni",
     "title": "Nasce Satispay",
@@ -6342,18 +6264,6 @@
     "image": null,
     "wikiUrl": "https://it.wikipedia.org/wiki/Satispay",
     "qid": "Q63515764",
-    "source": "wikidata:P571"
-  },
-  {
-    "id": "invenzioni-nasce-slack",
-    "category": "invenzioni",
-    "title": "Nasce Slack",
-    "subtitle": "La chat di gruppo per il lavoro",
-    "year": 2013,
-    "description": "Software",
-    "image": null,
-    "wikiUrl": "https://it.wikipedia.org/wiki/Slack_(software)",
-    "qid": "Q17130715",
     "source": "wikidata:P571"
   },
   {
@@ -6370,21 +6280,6 @@
     "wikiUrl": "https://it.wikipedia.org/wiki/Telegram",
     "qid": "Q15616276",
     "source": "wikidata:P571"
-  },
-  {
-    "id": "invenzioni-nasce-zoom",
-    "category": "invenzioni",
-    "title": "Nasce Zoom",
-    "subtitle": "La piattaforma delle videochiamate",
-    "year": 2013,
-    "description": "software",
-    "image": {
-      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zoom%20participants%20Bubrikh%20readings%202020%20conference.png?width=480",
-      "credit": "https://commons.wikimedia.org/wiki/File:Zoom_participants_Bubrikh_readings_2020_conference.png"
-    },
-    "wikiUrl": "https://it.wikipedia.org/wiki/Zoom_(software)",
-    "qid": "Q94979732",
-    "source": "wikidata:P577"
   },
   {
     "id": "invenzioni-viene-lanciato-apple-pay",
@@ -6519,18 +6414,6 @@
     "source": "manual"
   },
   {
-    "id": "invenzioni-nasce-onlyfans",
-    "category": "invenzioni",
-    "title": "Nasce OnlyFans",
-    "subtitle": "La piattaforma dei contenuti in abbonamento",
-    "year": 2016,
-    "description": "sito Internet di servizi su abbonamento",
-    "image": null,
-    "wikiUrl": "https://it.wikipedia.org/wiki/OnlyFans",
-    "qid": "Q61707579",
-    "source": "wikidata:P571"
-  },
-  {
     "id": "invenzioni-esce-il-nintendo-switch",
     "category": "invenzioni",
     "title": "Esce il Nintendo Switch",
@@ -6543,18 +6426,6 @@
     },
     "wikiUrl": "https://it.wikipedia.org/wiki/Nintendo_Switch",
     "qid": "Q19610114",
-    "source": "wikidata:P577"
-  },
-  {
-    "id": "invenzioni-nasce-microsoft-teams",
-    "category": "invenzioni",
-    "title": "Nasce Microsoft Teams",
-    "subtitle": "Le chat e le videochiamate di Microsoft",
-    "year": 2017,
-    "description": "client di messaggistica istantanea",
-    "image": null,
-    "wikiUrl": "https://it.wikipedia.org/wiki/Microsoft_Teams",
-    "qid": "Q28406404",
     "source": "wikidata:P577"
   },
   {
@@ -6571,18 +6442,6 @@
     "wikiUrl": "https://it.wikipedia.org/wiki/Samsung_Galaxy_Fold",
     "qid": "Q61783122",
     "source": "manual"
-  },
-  {
-    "id": "invenzioni-nasce-bereal",
-    "category": "invenzioni",
-    "title": "Nasce BeReal",
-    "subtitle": "Una foto al giorno, quando arriva la notifica",
-    "year": 2019,
-    "description": "applicazione mobile",
-    "image": null,
-    "wikiUrl": "https://it.wikipedia.org/wiki/BeReal",
-    "qid": "Q111947460",
-    "source": "wikidata:P577"
   },
   {
     "id": "invenzioni-tesla-presenta-il-cybertruck",
@@ -6615,18 +6474,6 @@
     "source": "wikidata:P577"
   },
   {
-    "id": "invenzioni-nasce-clubhouse",
-    "category": "invenzioni",
-    "title": "Nasce Clubhouse",
-    "subtitle": "Il social delle stanze audio",
-    "year": 2020,
-    "description": null,
-    "image": null,
-    "wikiUrl": "https://it.wikipedia.org/wiki/Clubhouse_(app)",
-    "qid": "Q104101703",
-    "source": "wikidata:P577"
-  },
-  {
     "id": "invenzioni-esce-apple-airtag",
     "category": "invenzioni",
     "title": "Esce Apple AirTag",
@@ -6655,21 +6502,6 @@
     "wikiUrl": "https://it.wikipedia.org/wiki/ChatGPT",
     "qid": "Q115564437",
     "source": "wikidata:P577"
-  },
-  {
-    "id": "invenzioni-nasce-threads",
-    "category": "invenzioni",
-    "title": "Nasce Threads",
-    "subtitle": "Il social di Meta collegato a Instagram",
-    "year": 2023,
-    "description": "social network di microblogging sviluppato da Meta",
-    "image": {
-      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Threads.ing.jpg?width=480",
-      "credit": "https://commons.wikimedia.org/wiki/File:Threads.ing.jpg"
-    },
-    "wikiUrl": "https://it.wikipedia.org/wiki/Threads_(social_network)",
-    "qid": "Q120281745",
-    "source": "wikidata:P571"
   },
   {
     "id": "invenzioni-viene-fondata-deepseek",
@@ -7176,8 +7008,6 @@
     "source": "wikidata:P577"
   },
   {
-<<<<<<< HEAD
-=======
     "id": "media-esce-il-videogioco-tetris",
     "category": "media",
     "title": "Esce il videogioco Tetris",
@@ -7193,7 +7023,6 @@
     "source": "manual"
   },
   {
->>>>>>> 377ac7010cda5d54a56d68788cd2c61d05620670
     "id": "media-esce-al-cinema-ritorno-al-futuro",
     "category": "media",
     "title": "Esce al cinema Ritorno al futuro",
@@ -7218,21 +7047,6 @@
     },
     "wikiUrl": "https://it.wikipedia.org/wiki/Super_Mario_Bros.",
     "qid": "Q11168",
-    "source": "wikidata:P577"
-  },
-  {
-    "id": "media-esce-il-videogioco-tetris",
-    "category": "media",
-    "title": "Esce il videogioco Tetris",
-    "subtitle": "Di Aleksej Pažitnov",
-    "year": 1985,
-    "description": "videogioco di logica e ragionamento",
-    "image": {
-      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Emacs%20Tetris%20vector%20based%20detail.svg?width=480",
-      "credit": "https://commons.wikimedia.org/wiki/File:Emacs_Tetris_vector_based_detail.svg"
-    },
-    "wikiUrl": "https://it.wikipedia.org/wiki/Tetris",
-    "qid": "Q71910",
     "source": "wikidata:P577"
   },
   {
@@ -9442,9 +9256,6 @@
     "wikiUrl": "https://it.wikipedia.org/wiki/Stranger_Things",
     "qid": "Q19798734",
     "source": "wikidata:P577"
-<<<<<<< Updated upstream
-=======
-<<<<<<< HEAD
   },
   {
     "id": "media-debutta-la-serie-the-crown",
@@ -9457,8 +9268,6 @@
     "wikiUrl": "https://it.wikipedia.org/wiki/The_Crown_(serie_televisiva)",
     "qid": "Q20707362",
     "source": "wikidata:P580"
-=======
->>>>>>> 377ac7010cda5d54a56d68788cd2c61d05620670
   },
   {
     "id": "media-esce-al-cinema-arrival",
@@ -9486,7 +9295,6 @@
     "wikiUrl": "https://it.wikipedia.org/wiki/Deadpool_(film)",
     "qid": "Q19347291",
     "source": "wikidata:P577"
->>>>>>> Stashed changes
   },
   {
     "id": "media-esce-al-cinema-la-la-land",
@@ -14411,7 +14219,7 @@
     "title": "Nasce John Lennon",
     "subtitle": "Beatle, autore di \"Imagine\"",
     "year": 1940,
-    "description": "cantautore, polistrumentista, artista e attivista britannico (1940–1980)",
+    "description": "cantautore, polistrumentista, artista e attivista britannico (1940-1980)",
     "image": {
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Lennon%20portrait.jpg?width=480",
       "credit": "https://commons.wikimedia.org/wiki/File:John_Lennon_portrait.jpg"
@@ -15251,7 +15059,7 @@
     "title": "Nasce Zinédine Zidane",
     "subtitle": "Zizou, fuoriclasse francese",
     "year": 1972,
-    "description": "allenatore di calcio e calciatore francese (1972–)",
+    "description": "allenatore di calcio e calciatore francese (1972-)",
     "image": {
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zinedine%20Zidane%20by%20Tasnim%2003.jpg?width=480",
       "credit": "https://commons.wikimedia.org/wiki/File:Zinedine_Zidane_by_Tasnim_03.jpg"
@@ -15568,18 +15376,8 @@
     "year": 1984,
     "description": "informatico e imprenditore statunitense",
     "image": {
-<<<<<<< Updated upstream
-      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mark%20Zuckerberg%20(2025)%20(cropped).jpg?width=480",
-      "credit": "https://commons.wikimedia.org/wiki/File:Mark_Zuckerberg_(2025)_(cropped).jpg"
-=======
-<<<<<<< HEAD
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/P20260929DT-1655%20(55561811540)%20(cropped%202).jpg?width=480",
       "credit": "https://commons.wikimedia.org/wiki/File:P20260929DT-1655_(55561811540)_(cropped_2).jpg"
-=======
-      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mark%20Zuckerberg%20(2025)%20(cropped).jpg?width=480",
-      "credit": "https://commons.wikimedia.org/wiki/File:Mark_Zuckerberg_(2025)_(cropped).jpg"
->>>>>>> 377ac7010cda5d54a56d68788cd2c61d05620670
->>>>>>> Stashed changes
     },
     "wikiUrl": "https://it.wikipedia.org/wiki/Mark_Zuckerberg",
     "qid": "Q36215",
@@ -16131,15 +15929,7 @@
     "title": "Nasce Dua Lipa",
     "subtitle": "Popstar di \"Levitating\"",
     "year": 1995,
-<<<<<<< Updated upstream
-    "description": "cantante e compositrice britannica",
-=======
-<<<<<<< HEAD
     "description": "cantautrice britannica (1995-)",
-=======
-    "description": "cantante e compositrice britannica",
->>>>>>> 377ac7010cda5d54a56d68788cd2c61d05620670
->>>>>>> Stashed changes
     "image": {
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dua%20Lipa-69798%20(cropped).jpg?width=480",
       "credit": "https://commons.wikimedia.org/wiki/File:Dua_Lipa-69798_(cropped).jpg"
@@ -16351,8 +16141,8 @@
     "year": 2000,
     "description": "calciatore norvegese (2000-)",
     "image": {
-      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Erling%20Haaland%20France%20v%20Norway%2026%20June%2026-008%20(cropped).jpg?width=480",
-      "credit": "https://commons.wikimedia.org/wiki/File:Erling_Haaland_France_v_Norway_26_June_26-008_(cropped).jpg"
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Erling%20Haaland%20France%20v%20Norway%2026%20June%2026-008.jpg?width=480",
+      "credit": "https://commons.wikimedia.org/wiki/File:Erling_Haaland_France_v_Norway_26_June_26-008.jpg"
     },
     "wikiUrl": "https://it.wikipedia.org/wiki/Erling_Haaland",
     "qid": "Q28967995",
@@ -16848,10 +16638,7 @@
     "subtitle": "Denji e il demone-motosega Pochita",
     "year": 2018,
     "description": "manga scritto e disegnato da Tatsuki Fujimoto",
-    "image": {
-      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chainsaw%20Man%20(red%20outline)%20logo.svg?width=480",
-      "credit": "https://commons.wikimedia.org/wiki/File:Chainsaw_Man_(red_outline)_logo.svg"
-    },
+    "image": null,
     "wikiUrl": "https://it.wikipedia.org/wiki/Chainsaw_Man",
     "qid": "Q65240543",
     "source": "wikidata:P580"
