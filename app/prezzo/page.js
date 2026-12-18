@@ -25,7 +25,7 @@ export default function PrezzoLandingPage() {
             <section style={{ padding: 20, borderRadius: 14, background: 'rgba(16,185,129,0.08)', border: '2px solid rgba(5,150,105,0.35)', display: 'grid', gap: 12, alignContent: 'start' }}>
               <span style={{ color: '#047857', fontSize: 11, fontWeight: 700, textTransform: 'uppercase' }}>Ogni giorno · da solo</span>
               <h2 style={{ margin: 0, color: '#111827' }}>Costle Daily</h2>
-              <p style={{ margin: 0, color: '#4b5563', lineHeight: 1.6 }}>Sette carte uguali per tutti, una classifica giornaliera e una di sempre. Conta solo il primo tentativo.</p>
+              <p style={{ margin: 0, color: '#4b5563', lineHeight: 1.6 }}>Sette carte uguali per tutti, classifiche giornaliera, totale e dei record. Conta solo il primo tentativo.</p>
               <Link href="/prezzo/giorno" className="btn-3d" style={{ textDecoration: 'none', textAlign: 'center', background: 'linear-gradient(180deg, #10b981, #059669)', boxShadow: '0 8px 0 #065f46, 0 12px 22px rgba(5,150,105,0.35)' }}>Gioca la sfida del giorno</Link>
             </section>
 

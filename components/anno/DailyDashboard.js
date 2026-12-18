@@ -5,7 +5,8 @@ import { daily } from '@/lib/gameClient';
 
 const TABS = [
   { id: 'today', label: 'Oggi' },
-  { id: 'all', label: 'Di sempre' },
+  { id: 'all', label: 'Totale' },
+  { id: 'record', label: 'Record' },
   { id: 'me', label: 'Io' },
 ];
 
@@ -141,6 +142,7 @@ export default function DailyDashboard({ hasIdentity, refreshKey = 0, client = d
 
       {tab === 'today' && <Board data={data.today} showDays={false} />}
       {tab === 'all' && <Board data={data.all} showDays />}
+      {tab === 'record' && <Board data={data.record} showDays={false} />}
       {tab === 'me' && (
         !stats ? <p style={{ color: '#6b7280', fontSize: 12, textAlign: 'center' }}>Caricamento...</p> : (
           <div style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1fr)', gap: 14 }}>

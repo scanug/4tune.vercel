@@ -214,6 +214,14 @@ test('classifiche: oggi e di sempre, pari merito con lo stesso posto, la mia rig
   assert.equal(carla.days, 2);
   assert.equal(all.me.score, carla.score);
   const newToday = await service.leaderboard('today');
+  const record = await service.leaderboard('record', c.token);
+  const carlaRecord = record.rows.find((r) => r.name === 'Carla');
+  const dailyScores = [today.rows.find((r) => r.name === 'Carla').score, newToday.rows[0].score];
+  assert.equal(record.scope, 'record');
+  assert.equal(carlaRecord.days, 2);
+  assert.equal(carlaRecord.score, Math.max(...dailyScores));
+  assert.equal(carla.score, dailyScores.reduce((sum, score) => sum + score, 0));
+  assert.equal(record.me.score, carlaRecord.score);
   assert.equal(newToday.players, 1);
   assert.equal(newToday.me, null);
 });

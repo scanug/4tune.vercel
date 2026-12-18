@@ -144,4 +144,9 @@ test('giorni diversi: sette carte nuove finché il mazzo ne contiene e classific
   assert.equal(stats.daysPlayed, 2);
   assert.equal(stats.currentStreak, 2);
   assert.equal(stats.bestStreak, 2);
+  const record = await service.leaderboard('record', player.token);
+  assert.equal(record.scope, 'record');
+  assert.equal(record.rows[0].days, 2);
+  assert.equal(record.rows[0].score, stats.bestScore);
+  assert.ok(record.rows[0].score < all.rows[0].score);
 });

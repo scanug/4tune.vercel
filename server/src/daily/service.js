@@ -347,11 +347,17 @@ export function createDailyService({ db, deck, now = Date.now, rng = Math.random
            FROM daily_attempts a JOIN daily_players p ON p.id = a.player_id
           WHERE a.completed_at IS NOT NULL
           GROUP BY p.id, p.name`
-      : `SELECT p.id, p.name, a.score, 1 AS days,
-                RANK() OVER (ORDER BY a.score DESC)::int AS rank
-           FROM daily_attempts a JOIN daily_players p ON p.id = a.player_id
-          WHERE a.completed_at IS NOT NULL AND a.day = $1`;
-    const params = scope === 'all' ? [] : [day];
+      : scope === 'record'
+        ? `SELECT p.id, p.name, MAX(a.score)::int AS score, COUNT(*)::int AS days,
+                  RANK() OVER (ORDER BY MAX(a.score) DESC)::int AS rank
+             FROM daily_attempts a JOIN daily_players p ON p.id = a.player_id
+            WHERE a.completed_at IS NOT NULL
+            GROUP BY p.id, p.name`
+        : `SELECT p.id, p.name, a.score, 1 AS days,
+                  RANK() OVER (ORDER BY a.score DESC)::int AS rank
+             FROM daily_attempts a JOIN daily_players p ON p.id = a.player_id
+            WHERE a.completed_at IS NOT NULL AND a.day = $1`;
+    const params = ['all', 'record'].includes(scope) ? [] : [day];
     const n = params.length;
     const { rows } = await db.query(
       `WITH ranked AS (${ranked})
@@ -365,7 +371,7 @@ export function createDailyService({ db, deck, now = Date.now, rng = Math.random
       if (mine.rows[0]) me = mine.rows[0];
     }
     return {
-      scope: scope === 'all' ? 'all' : 'today',
+      scope: ['all', 'record'].includes(scope) ? scope : 'today',
       ...info(day),
       players: count.rows[0].players,
       rows: rows.map((r) => ({ rank: r.rank, name: r.name, score: r.score, days: r.days, me: player?.id === r.id })),

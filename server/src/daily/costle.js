@@ -220,11 +220,16 @@ export function createCostleDailyService({ db, deck, auth, now = Date.now, rng =
                 RANK() OVER (ORDER BY SUM(a.score) DESC)::int AS rank
            FROM costle_attempts a JOIN daily_players p ON p.id = a.player_id
           WHERE a.completed_at IS NOT NULL GROUP BY p.id, p.name`
-      : `SELECT p.id, p.name, a.score, 1 AS days,
-                RANK() OVER (ORDER BY a.score DESC)::int AS rank
-           FROM costle_attempts a JOIN daily_players p ON p.id = a.player_id
-          WHERE a.completed_at IS NOT NULL AND a.day = $1`;
-    const params = scope === 'all' ? [] : [day];
+      : scope === 'record'
+        ? `SELECT p.id, p.name, MAX(a.score)::int AS score, COUNT(*)::int AS days,
+                  RANK() OVER (ORDER BY MAX(a.score) DESC)::int AS rank
+             FROM costle_attempts a JOIN daily_players p ON p.id = a.player_id
+            WHERE a.completed_at IS NOT NULL GROUP BY p.id, p.name`
+        : `SELECT p.id, p.name, a.score, 1 AS days,
+                  RANK() OVER (ORDER BY a.score DESC)::int AS rank
+             FROM costle_attempts a JOIN daily_players p ON p.id = a.player_id
+            WHERE a.completed_at IS NOT NULL AND a.day = $1`;
+    const params = ['all', 'record'].includes(scope) ? [] : [day];
     const n = params.length;
     const { rows } = await db.query(`WITH ranked AS (${ranked}) SELECT * FROM ranked ORDER BY rank, name LIMIT ${LEADERBOARD_SIZE}`, params);
     const count = await db.query(`WITH ranked AS (${ranked}) SELECT COUNT(*)::int AS players FROM ranked`, params);
@@ -234,7 +239,7 @@ export function createCostleDailyService({ db, deck, auth, now = Date.now, rng =
       if (mine.rows[0]) me = mine.rows[0];
     }
     return {
-      scope: scope === 'all' ? 'all' : 'today',
+      scope: ['all', 'record'].includes(scope) ? scope : 'today',
       ...info(day),
       players: count.rows[0].players,
       rows: rows.map((row) => ({ rank: row.rank, name: row.name, score: row.score, days: row.days, me: player?.id === row.id })),
